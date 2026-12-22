@@ -202,3 +202,12 @@ hr { border: 0; border-top: 1px solid var(--line); margin: 2rem 0; }
   .post h1 { font-size: 1.6rem; }
   .post-list h2 { font-size: 1.3rem; }
 }
+
+/* 404 page */
+.not-found { padding: 3rem 0 1rem; }
+.pixel-404 { display: block; width: 220px; height: auto; color: var(--accent); margin-bottom: 1.5rem; }
+.not-found h1 { margin: 0 0 0.5rem; font-size: 2rem; letter-spacing: -0.015em; }
+.not-found p { color: var(--muted); max-width: 32rem; }
+.not-found h2 { margin-top: 2.5rem; font-size: 1rem; text-transform: uppercase; letter-spacing: 0.06em; color: var(--muted); }
+.not-found ul { padding-left: 1.1rem; }
+.not-found li { margin: 0.35rem 0; }
