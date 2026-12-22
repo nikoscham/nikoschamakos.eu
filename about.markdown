@@ -21,5 +21,5 @@ By night I build [FEAScript](https://feascript.com/), a JavaScript library for f
 engineering software should run in a browser tab.
 
 The rest of the time I'm rescuing old PCs, installing Linux on things, and wiring up microcontrollers that mostly
-work. Some of those builds end up on [Instructables](https://www.instructables.com/member/nikoscham/), and the stories
-behind them end up here.
+work. One of them even made it onto [Instructables](https://www.instructables.com/member/nikoscham/); this blog is
+where I write about the rest.
