@@ -64,18 +64,42 @@ I didn't buy this board on its own. I bought a whole PC, just to get the motherb
 
 <figure>
   <img src="{{ '/assets/images/posts/pentium-4/donor-pc.jpg' | relative_url }}" alt="A beige tower PC from the early 2000s" loading="lazy">
-  <figcaption>The donor: an anonymous beige tower, exactly as it arrived.</figcaption>
+  <figcaption>The donor: a beige tower, exactly as it arrived.</figcaption>
+</figure>
+
+It wasn't quite anonymous, though. Down at the bottom of the front panel, next to the "intel inside, pentium 4"
+sticker, was a small badge: Quest Xpand. Quest was the PC brand of Info Quest, a Greek company, so this was a
+locally built machine, the kind you would buy from a Greek computer shop in the early 2000s.
+
+<figure>
+  <img src="{{ '/assets/images/posts/pentium-4/quest-xpand-badge.jpg' | relative_url }}" alt="The bottom of the PC's front panel, with an intel inside pentium 4 sticker and a Quest Xpand badge" loading="lazy">
+  <figcaption>The only clue to who built it: a Quest Xpand badge, next to the Pentium 4 sticker.</figcaption>
 </figure>
 
 TODO: where you found it, and what you paid.
 
-Inside, under a lot of dust, was the DFI board with its stock Intel cooler, and a Linkworld power supply that had
-seen better days.
+Inside, under a lot of dust, was the DFI board with a Spire CPU cooler, not Intel's stock one, and a Linkworld
+power supply that had seen better days.
 
 <figure>
   <img src="{{ '/assets/images/posts/pentium-4/donor-inside.jpg' | relative_url }}" alt="The DFI motherboard inside the donor PC, with a blue-labelled CPU cooler" loading="lazy">
   <figcaption>The DFI NB32-SL as found, still in the donor case.</figcaption>
 </figure>
+
+<figure>
+  <img src="{{ '/assets/images/posts/pentium-4/spire-cooler.jpg' | relative_url }}" alt="The motherboard from above, with a dust-covered Spire CPU cooler next to the PCI slots" loading="lazy">
+  <figcaption>The Spire cooler, with twenty-odd years of dust between its fins.</figcaption>
+</figure>
+
+The original DFI setup sheet was still there too, lying on the floor of the case, where it had probably been since
+the day the PC was built.
+
+<figure>
+  <img src="{{ '/assets/images/posts/pentium-4/donor-manual.jpg' | relative_url }}" alt="Inside the donor PC, with the DFI setup sheet lying on the floor of the case" loading="lazy">
+  <figcaption>The DFI setup sheet, still in the case after all these years.</figcaption>
+</figure>
+
+<!-- TODO: the setup sheet says NB32-SC, but the post says NB32-SL. Check the sticker on the board. -->
 
 <figure>
   <img src="{{ '/assets/images/posts/pentium-4/linkworld-psu.jpg' | relative_url }}" alt="Label of a Linkworld LPH6-250WP power supply" loading="lazy">
