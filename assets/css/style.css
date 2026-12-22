@@ -1,24 +1,26 @@
-/* nikoschamakos.eu: one column, system fonts, one accent colour. Dark mode follows the system setting. */
+/* nikoschamakos.eu: one column, system fonts, teal and cream from the NC logo. Dark mode follows the system setting. */
 
 :root {
-  --bg: #ffffff;
+  --bg: #fffdf9;
   --text: #1f2328;
   --muted: #6b6f76;
-  --line: #e6e6e6;
+  --line: #ebe6da;
   --accent: #0f766e;
-  --code-bg: #f4f4f2;
+  --cream: #f4efe3;
+  --code-bg: #f4efe3;
   --font: -apple-system, BlinkMacSystemFont, "Helvetica Neue", Helvetica, Arial, sans-serif;
   --mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
 }
 
 @media (prefers-color-scheme: dark) {
   :root {
-    --bg: #16181c;
+    --bg: #141a1a;
     --text: #e6e6e6;
     --muted: #9aa0a6;
-    --line: #2a2d33;
+    --line: #26302f;
     --accent: #2dd4bf;
-    --code-bg: #22252a;
+    --cream: #1b2423;
+    --code-bg: #1b2423;
   }
 }
 
@@ -33,7 +35,15 @@ body {
   font-family: var(--font);
   line-height: 1.65;
   -webkit-text-size-adjust: 100%;
+  border-top: 5px solid var(--accent);
+  /* Keep the footer at the bottom of the window on short pages */
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
 }
+body > .container { flex: 1; width: 100%; }
+
+::selection { background: var(--accent); color: #f4efe3; }
 
 .container {
   max-width: 760px;
@@ -60,6 +70,9 @@ a:hover { color: var(--accent); }
 }
 .site-title,
 .site-title:hover {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
   color: var(--text);
   font-size: 2.4rem;
   font-weight: 800;
@@ -67,6 +80,8 @@ a:hover { color: var(--accent); }
   letter-spacing: -0.03em;
   border: 0;
 }
+/* Whole multiples of the logo's 16-pixel grid keep it crisp */
+.site-title img { width: 48px; height: 48px; image-rendering: pixelated; }
 .site-nav { display: flex; gap: 1.25rem; }
 .site-nav a {
   color: var(--muted);
@@ -117,7 +132,7 @@ a:hover { color: var(--accent); }
 time {
   display: block;
   margin-top: 0.35rem;
-  color: var(--muted);
+  color: var(--accent);
   font-size: 0.85rem;
 }
 
@@ -136,7 +151,8 @@ time {
   margin: 1.5rem 0;
   padding: 0.1rem 1.25rem;
   border-left: 3px solid var(--accent);
-  color: var(--muted);
+  background: var(--cream);
+  border-radius: 0 4px 4px 0;
 }
 .post-content table { width: 100%; border-collapse: collapse; font-size: 0.9rem; }
 .post-content th, .post-content td { padding: 0.5rem; border-bottom: 1px solid var(--line); text-align: left; }
@@ -160,8 +176,8 @@ hr { border: 0; border-top: 1px solid var(--line); margin: 2rem 0; }
 /* Footer */
 .site-footer {
   margin-top: 4rem;
-  padding: 2rem 0 3rem;
-  border-top: 1px solid var(--line);
+  padding: 2rem 1.25rem 3rem;
+  background: var(--cream);
   color: var(--muted);
   font-size: 0.85rem;
   text-align: center;
@@ -182,6 +198,7 @@ hr { border: 0; border-top: 1px solid var(--line); margin: 2rem 0; }
 @media (max-width: 520px) {
   html { font-size: 17px; }
   .site-title, .site-title:hover { font-size: 2rem; }
+  .site-title img { width: 32px; height: 32px; }
   .post h1 { font-size: 1.6rem; }
   .post-list h2 { font-size: 1.3rem; }
 }
