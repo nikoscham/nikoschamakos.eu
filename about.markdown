@@ -12,14 +12,14 @@ permalink: /about/
 </div>
 </div>
 
-By day I'm an R&D engineer at the Hellenic Research Centre for Metals (ELKEME), where I
+<span class="lead-in">By day</span> I'm an R&D engineer at the Hellenic Research Centre for Metals (ELKEME), where I
 teach computers how aluminium behaves in very hot furnaces. Before that I spent a PhD at the National Technical
 University of Athens watching droplets sit on tiny structured surfaces, and working out why some of them roll off
 ([the serious version](https://users.ntua.gr/nhamakos/)).
 
-By night I build [FEAScript](https://feascript.com/), a JavaScript library for finite element simulations, because
+<span class="lead-in">By night</span> I build [FEAScript](https://feascript.com/), a JavaScript library for finite element simulations, because
 engineering software should run in a browser tab.
 
-The rest of the time I'm rescuing old PCs, installing Linux on things, and wiring up microcontrollers that mostly
+<span class="lead-in">The rest of the time</span> I'm rescuing old PCs, installing Linux on things, and wiring up microcontrollers that mostly
 work. Some of them made it onto [Instructables](https://www.instructables.com/member/nikoscham/). The rest, including
 the ones that didn't work, end up here.
