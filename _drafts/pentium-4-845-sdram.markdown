@@ -17,7 +17,7 @@ better.
 The Pentium 4 series reached the 2 GHz milestone with some extraordinary prices
 for the time (see Table 1). Intel had already introduced a new socket (423) with
 the original Pentium 4, and now, not even a year after that, another one (478)
-was being introduced alongside the 1.9 and 2 GHz processors. Everything was set
+was being introduced alongside the 1.9 and 2 GHz processors [[2]](#ref-2). Everything was set
 for the 2 GHz era. However, the tech industry didn't think enough about how to
 make these things affordable before they started selling them! We had a Ferrari
 engine, and we needed the best tires we could find, but since we had already
@@ -28,14 +28,19 @@ platform with RDRAM. Yes, Rambus RAM! I kept reading about that mysterious piece
 of hardware in tech magazines at the time, but I thought it was some kind of
 exotic bird! Never had one, so I stuck with the low-budget Ferrari!
 
-| Processor           | Socket    | Launch         | Price (per 1,000 units) |
-| ------------------- | --------- | -------------- | ----------------------- |
-| Pentium 4 1.9 GHz   | 423 / 478 | August 2001    | $375                    |
-| Pentium 4 2.0 GHz   | 423 / 478 | August 2001    | $562                    |
+| Pentium 4 | Price in July 2001 | Price on August 27, 2001 |
+| --------- | -----------------: | -----------------------: |
+| 1.3 GHz   | $162               | $133                     |
+| 1.4 GHz   | $169               | $133                     |
+| 1.5 GHz   | $233               | $133                     |
+| 1.6 GHz   | $294               | $163                     |
+| 1.7 GHz   | $335               | $193                     |
+| 1.8 GHz   | $562               | $256                     |
+| 1.9 GHz   | (not yet out)      | $375                     |
+| 2.0 GHz   | (not yet out)      | $562                     |
 
-*Table 1: Intel's 2 GHz-class Pentium 4 processors at launch.*
-
-<!-- TODO: verify the launch prices against a period source (Intel price list or a 2001 review) before publishing. -->
+*Table 1: Pentium 4 prices before and on the day of the 2 GHz launch, as listed by AnandTech
+[[1]](#ref-1). The new 1.9 and 2.0 GHz chips came in both Socket 423 and Socket 478 versions [[2]](#ref-2).*
 
 So, say hi to the Ferrari with Fiat tires! This unholy creature here is a DFI
 NB32-SL dating back to 2001. It has the then-new Socket 478 for the latest
@@ -53,31 +58,88 @@ deliver just 1.06 GB/s. In other words, Intel had built a highway capable of
 handling three lanes of traffic, only to connect it to a single-lane country
 road. But at least we could keep both kidneys in place.
 
+## How I got it
+
+I didn't buy this board on its own. I bought a whole PC, just to get the motherboard out of it.
+
+<figure>
+  <img src="{{ '/assets/images/posts/pentium-4/donor-pc.jpg' | relative_url }}" alt="A beige tower PC from the early 2000s" loading="lazy">
+  <figcaption>The donor: an anonymous beige tower, exactly as it arrived.</figcaption>
+</figure>
+
+TODO: where you found it, and what you paid.
+
+Inside, under a lot of dust, was the DFI board with its stock Intel cooler, and a Linkworld power supply that had
+seen better days.
+
+<figure>
+  <img src="{{ '/assets/images/posts/pentium-4/donor-inside.jpg' | relative_url }}" alt="The DFI motherboard inside the donor PC, with a blue-labelled CPU cooler" loading="lazy">
+  <figcaption>The DFI NB32-SL as found, still in the donor case.</figcaption>
+</figure>
+
+<figure>
+  <img src="{{ '/assets/images/posts/pentium-4/linkworld-psu.jpg' | relative_url }}" alt="Label of a Linkworld LPH6-250WP power supply" loading="lazy">
+  <figcaption>The original Linkworld LPH6-250WP: 250 W on paper, and only 10 A on the 12 V rail.</figcaption>
+</figure>
+
 ## Meet the machine
 
-**[Photo: the whole PC, case open, from the front]**
+<figure>
+  <img src="{{ '/assets/images/posts/pentium-4/nb32-board.jpg' | relative_url }}" alt="DFI NB32 motherboard photographed from above" loading="lazy">
+  <figcaption>The DFI NB32-SL (Rev. A) out of the case: Socket 478 at the bottom, three DIMM slots for PC133 SDRAM on the left, one AGP and three PCI slots at the top.</figcaption>
+</figure>
 
-<!-- TODO: fill in the real parts. Leave a row out if you don't know it. -->
+The board is a compact ATX design. The Socket 478 sits close to the power circuitry at the bottom, next to three
+black DIMM slots for the PC133 SDRAM. Above them is the brown AGP slot for the graphics card and three white PCI
+slots, with the Intel 845 chip in the middle of it all under a small heatsink. TODO: anything else that catches your
+eye: the capacitors, the layout, the colors.
 
-| Part          | What's inside                      |
-| ------------- | ---------------------------------- |
-| Motherboard   | DFI NB32-SL (Intel 845)            |
-| CPU           | TODO: Pentium 4 model and clock    |
-| Memory        | TODO: size and sticks of PC133     |
-| Graphics      | TODO                               |
-| Storage       | TODO                               |
-| Power supply  | TODO                               |
-| OS            | TODO                               |
+<figure>
+  <img src="{{ '/assets/images/posts/pentium-4/rear-io.jpg' | relative_url }}" alt="Rear I/O panel of the PC with PS/2, USB, serial, parallel and audio ports" loading="lazy">
+  <figcaption>The back of a 2001 PC: PS/2, USB, serial, parallel, audio and a game port.</figcaption>
+</figure>
 
-**[Photo: the motherboard, top-down, with Socket 478 and the DIMM slots visible]**
+### The engine
 
-The board itself is a typical early Socket 478 design. TODO: two or three things you notice when you look at it:
-the layout, the slots, the capacitors, the colors, anything that screams 2001.
+<figure>
+  <img src="{{ '/assets/images/posts/pentium-4/pentium-4-1900.jpg' | relative_url }}" alt="Intel Pentium 4 processor labelled 1.9GHZ/256/400/1.75V SL5VK Costa Rica" loading="lazy">
+  <figcaption>1.9GHZ/256/400/1.75V, SL5VK, made in Costa Rica: a Willamette Pentium 4 from 2001.</figcaption>
+</figure>
 
-**[Photo: close-up of the CPU in Socket 478, or the cooler on top of it]**
+The label tells the whole story: 1.9 GHz, 256 KB of L2 cache, a 400 MHz front-side bus and 1.75 V. This is an
+SL5VK, a Socket 478 Pentium 4 with the original 180 nm Willamette core, made in Costa Rica in 2001. Not quite the
+2 GHz flagship, but one step below it, and from the very same launch.
 
-TODO: which Pentium 4 sits in the socket. Was it a 180 nm Willamette with 256 KB of L2 cache, or one of the later
-130 nm Northwoods with 512 KB? The early Socket 478 boards ran both, so this one could go either way.
+### The parts
+
+<!-- TODO: fill in the rest. Leave a row out if you don't know it. -->
+
+| Part          | What's inside                                        |
+| ------------- | ---------------------------------------------------- |
+| Motherboard   | DFI NB32-SL, Rev. A (Intel 845, Socket 478)          |
+| CPU           | Intel Pentium 4 1.9 GHz (SL5VK, Willamette, 256 KB L2) |
+| Memory        | TODO: size and sticks of PC133                       |
+| Graphics      | TODO: the AGP card                                   |
+| Storage       | TODO                                                 |
+| Power supply  | GPS-350EB-101 A, 350 W                               |
+| OS            | TODO                                                 |
+
+<!-- TODO: confirm the power supply. The finished build has a 350 W GPS unit instead of the original 250 W Linkworld.
+     Say why you swapped it: the 12 V rail, age, noise? -->
+
+## A new home
+
+<figure>
+  <img src="{{ '/assets/images/posts/pentium-4/new-case.jpg' | relative_url }}" alt="A white and grey tower case with a DFI badge, a floppy drive and two optical drives" loading="lazy">
+  <figcaption>The new case, with a floppy drive, two optical drives and the right stickers.</figcaption>
+</figure>
+
+TODO: the case. Where did it come from, and why this one?
+
+<figure>
+  <img src="{{ '/assets/images/posts/pentium-4/build-inside.jpg' | relative_url }}" alt="Inside the finished PC: motherboard, cooler, graphics card, rounded IDE cables and a 350 W power supply" loading="lazy">
+  <figcaption>The finished build, with rounded IDE cables and a fresh 350 W power supply.</figcaption>
+</figure>
 
 ## The Fiat tires up close
 
@@ -102,7 +164,7 @@ CMOS battery, a fan, the capacitors? What did the BIOS say about the CPU and the
 TODO: the numbers. A few ideas that show the "Ferrari with Fiat tires" problem nicely:
 
 - a memory bandwidth test, to see how far below the 3.2 GB/s of the front-side bus the SDRAM really lands
-- a CPU-only test, where the 2 GHz clock gets to shine
+- a CPU-only test, where the 1.9 GHz clock gets to shine
 - a game or a 3D benchmark from the era, where both matter
 
 **[Photo or screenshot: the benchmark results]**
@@ -112,4 +174,11 @@ TODO: the numbers. A few ideas that show the "Ferrari with Fiat tires" problem n
 TODO: your verdict. Was it worth it in 2001? Is it fun in 2026?
 
 This is the first machine in a series. TODO: one line teasing the next PC.
+
+## References
+
+<ol class="references">
+  <li id="ref-1">Anand Lal Shimpi, "<a href="https://web.archive.org/web/20130518115518/http://www.anandtech.com/show/818/3">Intel Pentium 4 2.0GHz: The clock strikes two</a>", page 3: Very Aggressive Pricing. AnandTech, August 27, 2001 (Wayback Machine copy).</li>
+  <li id="ref-2">Anand Lal Shimpi, "<a href="https://web.archive.org/web/20150928203916/http://www.anandtech.com/show/818/2">Intel Pentium 4 2.0GHz: The clock strikes two</a>", page 2: Socket-478. AnandTech, August 27, 2001 (Wayback Machine copy).</li>
+</ol>
 

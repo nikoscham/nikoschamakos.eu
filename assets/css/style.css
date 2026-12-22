@@ -186,6 +186,15 @@ time {
 .post-content h2 { margin-top: 2.25rem; font-size: 1.4rem; line-height: 1.3; }
 .post-content h3 { margin-top: 1.75rem; font-size: 1.15rem; }
 .post-content img { max-width: 100%; height: auto; border-radius: 4px; }
+/* Reference list at the end of a post */
+.post-content .references { padding-left: 1.4rem; font-size: 0.85rem; color: var(--muted); }
+.post-content .references li { margin: 0.4rem 0; }
+.post-content .references li:target { color: var(--text); }
+
+/* Photos in posts: full width, with a small caption underneath */
+.post-content figure { margin: 2rem 0; }
+.post-content figure img { display: block; width: 100%; }
+.post-content figcaption { margin-top: 0.5rem; color: var(--muted); font-size: 0.85rem; line-height: 1.5; }
 .post-content blockquote {
   margin: 1.5rem 0;
   padding: 0.1rem 1.25rem;
