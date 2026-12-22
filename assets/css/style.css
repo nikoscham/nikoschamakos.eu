@@ -191,6 +191,8 @@ hr { border: 0; border-top: 1px solid var(--line); margin: 2rem 0; }
 }
 .social a:hover { color: var(--accent); }
 .social svg { width: 20px; height: 20px; }
+/* The Instructables robot is a thin line drawing: draw it a little larger so it reads like the others */
+.social svg.icon-instructables { width: 24px; height: 24px; margin: -2px; }
 
 /* Small screens: smaller headings */
 @media (max-width: 520px) {
