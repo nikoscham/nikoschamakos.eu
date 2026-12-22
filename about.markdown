@@ -9,6 +9,7 @@ permalink: /about/
 <div>
 <p class="lede">Chemical engineer, developer, tinkerer.</p>
 <p class="where">Athens, Greece</p>
+<p class="dino">Yes, that's a dinosaur behind me. A childhood passion I never grew out of.</p>
 </div>
 </div>
 
