@@ -1,0 +1,43 @@
+# Site settings. This file is not reloaded by `bundle exec jekyll serve`: restart the server after editing it.
+
+title: Nikos Chamakos
+author: Nikos Chamakos
+description: >-
+  Old hardware, Linux and engineering notes.
+baseurl: ""
+url: "https://nikoschamakos.eu"
+github_username: nikoscham
+linkedin_username: nchamakos
+youtube_username: "@nikoschamakos"
+email: nikoscham@gmail.com
+
+# Default byline for posts (override per post with `author:` in front matter)
+defaults:
+  - scope:
+      path: ""
+      type: posts
+    values:
+      author: Nikos Chamakos
+
+# Build settings (layouts, includes and styles are the site's own: no theme)
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
+  - jekyll-sitemap
+
+# Exclude from processing.
+# Setting `exclude:` replaces Jekyll's default list, so the defaults are repeated here.
+exclude:
+  - AGENTS.md
+  - README.md
+  - CNAME
+  - .sass-cache/
+  - .jekyll-cache/
+  - gemfiles/
+  - Gemfile
+  - Gemfile.lock
+  - node_modules/
+  - vendor/bundle/
+  - vendor/cache/
+  - vendor/gems/
+  - vendor/ruby/
