@@ -181,23 +181,23 @@ hr { border: 0; border-top: 1px solid var(--line); margin: 2rem 0; }
   text-align: center;
 }
 .site-footer p { margin: 0.75rem 0 0; }
-.social { display: flex; flex-wrap: wrap; justify-content: center; gap: 0.75rem; }
-/* Each group is a small box with a label on its top border */
+.social { display: flex; flex-wrap: wrap; justify-content: center; gap: 1.25rem 1rem; }
+/* Each group is a pixel-style box: square corners, a hard teal shadow and a teal label tab, like the logo */
 .social-group {
   position: relative;
-  padding: 0.85rem 0.75rem 0.4rem;
-  border: 1px solid var(--line);
-  border-radius: 8px;
+  padding: 0.9rem 0.75rem 0.45rem;
+  border: 2px solid var(--text);
   background: var(--bg);
+  box-shadow: 4px 4px 0 var(--accent);
 }
 .social-label {
   position: absolute;
-  top: -0.6rem;
+  top: -0.7rem;
   left: 50%;
   transform: translateX(-50%);
-  padding: 0 0.4rem;
-  background: var(--cream);
-  color: var(--accent);
+  padding: 0.05rem 0.45rem;
+  background: var(--accent);
+  color: var(--bg);
   font-family: var(--mono);
   font-size: 0.65rem;
   letter-spacing: 0.06em;
