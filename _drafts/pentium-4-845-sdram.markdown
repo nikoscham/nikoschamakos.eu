@@ -76,15 +76,11 @@ locally built machine, the kind you would buy from a Greek computer shop in the 
   <figcaption>The only clue to who built it: a Quest Xpand badge, next to the Pentium 4 sticker.</figcaption>
 </figure>
 
-<figure>
-  <img src="{{ '/assets/images/posts/pentium-4/rear-io.jpg' | relative_url }}" alt="Rear I/O panel of the PC with PS/2, USB, serial, parallel and audio ports" loading="lazy">
-  <figcaption>The back of the donor: PS/2, USB, serial, parallel, audio and a game port.</figcaption>
-</figure>
-
 TODO: where you found it, and what you paid.
 
 Inside, under a lot of dust, was the DFI board with a Spire CPU cooler, not Intel's stock one, and a Linkworld
-power supply that had seen better days.
+power supply that had seen better days. Under the cooler sat an Intel Celeron 1.70 GHz: a budget CPU in a budget
+board. The Pentium 4 in this build came later, from my own collection.
 
 <figure>
   <img src="{{ '/assets/images/posts/pentium-4/spire-cooler.jpg' | relative_url }}" alt="Close-up of a Spire CPU cooler, its fan blades and heatsink fins caked in dust" loading="lazy">
@@ -99,10 +95,10 @@ on the board itself.
 
 <figure>
   <img src="{{ '/assets/images/posts/pentium-4/nb32-board.jpg' | relative_url }}" alt="DFI NB32 motherboard photographed from above" loading="lazy">
-  <figcaption>The DFI NB32-SC (Rev. A) out of the case: Socket 478 at the bottom, three DIMM slots for PC133 SDRAM on the left, one AGP and three PCI slots at the top.</figcaption>
+  <figcaption>The DFI NB32-SC (Rev. B) out of the case: Socket 478 at the bottom, three DIMM slots for PC133 SDRAM on the left, one AGP and three PCI slots at the top.</figcaption>
 </figure>
 
-The board is a compact ATX design. The Socket 478 sits close to the power circuitry at the bottom, next to three
+The board is a microATX design, almost square. The Socket 478 sits close to the power circuitry at the bottom, next to three
 black DIMM slots for the PC133 SDRAM. Above them is the brown AGP slot for the graphics card and three white PCI
 slots, with the Intel 845 chip in the middle of it all under a small heatsink. TODO: anything else that catches your
 eye: the capacitors, the layout, the colors.
@@ -124,7 +120,7 @@ SL5VK, a Socket 478 Pentium 4 with the original 180 nm Willamette core, made in 
 
 | Part          | What's inside                                        |
 | ------------- | ---------------------------------------------------- |
-| Motherboard   | DFI NB32-SC, Rev. A (Intel 845, Socket 478)          |
+| Motherboard   | DFI NB32-SC, Rev. B (Intel 845, Socket 478)          |
 | CPU           | Intel Pentium 4 1.9 GHz (SL5VK, Willamette, 256 KB L2) |
 | Memory        | TODO: size and sticks of PC133                       |
 | Graphics      | TODO: the AGP card                                   |
