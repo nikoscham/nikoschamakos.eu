@@ -62,6 +62,11 @@ road. But at least we could keep both kidneys in place.
 
 I didn't buy this board on its own. I bought a whole PC, just to get the motherboard out of it.
 
+I found it on Vendora, the Greek second-hand marketplace, in May 2024. The listing was as plain as the box: "Used
+old desktop (Pentium 4 / mPGA478B / 768 MB RAM)", for €30. For that I got the board, a CPU, 768 MB of RAM, two
+optical drives and a floppy drive. The "Pentium 4" part turned out to be only half true, but more on that in a
+moment.
+
 <figure>
   <img src="{{ '/assets/images/posts/pentium-4/donor-pc.jpg' | relative_url }}" alt="A beige tower PC from the early 2000s" loading="lazy">
   <figcaption>The donor: a beige tower, exactly as it arrived.</figcaption>
@@ -76,11 +81,9 @@ locally built machine, the kind you would buy from a Greek computer shop in the 
   <figcaption>The only clue to who built it: a Quest Xpand badge, next to the Pentium 4 sticker.</figcaption>
 </figure>
 
-TODO: where you found it, and what you paid.
-
-Inside, under a lot of dust, was the DFI board with a Spire CPU cooler, not Intel's stock one, and a Linkworld
-power supply that had seen better days. Under the cooler sat an Intel Celeron 1.70 GHz: a budget CPU in a budget
-board. The Pentium 4 in this build came later, from my own collection.
+Inside, under a lot of dust, was the DFI board with a Spire CPU cooler, not Intel's stock one, and a Linkworld power
+supply that had seen better days. Under the cooler sat an Intel Celeron 1.70 GHz: a Pentium 4 with most of its cache
+cut away, a budget CPU in a budget board. The Pentium 4 in this build came later, from my own collection.
 
 <figure>
   <img src="{{ '/assets/images/posts/pentium-4/spire-cooler.jpg' | relative_url }}" alt="Close-up of a Spire CPU cooler, its fan blades and heatsink fins caked in dust" loading="lazy">
