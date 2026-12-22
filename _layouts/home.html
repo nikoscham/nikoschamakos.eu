@@ -7,9 +7,9 @@ layout: default
 
 <section class="post-list">
   {%- for post in site.posts %}
-  <article>
+  <article class="pixel-box">
+    <time class="pixel-tab" datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: '%b %-d, %Y' }}</time>
     <h2><a href="{{ post.url | relative_url }}">{{ post.title | escape }}</a></h2>
-    <time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: '%b %-d, %Y' }}</time>
     <div class="excerpt">{{ post.excerpt }}</div>
     <a class="read-more" href="{{ post.url | relative_url }}">Read more &rarr;</a>
   </article>

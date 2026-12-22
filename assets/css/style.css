@@ -120,21 +120,43 @@ a:hover { color: var(--accent); }
   letter-spacing: 0.02em;
 }
 
-/* Post list */
-.post-list article {
-  padding: 2.25rem 0;
-  border-bottom: 1px solid var(--line);
+/* Pixel box: square corners, a hard teal shadow and a teal label tab, like the NC logo.
+   Used for the posts on the home page and the footer icon groups. */
+.pixel-box {
+  position: relative;
+  border: 2px solid var(--text);
+  background: var(--bg);
+  box-shadow: 4px 4px 0 var(--accent);
 }
+.pixel-tab {
+  position: absolute;
+  top: -0.7rem;
+  left: 1rem;
+  margin: 0;
+  padding: 0.05rem 0.45rem;
+  background: var(--accent);
+  color: var(--bg);
+  font-family: var(--mono);
+  font-size: 0.65rem;
+  line-height: 1.6;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+/* Post list: one pixel box per post, dated on its tab */
+.post-list { display: grid; gap: 2.25rem; padding: 1.75rem 0 0.5rem; }
+.post-list article { padding: 1.5rem 1.5rem 1.25rem; }
 .post-list h2 {
   margin: 0;
   font-size: 1.5rem;
   line-height: 1.25;
   letter-spacing: -0.01em;
 }
-.post-list article:last-child { border-bottom: 0; }
 .post-list h2 a { color: var(--text); border: 0; }
 .post-list h2 a:hover { color: var(--accent); }
 .post-list .excerpt p { margin: 0.75rem 0; }
+.post-list .excerpt > :last-child { margin-bottom: 0.5rem; }
 .read-more { color: var(--accent); font-weight: 600; border: 0; }
 time {
   display: block;
@@ -191,28 +213,8 @@ hr { border: 0; border-top: 1px solid var(--line); margin: 2rem 0; }
 }
 .site-footer p { margin: 0.75rem 0 0; }
 .social { display: flex; flex-wrap: wrap; justify-content: center; gap: 1.25rem 1rem; }
-/* Each group is a pixel-style box: square corners, a hard teal shadow and a teal label tab, like the logo */
-.social-group {
-  position: relative;
-  padding: 0.9rem 0.75rem 0.45rem;
-  border: 2px solid var(--text);
-  background: var(--bg);
-  box-shadow: 4px 4px 0 var(--accent);
-}
-.social-label {
-  position: absolute;
-  top: -0.7rem;
-  left: 50%;
-  transform: translateX(-50%);
-  padding: 0.05rem 0.45rem;
-  background: var(--accent);
-  color: var(--bg);
-  font-family: var(--mono);
-  font-size: 0.65rem;
-  letter-spacing: 0.06em;
-  text-transform: uppercase;
-  white-space: nowrap;
-}
+.social-group { padding: 0.9rem 0.75rem 0.45rem; }
+.social-label { left: 50%; transform: translateX(-50%); }
 .social-icons { display: flex; gap: 0.5rem; }
 .social a {
   display: inline-flex;
