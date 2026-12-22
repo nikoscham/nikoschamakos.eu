@@ -5,7 +5,7 @@ permalink: /about/
 ---
 
 <div class="bio">
-<img class="portrait" src="{{ '/assets/images/nikos.png' | relative_url }}" alt="Pixel-art portrait of Nikos" width="128" height="128">
+<img class="portrait" src="{{ '/assets/images/nikos.png' | relative_url }}" alt="Pixel-art portrait of Nikos" width="160" height="160">
 <div>
 <p class="lede">Chemical engineer, developer, tinkerer.</p>
 <p class="where">Athens, Greece</p>

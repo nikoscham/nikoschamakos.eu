@@ -93,11 +93,12 @@ a:hover { color: var(--accent); }
 .intro { padding: 0.5rem 0 0.5rem; color: var(--muted); }
 .intro p { margin: 0; }
 
-/* About page: small portrait beside a short intro; the text below runs full width */
+/* About page: small portrait beside a short intro; the text below runs full width.
+   The portrait is 80 pixel-art blocks: 160px and 80px keep the blocks crisp. */
 .portrait {
   flex: none;
-  width: 128px;
-  height: 128px;
+  width: 160px;
+  height: 160px;
   image-rendering: pixelated;
   border-radius: 6px;
 }
@@ -241,7 +242,7 @@ hr { border: 0; border-top: 1px solid var(--line); margin: 2rem 0; }
   html { font-size: 17px; }
   .site-title, .site-title:hover { font-size: 2rem; }
   .site-title img { width: 34px; height: 34px; }
-  .portrait { width: 96px; height: 96px; }
+  .portrait { width: 80px; height: 80px; }
   .bio { gap: 1rem; }
   .bio .lede { font-size: 1.15rem; }
   .post h1 { font-size: 1.6rem; }
