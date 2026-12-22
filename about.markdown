@@ -12,13 +12,14 @@ permalink: /about/
 </div>
 </div>
 
-I'm a Research and Development Engineer at the [Hellenic Research Centre for Metals (ELKEME)](https://www.elkeme.gr/),
-where I model industrial processes, such as aluminium annealing in furnaces, and use computational methods to solve
-engineering problems. Before that I did a PhD in Chemical Engineering at the National Technical University of Athens,
-on how droplets wet micro- and nano-structured surfaces ([research portfolio](https://users.ntua.gr/nhamakos/)).
+By day I'm an R&D engineer at the [Hellenic Research Centre for Metals (ELKEME)](https://www.elkeme.gr/), where I
+teach computers how aluminium behaves in very hot furnaces. Before that I spent a PhD at the National Technical
+University of Athens watching droplets sit on tiny structured surfaces, and working out why some of them roll off
+([the serious version](https://users.ntua.gr/nhamakos/)).
 
-I develop [FEAScript](https://feascript.com/), an open-source JavaScript library for finite element simulations.
+By night I build [FEAScript](https://feascript.com/), a JavaScript library for finite element simulations, because
+engineering software should run in a browser tab.
 
-Outside work I like electronics, programming and automation: old PCs, Linux, microcontrollers. I share some of my
-builds on [Instructables](https://www.instructables.com/member/nikoscham/), and this blog is where I write about
-them.
+The rest of the time I'm rescuing old PCs, installing Linux on things, and wiring up microcontrollers that mostly
+work. Some of those builds end up on [Instructables](https://www.instructables.com/member/nikoscham/). The rest,
+including the ones that didn't work, end up here.
