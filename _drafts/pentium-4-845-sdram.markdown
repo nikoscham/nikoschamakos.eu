@@ -18,8 +18,8 @@ The Pentium 4 series reached the 2 GHz milestone with some extraordinary prices
 for the time (see Table 1). Intel had already introduced a new socket (423) with
 the original Pentium 4, and now, not even a year after that, another one (478)
 was being introduced alongside the 1.9 and 2 GHz processors [[2]](#ref-2). Everything was set
-for the 2 GHz era. However, the tech industry didn't think enough about how to
-make these things affordable before they started selling them! We had a Ferrari
+for the 2 GHz era. Intel did have a cheaper platform planned, but it arrived two
+weeks later, on September 10, and it came with a catch [[3]](#ref-3). We had a Ferrari
 engine, and we needed the best tires we could find, but since we had already
 blown our budget on the engine, what was left for the average desktop user was
 the humble Intel 845 chipset with the old and trusted PC133 SDRAM. For those who
@@ -43,7 +43,7 @@ exotic bird! Never had one, so I stuck with the low-budget Ferrari!
 [[1]](#ref-1). The new 1.9 and 2.0 GHz chips came in both Socket 423 and Socket 478 versions [[2]](#ref-2).*
 
 So, say hi to the Ferrari with Fiat tires! This unholy creature here is a DFI
-NB32-SC dating back to 2001. It has the then-new Socket 478 for the latest
+NB32-SC, built around that 2001 chipset. It has the then-new Socket 478 for the latest
 Pentium 4 CPUs, but it strangles them because it uses slow, slow, and slow
 SDRAM. Does it run? Yes! Can I flex about my PC running at almost 2 GHz in the early
 2000s? Yes! Can I post it on Instagram? Yes... Oops, Instagram didn't exist back
@@ -54,7 +54,9 @@ may say, to have a Pentium 4. Instead of the expensive dual-channel RDRAM used
 by the high-end i850 chipset, it relied on good old PC133 SDRAM. And that's
 where the trap lies. The Pentium 4's 400 MHz effective front-side bus could
 theoretically transfer up to 3.2 GB/s of data. Meanwhile, PC133 SDRAM could
-deliver just 1.06 GB/s. In other words, Intel had built a highway capable of
+deliver just 1.06 GB/s, and in real tests even less: Tom's Hardware measured
+about 659 MB/s on an i845 with PC133, against 1,588 MB/s on the RDRAM i850, with
+the same 2 GHz Pentium 4 [[4]](#ref-4). In other words, Intel had built a highway capable of
 handling three lanes of traffic, only to connect it to a single-lane country
 road. But at least we could keep both kidneys in place.
 
@@ -82,8 +84,10 @@ locally built machine, the kind you would buy from a Greek computer shop in the 
 </figure>
 
 Inside, under a lot of dust, was the DFI board with a Spire CPU cooler, not Intel's stock one, and a Linkworld power
-supply that had seen better days. Under the cooler sat an Intel Celeron 1.70 GHz: a Pentium 4 with most of its cache
-cut away, a budget CPU in a budget board. The Pentium 4 in this build came later, from my own collection.
+supply that had seen better days. Under the cooler sat an Intel Celeron 1.70 GHz: a Pentium 4 with half its cache
+cut away (128 KB of L2 instead of 256 KB), a budget CPU in a budget board. Intel only released that Celeron in May
+2002, for $83 [[6]](#ref-6), so unless someone swapped the CPU, this PC was built when boards with DDR were already in
+the shops. The Pentium 4 in this build came later, from my own collection.
 
 <figure>
   <img src="{{ '/assets/images/posts/pentium-4/spire-cooler.jpg' | relative_url }}" alt="Close-up of a Spire CPU cooler, its fan blades and heatsink fins caked in dust" loading="lazy">
@@ -114,22 +118,21 @@ eye: the capacitors, the layout, the colors.
 </figure>
 
 The label tells the whole story: 1.9 GHz, 256 KB of L2 cache, a 400 MHz front-side bus and 1.75 V. This is an
-SL5VK, a Socket 478 Pentium 4 with the original 180 nm Willamette core, made in Costa Rica in 2001. Not quite the
+SL5VK, a Socket 478 Pentium 4 with the original 180 nm Willamette core, made in Costa Rica. Not quite the
 2 GHz flagship, but one step below it, and from the very same launch.
 
 ### The parts
-
-<!-- TODO: fill in the rest. Leave a row out if you don't know it. -->
 
 | Part          | What's inside                                        |
 | ------------- | ---------------------------------------------------- |
 | Motherboard   | DFI NB32-SC, Rev. B (Intel 845, Socket 478)          |
 | CPU           | Intel Pentium 4 1.9 GHz (SL5VK, Willamette, 256 KB L2) |
-| Memory        | TODO: size and sticks of PC133                       |
-| Graphics      | TODO: the AGP card                                   |
-| Storage       | TODO                                                 |
+| Memory        | 1 GB PC133 SDRAM, three sticks (Hynix, M.tec, Samsung) |
+| Graphics      | Sapphire Radeon 9550 (AGP)                           |
+| Sound         | Creative Sound Blaster Live! Value (CT4830)          |
+| Storage       | 240 GB Crucial SSD (through an IDE-to-SATA adapter), 160 GB Western Digital WD1600AAJB |
 | Power supply  | GPS-350EB-101 A, 350 W                               |
-| OS            | TODO                                                 |
+| OS            | Windows 98 and antiX                                 |
 
 <!-- TODO: confirm the power supply. The finished build has a 350 W GPS unit instead of the original 250 W Linkworld.
      Say why you swapped it: the 12 V rail, age, noise? -->
@@ -158,10 +161,11 @@ TODO: the case. Where did it come from, and why this one?
 **[Photo: the PC133 SDRAM stick(s), label visible]**
 
 Here they are: the tires. Plain PC133 SDRAM, the same memory a Pentium III would have been happy with a year
-earlier. TODO: how much memory, and how many sticks.
+earlier: 1 GB in three sticks, from Hynix, M.tec and Samsung.
 
-Intel knew this was a compromise. Only a few months later, at the start of 2002, a DDR version of the chipset
-(the 845D) arrived and the SDRAM boards quietly became the budget option of the budget option. TODO: one line on how
+Intel knew this was a compromise. Even on the day the i845 launched, Intel said that the i850 with RDRAM "continues
+to provide the maximum Pentium 4 processor performance" [[3]](#ref-3). Only four months later, on January 7, 2002,
+the 845 with DDR support (known as the 845D) arrived [[5]](#ref-5), and the SDRAM boards quietly became the budget option of the budget option. TODO: one line on how
 that feels, owning the "before" version.
 
 ## First boot
@@ -192,5 +196,9 @@ This is the first machine in a series. TODO: one line teasing the next PC.
 <ol class="references">
   <li id="ref-1">Anand Lal Shimpi, "<a href="https://web.archive.org/web/20130518115518/http://www.anandtech.com/show/818/3">Intel Pentium 4 2.0GHz: The clock strikes two</a>", page 3: Very Aggressive Pricing. AnandTech, August 27, 2001 (Wayback Machine copy).</li>
   <li id="ref-2">Anand Lal Shimpi, "<a href="https://web.archive.org/web/20150928203916/http://www.anandtech.com/show/818/2">Intel Pentium 4 2.0GHz: The clock strikes two</a>", page 2: Socket-478. AnandTech, August 27, 2001 (Wayback Machine copy).</li>
+  <li id="ref-3">Eric Grevstad, "<a href="https://www.internetnews.com/it-management/intel-officially-releases-i845-chipset/">Intel Officially Releases i845 Chipset</a>". InternetNews, September 10, 2001.</li>
+  <li id="ref-4">"<a href="https://www.tomshardware.com/reviews/intel-ddr,403-9.html">Intel Goes DDR – Do We Really Care?</a>", page 9. Tom's Hardware, December 17, 2001.</li>
+  <li id="ref-5">Intel, <a href="https://web.archive.org/web/20250708210000/https://www.intel.com/pressroom/archive/releases/2002/20020107comp.htm">press release on the Pentium 4 2.2 GHz and the 845 chipset with DDR support</a>. January 7, 2002 (Wayback Machine copy).</li>
+  <li id="ref-6">Intel, <a href="https://web.archive.org/web/20251005011325/https://www.intel.com/pressroom/archive/releases/2002/20020515comp.htm">press release on the Celeron 1.70 GHz</a>. May 15, 2002 (Wayback Machine copy).</li>
 </ol>
 
