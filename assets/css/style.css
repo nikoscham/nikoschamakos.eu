@@ -80,8 +80,8 @@ a:hover { color: var(--accent); }
   letter-spacing: -0.03em;
   border: 0;
 }
-/* Whole multiples of the logo's 16-pixel grid keep it crisp */
-.site-title img { width: 48px; height: 48px; image-rendering: pixelated; }
+/* Whole multiples of the logo's 17-pixel grid keep it crisp */
+.site-title img { width: 51px; height: 51px; image-rendering: pixelated; }
 .site-nav { display: flex; gap: 1.25rem; }
 .site-nav a {
   color: var(--muted);
@@ -198,7 +198,7 @@ hr { border: 0; border-top: 1px solid var(--line); margin: 2rem 0; }
 @media (max-width: 520px) {
   html { font-size: 17px; }
   .site-title, .site-title:hover { font-size: 2rem; }
-  .site-title img { width: 32px; height: 32px; }
+  .site-title img { width: 34px; height: 34px; }
   .post h1 { font-size: 1.6rem; }
   .post-list h2 { font-size: 1.3rem; }
 }
