@@ -9,7 +9,7 @@ permalink: /about/
 <div>
 <p class="lede">Chemical engineer, developer, tinkerer.</p>
 <p class="where">Athens, Greece</p>
-<p class="dino">Yes, that's a dinosaur behind me. They captured my imagination as a kid and never let go.
+<p class="dino">Yes, that's a dinosaur behind me. A childhood obsession.
 Life finds a way. So does Linux (and ancient PCs too!)</p>
 </div>
 </div>
