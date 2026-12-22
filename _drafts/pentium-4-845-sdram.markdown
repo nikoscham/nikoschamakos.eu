@@ -43,7 +43,7 @@ exotic bird! Never had one, so I stuck with the low-budget Ferrari!
 [[1]](#ref-1). The new 1.9 and 2.0 GHz chips came in both Socket 423 and Socket 478 versions [[2]](#ref-2).*
 
 So, say hi to the Ferrari with Fiat tires! This unholy creature here is a DFI
-NB32-SL dating back to 2001. It has the then-new Socket 478 for the latest
+NB32-SC dating back to 2001. It has the then-new Socket 478 for the latest
 Pentium 4 CPUs, but it strangles them because it uses slow, slow, and slow
 SDRAM. Does it run? Yes! Can I flex about my PC running at almost 2 GHz in the early
 2000s? Yes! Can I post it on Instagram? Yes... Oops, Instagram didn't exist back
@@ -76,52 +76,36 @@ locally built machine, the kind you would buy from a Greek computer shop in the 
   <figcaption>The only clue to who built it: a Quest Xpand badge, next to the Pentium 4 sticker.</figcaption>
 </figure>
 
+<figure>
+  <img src="{{ '/assets/images/posts/pentium-4/rear-io.jpg' | relative_url }}" alt="Rear I/O panel of the PC with PS/2, USB, serial, parallel and audio ports" loading="lazy">
+  <figcaption>The back of the donor: PS/2, USB, serial, parallel, audio and a game port.</figcaption>
+</figure>
+
 TODO: where you found it, and what you paid.
 
 Inside, under a lot of dust, was the DFI board with a Spire CPU cooler, not Intel's stock one, and a Linkworld
 power supply that had seen better days.
 
 <figure>
-  <img src="{{ '/assets/images/posts/pentium-4/donor-inside.jpg' | relative_url }}" alt="The DFI motherboard inside the donor PC, with a blue-labelled CPU cooler" loading="lazy">
-  <figcaption>The DFI NB32-SL as found, still in the donor case.</figcaption>
-</figure>
-
-<figure>
-  <img src="{{ '/assets/images/posts/pentium-4/spire-cooler.jpg' | relative_url }}" alt="The motherboard from above, with a dust-covered Spire CPU cooler next to the PCI slots" loading="lazy">
+  <img src="{{ '/assets/images/posts/pentium-4/spire-cooler.jpg' | relative_url }}" alt="Close-up of a Spire CPU cooler, its fan blades and heatsink fins caked in dust" loading="lazy">
   <figcaption>The Spire cooler, with twenty-odd years of dust between its fins.</figcaption>
 </figure>
 
 The original DFI setup sheet was still there too, lying on the floor of the case, where it had probably been since
-the day the PC was built.
-
-<figure>
-  <img src="{{ '/assets/images/posts/pentium-4/donor-manual.jpg' | relative_url }}" alt="Inside the donor PC, with the DFI setup sheet lying on the floor of the case" loading="lazy">
-  <figcaption>The DFI setup sheet, still in the case after all these years.</figcaption>
-</figure>
-
-<!-- TODO: the setup sheet says NB32-SC, but the post says NB32-SL. Check the sticker on the board. -->
-
-<figure>
-  <img src="{{ '/assets/images/posts/pentium-4/linkworld-psu.jpg' | relative_url }}" alt="Label of a Linkworld LPH6-250WP power supply" loading="lazy">
-  <figcaption>The original Linkworld LPH6-250WP: 250 W on paper, and only 10 A on the 12 V rail.</figcaption>
-</figure>
+the day the PC was built. It also settled the board's exact model: NB32-SC, the same name as on the small sticker
+on the board itself.
 
 ## Meet the machine
 
 <figure>
   <img src="{{ '/assets/images/posts/pentium-4/nb32-board.jpg' | relative_url }}" alt="DFI NB32 motherboard photographed from above" loading="lazy">
-  <figcaption>The DFI NB32-SL (Rev. A) out of the case: Socket 478 at the bottom, three DIMM slots for PC133 SDRAM on the left, one AGP and three PCI slots at the top.</figcaption>
+  <figcaption>The DFI NB32-SC (Rev. A) out of the case: Socket 478 at the bottom, three DIMM slots for PC133 SDRAM on the left, one AGP and three PCI slots at the top.</figcaption>
 </figure>
 
 The board is a compact ATX design. The Socket 478 sits close to the power circuitry at the bottom, next to three
 black DIMM slots for the PC133 SDRAM. Above them is the brown AGP slot for the graphics card and three white PCI
 slots, with the Intel 845 chip in the middle of it all under a small heatsink. TODO: anything else that catches your
 eye: the capacitors, the layout, the colors.
-
-<figure>
-  <img src="{{ '/assets/images/posts/pentium-4/rear-io.jpg' | relative_url }}" alt="Rear I/O panel of the PC with PS/2, USB, serial, parallel and audio ports" loading="lazy">
-  <figcaption>The back of a 2001 PC: PS/2, USB, serial, parallel, audio and a game port.</figcaption>
-</figure>
 
 ### The engine
 
@@ -140,7 +124,7 @@ SL5VK, a Socket 478 Pentium 4 with the original 180 nm Willamette core, made in 
 
 | Part          | What's inside                                        |
 | ------------- | ---------------------------------------------------- |
-| Motherboard   | DFI NB32-SL, Rev. A (Intel 845, Socket 478)          |
+| Motherboard   | DFI NB32-SC, Rev. A (Intel 845, Socket 478)          |
 | CPU           | Intel Pentium 4 1.9 GHz (SL5VK, Willamette, 256 KB L2) |
 | Memory        | TODO: size and sticks of PC133                       |
 | Graphics      | TODO: the AGP card                                   |
@@ -150,6 +134,11 @@ SL5VK, a Socket 478 Pentium 4 with the original 180 nm Willamette core, made in 
 
 <!-- TODO: confirm the power supply. The finished build has a 350 W GPS unit instead of the original 250 W Linkworld.
      Say why you swapped it: the 12 V rail, age, noise? -->
+
+<figure>
+  <img src="{{ '/assets/images/posts/pentium-4/linkworld-psu.jpg' | relative_url }}" alt="Label of a Linkworld LPH6-250WP power supply" loading="lazy">
+  <figcaption>The original Linkworld LPH6-250WP: 250 W on paper, and only 10 A on the 12 V rail.</figcaption>
+</figure>
 
 ## A new home
 
