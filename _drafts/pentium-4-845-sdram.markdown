@@ -63,9 +63,9 @@ road. But at least we could keep both kidneys in place.
 I didn't buy this board on its own. I bought a whole PC, just to get the motherboard out of it.
 
 I found it on Vendora, the Greek second-hand marketplace, in May 2024. The listing was as plain as the box: "Used
-old desktop (Pentium 4 / mPGA478B / 768 MB RAM)", for €30. For that I got the board, a CPU, 768 MB of RAM, two
-optical drives and a floppy drive. The "Pentium 4" part turned out to be only half true, but more on that in a
-moment.
+old desktop (Pentium 4 / mPGA478B / 768 MB RAM)", for €30. For that I got the board, a CPU, some memory, two optical
+drives and a floppy drive. The listing got two things wrong, though: there was less than 768 MB of RAM inside, and
+the "Pentium 4" part turned out to be only half true. More on that in a moment.
 
 <figure>
   <img src="{{ '/assets/images/posts/pentium-4/donor-pc.jpg' | relative_url }}" alt="A beige tower PC from the early 2000s" loading="lazy">
