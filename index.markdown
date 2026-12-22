@@ -2,4 +2,4 @@
 layout: home
 ---
 
-Old hardware, Linux and engineering notes. And dinosaurs. More [about me](/about/).
+Old hardware, Linux and engineering notes... and dinosaurs. More [about me](/about/).
