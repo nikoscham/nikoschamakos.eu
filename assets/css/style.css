@@ -181,7 +181,8 @@ hr { border: 0; border-top: 1px solid var(--line); margin: 2rem 0; }
   text-align: center;
 }
 .site-footer p { margin: 0.75rem 0 0; }
-.social { display: flex; justify-content: center; gap: 1rem; }
+.social { display: flex; flex-wrap: wrap; justify-content: center; gap: 0.5rem 2rem; }
+.social-group { display: flex; gap: 1rem; }
 .social a {
   display: inline-flex;
   padding: 0.4rem;
