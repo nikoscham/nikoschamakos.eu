@@ -111,13 +111,21 @@ a:hover { color: var(--accent); }
 .bio .lede { font-size: 1.35rem; font-weight: 600; line-height: 1.3; }
 .bio .where { margin-top: 0.3rem; color: var(--muted); font-size: 0.95rem; }
 
-/* Short openers in About paragraphs ("By day"), in the same type as the footer labels */
+/* Short openers in About paragraphs ("By day"): small teal tabs, like the pixel-box labels */
 .lead-in {
-  color: var(--accent);
+  display: inline-block;
+  margin-right: 0.15rem;
+  padding: 0.05rem 0.4rem;
+  background: var(--accent);
+  color: var(--bg);
   font-family: var(--mono);
-  font-size: 0.85em;
+  font-size: 0.72em;
   font-weight: 600;
-  letter-spacing: 0.02em;
+  line-height: 1.5;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  vertical-align: 0.12em;
+  box-shadow: 2px 2px 0 var(--text);
 }
 
 /* Pixel box: square corners, a hard teal shadow and a teal label tab, like the NC logo.
