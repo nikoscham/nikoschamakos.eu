@@ -15,9 +15,9 @@ engineering problems.
 
 I develop [FEAScript](https://feascript.com/), an open-source JavaScript library for finite element simulations.
 
-Outside work I like electronics, programming and automation: old PCs, Linux, microcontrollers. My
-[Dual Automatic Watch Winder](https://www.instructables.com/member/nikoscham/) on Instructables is one of those
-weekend projects. This blog is where I write about them. I'm based in Athens, Greece.
+Outside work I like electronics, programming and automation: old PCs, Linux, microcontrollers. I share some of my
+builds on [Instructables](https://www.instructables.com/member/nikoscham/), and this blog is where I write about
+them. I'm based in Athens, Greece.
 </div>
 </div>
 
