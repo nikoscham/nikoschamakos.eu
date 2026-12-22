@@ -45,7 +45,7 @@ exotic bird! Never had one, so I stuck with the low-budget Ferrari!
 So, say hi to the Ferrari with Fiat tires! This unholy creature here is a DFI
 NB32-SL dating back to 2001. It has the then-new Socket 478 for the latest
 Pentium 4 CPUs, but it strangles them because it uses slow, slow, and slow
-SDRAM. Does it run? Yes! Can I flex about my PC running at 2 GHz in the early
+SDRAM. Does it run? Yes! Can I flex about my PC running at almost 2 GHz in the early
 2000s? Yes! Can I post it on Instagram? Yes... Oops, Instagram didn't exist back
 in 2001! But does it run well? Well, let's see.
 
