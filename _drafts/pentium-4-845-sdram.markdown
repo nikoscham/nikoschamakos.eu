@@ -28,19 +28,22 @@ platform with RDRAM. Yes, Rambus RAM! I kept reading about that mysterious piece
 of hardware in tech magazines at the time, but I thought it was some kind of
 exotic bird! Never had one, so I stuck with the low-budget Ferrari!
 
-| Pentium 4 | Price in July 2001 | Price on August 27, 2001 |
-| --------- | -----------------: | -----------------------: |
-| 1.3 GHz   | $162               | $133                     |
-| 1.4 GHz   | $169               | $133                     |
-| 1.5 GHz   | $233               | $133                     |
-| 1.6 GHz   | $294               | $163                     |
-| 1.7 GHz   | $335               | $193                     |
-| 1.8 GHz   | $562               | $256                     |
-| 1.9 GHz   | (not yet out)      | $375                     |
-| 2.0 GHz   | (not yet out)      | $562                     |
-
-*Table 1: Pentium 4 prices before and on the day of the 2 GHz launch, as listed by AnandTech
-[[1]](#ref-1). The new 1.9 and 2.0 GHz chips came in both Socket 423 and Socket 478 versions [[2]](#ref-2).*
+<figure>
+<table>
+  <thead><tr><th>Pentium 4</th><th class="num">July 2001</th><th class="num">August 27, 2001</th><th class="num">Price cut</th></tr></thead>
+  <tbody>
+    <tr><td>1.3 GHz</td><td class="num">$162</td><td class="num">$133</td><td class="num">−18%</td></tr>
+    <tr><td>1.4 GHz</td><td class="num">$169</td><td class="num">$133</td><td class="num">−21%</td></tr>
+    <tr><td>1.5 GHz</td><td class="num">$233</td><td class="num">$133</td><td class="num">−43%</td></tr>
+    <tr><td>1.6 GHz</td><td class="num">$294</td><td class="num">$163</td><td class="num">−45%</td></tr>
+    <tr><td>1.7 GHz</td><td class="num">$335</td><td class="num">$193</td><td class="num">−42%</td></tr>
+    <tr><td>1.8 GHz</td><td class="num">$562</td><td class="num">$256</td><td class="num">−54%</td></tr>
+    <tr class="mine"><td>1.9 GHz <span class="note">(the one in maeon)</span></td><td class="num">—</td><td class="num">$375</td><td class="num">new</td></tr>
+    <tr><td>2.0 GHz</td><td class="num">—</td><td class="num">$562</td><td class="num">new</td></tr>
+  </tbody>
+</table>
+<figcaption>Table 1: Pentium 4 prices a month before and on the day of the 2 GHz launch, as listed by AnandTech <a href="#ref-1">[1]</a>. A dash means the chip wasn't out yet. The new 1.9 and 2.0 GHz chips came in both Socket 423 and Socket 478 versions <a href="#ref-2">[2]</a>.</figcaption>
+</figure>
 
 So, say hi to the Ferrari with Fiat tires! This unholy creature here is a DFI
 NB32-SC, built around that 2001 chipset. It has the then-new Socket 478 for the latest
@@ -100,7 +103,7 @@ on the board itself.
 
 ## Meet the machine
 
-<figure>
+<figure class="tall">
   <img src="{{ '/assets/images/posts/pentium-4/nb32-board.jpg' | relative_url }}" alt="DFI NB32 motherboard photographed from above" loading="lazy">
   <figcaption>The DFI NB32-SC (Rev. B) out of the case: Socket 478 at the bottom, three DIMM slots for PC133 SDRAM on the left, one AGP and three PCI slots at the top.</figcaption>
 </figure>
@@ -144,9 +147,9 @@ SL5VK, a Socket 478 Pentium 4 with the original 180 nm Willamette core, made in 
 
 ## A new home
 
-<figure>
-  <img src="{{ '/assets/images/posts/pentium-4/new-case.jpg' | relative_url }}" alt="A white and grey tower case with a DFI badge, a floppy drive and two optical drives" loading="lazy">
-  <figcaption>The new case, with a floppy drive, two optical drives and the right stickers.</figcaption>
+<figure class="tall">
+  <img src="{{ '/assets/images/posts/pentium-4/new-case.jpg' | relative_url }}" alt="A white and grey tower case with a CD-RW drive, a floppy drive, a retro inside sticker, and DFI and intel inside pentium 4 badges" loading="lazy">
+  <figcaption>maeon's new face: one CD-RW drive, a floppy drive and the right stickers.</figcaption>
 </figure>
 
 TODO: the case. Where did it come from, and why this one?
@@ -168,6 +171,69 @@ to provide the maximum Pentium 4 processor performance" [[3]](#ref-3). Only four
 the 845 with DDR support (known as the 845D) arrived [[5]](#ref-5), and the SDRAM boards quietly became the budget option of the budget option. TODO: one line on how
 that feels, owning the "before" version.
 
+## Why on earth SDRAM?
+
+You may ask: why would Intel put its shiny new 2 GHz engine on tires from the Pentium III days? Well, it wasn't
+really a choice. Three things pushed Intel there.
+
+First, money. RDRAM was expensive. Like, really expensive. In March 2001, the cheapest 256 MB of PC800 RDRAM that
+AnandTech could find cost $377. The same 256 MB of PC133 SDRAM cost $94.50, or just $66 if you could live with
+slower timings [[7]](#ref-7). That's four to almost six times the price for the same amount of memory!
+
+Second, a contract. Intel had signed a deal with Rambus, and according to The Register, its terms "forbade Intel
+from releasing products based on competing memory technologies before the end of 2001" [[8]](#ref-8). Competing
+memory, as in DDR. Intel said the contract had nothing to do with it, so let's call this one "reported, not proven".
+<!-- TODO verify: Intel's denial is from Computerworld (https://www.computerworld.com/article/1354884/amd-intel-up-the-ante-on-desktop-speed.html), not yet read in full. -->
+
+Third, VIA. VIA didn't wait for anyone. It released its own DDR chipsets for the Pentium 4 without Intel's
+license, and Intel took VIA to court on September 7, 2001 [[9]](#ref-9). That's three days before the i845
+launched. Coincidence? I don't think so!
+
+So SDRAM wasn't the plan. It was a spare set of tires, good enough to get the Ferrari out of the garage while the
+real ones were stuck between lawyers and memory makers. And look how fast everything moved:
+
+<figure>
+<table>
+  <thead><tr><th>Date</th><th>What happened</th><th class="num">Price</th></tr></thead>
+  <tbody>
+    <tr><td>November 20, 2000</td><td>The first Pentium 4 (1.5 GHz, Socket 423) <a href="#ref-10">[10]</a></td><td class="num">$819</td></tr>
+    <tr><td>August 27, 2001</td><td>Pentium 4 at 1.9 and 2.0 GHz, and the new Socket 478 <a href="#ref-11">[11]</a></td><td class="num">$375 / $562</td></tr>
+    <tr class="mine"><td>September 10, 2001</td><td>The Intel 845 chipset, with PC133 SDRAM <a href="#ref-3">[3]</a></td><td class="num">$42</td></tr>
+    <tr><td>January 7, 2002</td><td>The Intel 845 with DDR <a href="#ref-5">[5]</a></td><td class="num">$39</td></tr>
+    <tr><td>May 15, 2002</td><td>Celeron 1.7 GHz, the CPU of my donor PC <a href="#ref-6">[6]</a></td><td class="num">$83</td></tr>
+  </tbody>
+</table>
+<figcaption>Table 2: From the first Pentium 4 to the 845 with DDR. Prices are Intel's, per 1,000 chips. Socket 423 lasted less than a year.</figcaption>
+</figure>
+<!-- TODO verify: the $42 price of the i845 is from Intel's press release of September 10, 2001 (www.intel.com/pressroom/archive/releases/2001/20010910comp.htm, no Wayback copy found). Check that InternetNews [3] gives it too, or find a copy. -->
+
+## How bad was it back then?
+
+In December 2001, Tom's Hardware ran the test I would have loved to run back then: one 2 GHz Pentium 4, moved from
+board to board, on every chipset of the day [[4]](#ref-4). Same engine, different tires. Here's what came out:
+
+<figure>
+  <img src="{{ '/assets/images/posts/pentium-4/memory-bandwidth.svg' | relative_url }}" alt="Bar chart of memory bandwidth with a Pentium 4: 659 MB/s on the i845 with PC133 SDRAM, 1,144 on the i845 with DDR266 and 1,588 on the i850 with PC800 RDRAM, measured by Tom's Hardware in 2001, and 621 MB/s on maeon in 2026. Dashed lines mark the PC133 peak of 1,066 MB/s and the Pentium 4 bus at 3,200 MB/s." loading="lazy">
+  <figcaption>Memory bandwidth with a Pentium 4, measured by Tom's Hardware in 2001 <a href="#ref-4">[4]</a>, and maeon in 2026. Tom's used Sandra and I used STREAM, so the two numbers are close relatives, not twins.</figcaption>
+</figure>
+
+Look at that! The i850 with RDRAM moved almost two and a half times more data than the i845 with PC133. And here's
+the funny part: in the CPU test, all three boards scored the same, 2,442, 2,462 and 2,456 points in Dhrystone
+[[4]](#ref-4). The engine was fine. It was the tires! And my own board, 25 years later? 621 MB/s. Fiat tires stay
+Fiat tires.
+
+OK, but what did that mean in practice? Games, of course:
+
+<figure>
+  <img src="{{ '/assets/images/posts/pentium-4/quake3-640.svg' | relative_url }}" alt="Bar chart of Quake III Arena at 640 by 480 with a Pentium 4 2.0 GHz: 190.4 frames per second on the i845 with PC133 SDRAM, 240.3 on the i845 with DDR266 and 253.4 on the i850 with PC800 RDRAM." loading="lazy">
+  <figcaption>Quake III Arena at 640×480 with the same Pentium 4 2.0 GHz on each chipset, measured by Tom's Hardware in 2001 <a href="#ref-4">[4]</a>.</figcaption>
+</figure>
+
+In Quake III, the i845 lost a quarter of the frames compared to the i850. DivX encoding was 24% slower, and even
+office work lost 9% [[4]](#ref-4). Back in July 2001, before the i845 was even out, Tom's Hardware had put it more
+bluntly: a 1.7 GHz Pentium 4 on the i845 performed like a 1.4 or 1.5 GHz Pentium 4 on the i850, or like an Athlon
+at 1.2 GHz [[12]](#ref-12). So you paid for 1.7 GHz and drove home with 1.4. Ouch!
+
 ## First boot
 
 **[Photo: the POST screen or the BIOS]**
@@ -175,15 +241,58 @@ that feels, owning the "before" version.
 TODO: what happened when you pressed the power button. Did it boot first time? Did anything need replacing: the
 CMOS battery, a fan, the capacitors? What did the BIOS say about the CPU and the memory?
 
+The BIOS itself has a story to tell. It's an Award BIOS dated September 25, 2001, just two weeks after the i845
+launched, and it still introduces the machine as "infoquest", the company behind the Quest Xpand.
+
 ## So, how fast is it?
 
-TODO: the numbers. A few ideas that show the "Ferrari with Fiat tires" problem nicely:
+First, the tires. I ran STREAM, the standard memory bandwidth test, under Linux. Its best result was about
+620 MB/s. The Pentium 4's front-side bus can move 3.2 GB/s, and even PC133 itself is rated at 1.06 GB/s, so the
+memory delivers less than a fifth of what the CPU could take. In 2001, Tom's Hardware measured 659 MB/s on an i845
+with PC133 [[4]](#ref-4), so 25 years later the board does exactly what it did when it was new.
 
-- a memory bandwidth test, to see how far below the 3.2 GB/s of the front-side bus the SDRAM really lands
-- a CPU-only test, where the 1.9 GHz clock gets to shine
-- a game or a 3D benchmark from the era, where both matter
+<figure>
+  <img src="{{ '/assets/images/posts/pentium-4/stream.png' | relative_url }}" alt="A terminal window showing STREAM results on maeon: Copy 508.6, Scale 529.3, Add 626.5 and Triad 620.9 MB/s">
+  <figcaption>STREAM on maeon: about 620 MB/s, the Fiat tires in numbers.</figcaption>
+</figure>
 
-**[Photo or screenshot: the benchmark results]**
+| Test (antiX, median of 3 runs) | Result |
+|---|---|
+| STREAM Triad, memory bandwidth | 621 MB/s |
+| 7-Zip, compression and decompression | 688 MIPS |
+| Pi to 3,000 digits with bc | 25.3 s |
+| Compiling Lua 5.4.7 | 83.9 s |
+| OpenSSL AES-128 | 80.9 MB/s |
+| Disk, writing and reading 1 GB | 76 / 88 MB/s |
+
+But where exactly do the Fiat tires start? To find out, I ran a small test of my own: the same STREAM-style
+calculation, starting with data so small it fits inside the CPU, and growing it until it only fits in the RAM.
+
+<figure>
+  <img src="{{ '/assets/images/posts/pentium-4/cache-curve.svg' | relative_url }}" alt="Line chart of memory bandwidth on maeon against data size: about 9,000 MB/s while the data fits in the 256 KB L2 cache, then a sharp drop to about 560 MB/s once it has to come from the PC133 SDRAM." loading="lazy">
+  <figcaption>Memory bandwidth on maeon as the data grows. Inside the Pentium 4's 256 KB L2 cache, about 9,000 MB/s. From the PC133 SDRAM, about 560 MB/s.</figcaption>
+</figure>
+
+There's the whole story in one line! As long as the data fits in the Pentium 4's 256 KB cache, it flies at about
+9,000 MB/s. The moment it doesn't, it falls off a cliff to about 560 MB/s. That's 16 times slower. The Ferrari
+runs fine on its own fuel tank, but every trip to the RAM is a trip down the country road.
+
+You can see it in 7-Zip too. With a small dictionary that fits in the cache, compression ran at 947 MIPS. With a
+big one that lives in the RAM, it dropped to 684. Decompression, which doesn't need much memory, didn't care at all.
+
+And one more bottleneck I didn't expect: the disk. The SSD sits behind an IDE-to-SATA adapter, and the board's IDE
+controller tops out at 100 MB/s (ATA/100). So my modern SSD wrote at 76 MB/s and read at 88 MB/s. Not bad, but
+that's an SSD wearing Fiat tires too!
+
+TODO: a line or two on the CPU numbers, maybe next to the same tests on a modern PC.
+
+The graphics card was a story of its own. In Windows 98, the Radeon 9550 runs perfectly with ATI's own driver. On
+modern Linux, its 3D never makes it to the screen. The open-source driver garbles the desktop over AGP until you
+tell it to treat the card like a plain PCI card, and even then current Linux can draw 3D on the card but can't show
+it in a window, so every 3D program falls back to the CPU. The Pentium 4 drew glxgears on its own at about 70 frames
+per second.
+
+TODO: the 3D numbers from Windows 98 (Quake III, 3DMark2001), where the Radeon gets to work.
 
 ## Verdict
 
@@ -197,8 +306,14 @@ This is the first machine in a series. TODO: one line teasing the next PC.
   <li id="ref-1">Anand Lal Shimpi, "<a href="https://web.archive.org/web/20130518115518/http://www.anandtech.com/show/818/3">Intel Pentium 4 2.0GHz: The clock strikes two</a>", page 3: Very Aggressive Pricing. AnandTech, August 27, 2001 (Wayback Machine copy).</li>
   <li id="ref-2">Anand Lal Shimpi, "<a href="https://web.archive.org/web/20150928203916/http://www.anandtech.com/show/818/2">Intel Pentium 4 2.0GHz: The clock strikes two</a>", page 2: Socket-478. AnandTech, August 27, 2001 (Wayback Machine copy).</li>
   <li id="ref-3">Eric Grevstad, "<a href="https://www.internetnews.com/it-management/intel-officially-releases-i845-chipset/">Intel Officially Releases i845 Chipset</a>". InternetNews, September 10, 2001.</li>
-  <li id="ref-4">"<a href="https://www.tomshardware.com/reviews/intel-ddr,403-9.html">Intel Goes DDR – Do We Really Care?</a>", page 9. Tom's Hardware, December 17, 2001.</li>
+  <li id="ref-4">"<a href="https://www.tomshardware.com/reviews/intel-ddr,403-9.html">Intel Goes DDR – Do We Really Care?</a>", pages 6–11 (memory bandwidth on page 9). Tom's Hardware, December 17, 2001.</li>
   <li id="ref-5">Intel, <a href="https://web.archive.org/web/20250708210000/https://www.intel.com/pressroom/archive/releases/2002/20020107comp.htm">press release on the Pentium 4 2.2 GHz and the 845 chipset with DDR support</a>. January 7, 2002 (Wayback Machine copy).</li>
   <li id="ref-6">Intel, <a href="https://web.archive.org/web/20251005011325/https://www.intel.com/pressroom/archive/releases/2002/20020515comp.htm">press release on the Celeron 1.70 GHz</a>. May 15, 2002 (Wayback Machine copy).</li>
+  <li id="ref-7">"<a href="https://web.archive.org/web/20240903211133/https://www.anandtech.com/show/727/2">Weekly Memory &amp; Motherboard Price Guide: March 2001 1st Edition</a>", page 2. AnandTech, March 2, 2001 (Wayback Machine copy).</li>
+  <li id="ref-8">Tony Smith, "<a href="https://www.theregister.com/2001/09/17/intel_renews_rambus_patent_licence/">Intel renews Rambus patent licence</a>". The Register, September 17, 2001.</li>
+  <li id="ref-9">"<a href="https://www.computerweekly.com/news/2240042277/Intel-sues-Via-over-P4-chipsets">Intel sues Via over P4 chipsets</a>". Computer Weekly, September 2001.</li>
+  <li id="ref-10">Richard Richtmyer, "<a href="https://web.archive.org/web/20011009124735/http://money.cnn.com:80/2000/11/20/technology/intel/">Intel rolls out Pentium 4</a>". CNNfn, November 20, 2000 (Wayback Machine copy).</li>
+  <li id="ref-11">Intel, <a href="https://web.archive.org/web/20250708151503/https://www.intel.com/pressroom/archive/releases/2001/20010827comp.htm">press release on the Pentium 4 at 2 GHz</a>. August 27, 2001 (Wayback Machine copy).</li>
+  <li id="ref-12">"<a href="https://web.archive.org/web/20260904134142/https://www.tomshardware.com/reviews/brookdale,340-10.html">First Look At Brookdale – Intel's Upcoming 845 Chipset</a>", page 10. Tom's Hardware, July 2, 2001 (Wayback Machine copy).</li>
 </ol>
 
