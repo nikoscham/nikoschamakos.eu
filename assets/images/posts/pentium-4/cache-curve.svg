@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 340" width="720" height="340" role="img" aria-label="Memory bandwidth on maeon by data size">
+<style>text{font-family:-apple-system,BlinkMacSystemFont,"Helvetica Neue",Helvetica,Arial,sans-serif;fill:#1f2328}.m{fill:#6b6f76}.grid{stroke:#ebe6da;stroke-width:1}.ref{stroke:#6b6f76;stroke-width:1.5;stroke-dasharray:4 4}.line{stroke:#0f766e;stroke-width:2;fill:none}.dot{fill:#0f766e;stroke:#fffdf9;stroke-width:2}@media (prefers-color-scheme:dark){text{fill:#e6e6e6}.m{fill:#9aa0a6}.grid{stroke:#26302f}.ref{stroke:#9aa0a6}.line{stroke:#2dd4bf}.dot{fill:#2dd4bf;stroke:#141a1a}}</style>
+<text x="0" y="20" font-size="16" font-weight="600">Memory bandwidth on maeon by data size</text>
+<line class="grid" x1="70" y1="280.0" x2="690" y2="280.0"/>
+<text class="m" x="62" y="284.0" font-size="12" text-anchor="end">0</text>
+<line class="grid" x1="70" y1="234.0" x2="690" y2="234.0"/>
+<text class="m" x="62" y="238.0" font-size="12" text-anchor="end">2,000</text>
+<line class="grid" x1="70" y1="188.0" x2="690" y2="188.0"/>
+<text class="m" x="62" y="192.0" font-size="12" text-anchor="end">4,000</text>
+<line class="grid" x1="70" y1="142.0" x2="690" y2="142.0"/>
+<text class="m" x="62" y="146.0" font-size="12" text-anchor="end">6,000</text>
+<line class="grid" x1="70" y1="96.0" x2="690" y2="96.0"/>
+<text class="m" x="62" y="100.0" font-size="12" text-anchor="end">8,000</text>
+<line class="grid" x1="70" y1="50.0" x2="690" y2="50.0"/>
+<text class="m" x="62" y="54.0" font-size="12" text-anchor="end">10,000</text>
+<text class="m" x="105.2" y="298" font-size="12" text-anchor="middle">4 KB</text>
+<text class="m" x="246.0" y="298" font-size="12" text-anchor="middle">64 KB</text>
+<text class="m" x="386.9" y="298" font-size="12" text-anchor="middle">1 MB</text>
+<text class="m" x="527.7" y="298" font-size="12" text-anchor="middle">16 MB</text>
+<text class="m" x="668.5" y="298" font-size="12" text-anchor="middle">256 MB</text>
+<text class="m" x="690" y="326" font-size="12" text-anchor="end">data size (three arrays together)</text>
+<text class="m" x="70" y="36" font-size="12">MB/s</text>
+<line class="ref" x1="316.5" y1="50" x2="316.5" y2="280"/>
+<text class="m" x="322.5" y="62" font-size="11.5">256 KB L2 cache</text>
+<polyline class="line" points="90.6,58.4 125.8,57.8 161.0,75.5 196.2,74.3 231.4,71.7 266.6,75.1 301.8,239.1 337.1,265.6 372.3,267.0 407.5,266.9 442.7,266.9 477.9,267.4 548.3,266.3 618.7,267.2 662.8,267.1"/>
+<circle class="dot" cx="90.6" cy="58.4" r="4"><title>3 KB: 9,634 MB/s</title></circle>
+<circle class="dot" cx="125.8" cy="57.8" r="4"><title>6 KB: 9,661 MB/s</title></circle>
+<circle class="dot" cx="161.0" cy="75.5" r="4"><title>12 KB: 8,893 MB/s</title></circle>
+<circle class="dot" cx="196.2" cy="74.3" r="4"><title>24 KB: 8,946 MB/s</title></circle>
+<circle class="dot" cx="231.4" cy="71.7" r="4"><title>48 KB: 9,056 MB/s</title></circle>
+<circle class="dot" cx="266.6" cy="75.1" r="4"><title>96 KB: 8,908 MB/s</title></circle>
+<circle class="dot" cx="301.8" cy="239.1" r="4"><title>192 KB: 1,776 MB/s</title></circle>
+<circle class="dot" cx="337.1" cy="265.6" r="4"><title>384 KB: 625 MB/s</title></circle>
+<circle class="dot" cx="372.3" cy="267.0" r="4"><title>768 KB: 567 MB/s</title></circle>
+<circle class="dot" cx="407.5" cy="266.9" r="4"><title>1,536 KB: 569 MB/s</title></circle>
+<circle class="dot" cx="442.7" cy="266.9" r="4"><title>3,072 KB: 568 MB/s</title></circle>
+<circle class="dot" cx="477.9" cy="267.4" r="4"><title>6,144 KB: 549 MB/s</title></circle>
+<circle class="dot" cx="548.3" cy="266.3" r="4"><title>24,576 KB: 595 MB/s</title></circle>
+<circle class="dot" cx="618.7" cy="267.2" r="4"><title>98,304 KB: 556 MB/s</title></circle>
+<circle class="dot" cx="662.8" cy="267.1" r="4"><title>234,375 KB: 559 MB/s</title></circle>
+<text x="93.9" y="103.8" font-size="13" font-weight="600">about 9,000 MB/s in the cache</text>
+<text x="441.5" y="252.9" font-size="13" font-weight="600">about 560 MB/s from PC133</text>
+</svg>
