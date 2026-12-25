@@ -148,7 +148,7 @@ SL5VK, a Socket 478 Pentium 4 with the original 180 nm Willamette core, made in 
 ## A new home
 
 <figure class="tall">
-  <img src="{{ '/assets/images/posts/pentium-4/new-case.jpg' | relative_url }}" alt="A white and grey tower case with a CD-RW drive, a floppy drive, a retro inside sticker, and DFI and intel inside pentium 4 badges" loading="lazy">
+  <img src="{{ '/assets/images/posts/pentium-4/new-case.jpg' | relative_url }}" alt="A white and gray tower case with a CD-RW drive, a floppy drive, a retro inside sticker, and DFI and intel inside pentium 4 badges" loading="lazy">
   <figcaption>maeon's new face: one CD-RW drive, a floppy drive and the right stickers.</figcaption>
 </figure>
 
