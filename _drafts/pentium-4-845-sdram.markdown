@@ -182,8 +182,7 @@ slower timings [[7]](#ref-7). That's four to almost six times the price for the 
 
 Second, a contract. Intel had signed a deal with Rambus, and according to The Register, its terms "forbade Intel
 from releasing products based on competing memory technologies before the end of 2001" [[8]](#ref-8). Competing
-memory, as in DDR. Intel said the contract had nothing to do with it, so let's call this one "reported, not proven".
-<!-- TODO verify: Intel's denial is from Computerworld (https://www.computerworld.com/article/1354884/amd-intel-up-the-ante-on-desktop-speed.html), not yet read in full. -->
+memory, as in DDR. Intel said the contract had nothing to do with it [[13]](#ref-13), so let's call this one "reported, not proven".
 
 Third, VIA. VIA didn't wait for anyone. It released its own DDR chipsets for the Pentium 4 without Intel's
 license, and Intel took VIA to court on September 7, 2001 [[9]](#ref-9). That's three days before the i845
@@ -198,14 +197,13 @@ real ones were stuck between lawyers and memory makers. And look how fast everyt
   <tbody>
     <tr><td>November 20, 2000</td><td>The first Pentium 4 (1.5 GHz, Socket 423) <a href="#ref-10">[10]</a></td><td class="num">$819</td></tr>
     <tr><td>August 27, 2001</td><td>Pentium 4 at 1.9 and 2.0 GHz, and the new Socket 478 <a href="#ref-11">[11]</a></td><td class="num">$375 / $562</td></tr>
-    <tr class="mine"><td>September 10, 2001</td><td>The Intel 845 chipset, with PC133 SDRAM <a href="#ref-3">[3]</a></td><td class="num">$42</td></tr>
+    <tr class="mine"><td>September 10, 2001</td><td>The Intel 845 chipset, with PC133 SDRAM <a href="#ref-3">[3]</a> <a href="#ref-14">[14]</a></td><td class="num">$42</td></tr>
     <tr><td>January 7, 2002</td><td>The Intel 845 with DDR <a href="#ref-5">[5]</a></td><td class="num">$39</td></tr>
     <tr><td>May 15, 2002</td><td>Celeron 1.7 GHz, the CPU of my donor PC <a href="#ref-6">[6]</a></td><td class="num">$83</td></tr>
   </tbody>
 </table>
 <figcaption>Table 2: From the first Pentium 4 to the 845 with DDR. Prices are Intel's, per 1,000 chips. Socket 423 lasted less than a year.</figcaption>
 </figure>
-<!-- TODO verify: the $42 price of the i845 is from Intel's press release of September 10, 2001 (www.intel.com/pressroom/archive/releases/2001/20010910comp.htm, no Wayback copy found). Check that InternetNews [3] gives it too, or find a copy. -->
 
 ## How bad was it back then?
 
@@ -315,5 +313,7 @@ This is the first machine in a series. TODO: one line teasing the next PC.
   <li id="ref-10">Richard Richtmyer, "<a href="https://web.archive.org/web/20011009124735/http://money.cnn.com:80/2000/11/20/technology/intel/">Intel rolls out Pentium 4</a>". CNNfn, November 20, 2000 (Wayback Machine copy).</li>
   <li id="ref-11">Intel, <a href="https://web.archive.org/web/20250708151503/https://www.intel.com/pressroom/archive/releases/2001/20010827comp.htm">press release on the Pentium 4 at 2 GHz</a>. August 27, 2001 (Wayback Machine copy).</li>
   <li id="ref-12">"<a href="https://web.archive.org/web/20260904134142/https://www.tomshardware.com/reviews/brookdale,340-10.html">First Look At Brookdale – Intel's Upcoming 845 Chipset</a>", page 10. Tom's Hardware, July 2, 2001 (Wayback Machine copy).</li>
+  <li id="ref-13">Douglas F. Gray, "<a href="https://www.computerworld.com/article/1354884/amd-intel-up-the-ante-on-desktop-speed.html">AMD, Intel up the ante on desktop speed</a>". Computerworld, January 7, 2002.</li>
+  <li id="ref-14">"<a href="https://pc.watch.impress.co.jp/docs/article/20010911/intel.htm">Intel officially announces the 845 chipset with SDRAM support for the Pentium 4</a>" (in Japanese), for the price of $42. PC Watch, September 11, 2001.</li>
 </ol>
 
