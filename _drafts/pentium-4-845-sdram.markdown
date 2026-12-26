@@ -236,8 +236,12 @@ at 1.2 GHz [[12]](#ref-12). So you paid for 1.7 GHz and drove home with 1.4. Ouc
 
 **[Photo: the POST screen or the BIOS]**
 
-TODO: what happened when you pressed the power button. Did it boot first time? Did anything need replacing: the
-CMOS battery, a fan, the capacitors? What did the BIOS say about the CPU and the memory?
+The first time I pressed the power button, there was no screen attached. So there was no logo to admire and no memory
+count to watch. I just listened. And then... beep! If you had a PC back then, you know that sound: the machine has
+checked itself and it's ready to go. No picture, no drama. It was alive!
+
+<!-- TODO: did anything need replacing: the CMOS battery, a fan, the capacitors? What did the BIOS say about the CPU and
+     the memory, once a screen was attached? -->
 
 The BIOS itself has a story to tell. It's an Award BIOS dated September 25, 2001, just two weeks after the i845
 launched, and it still introduces the machine as "infoquest", the company behind the Quest Xpand.
