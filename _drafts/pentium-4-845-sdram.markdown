@@ -298,9 +298,17 @@ TODO: the 3D numbers from Windows 98 (Quake III, 3DMark2001), where the Radeon g
 
 ## Verdict
 
-TODO: your verdict. Was it worth it in 2001? Is it fun in 2026?
+So, was it worth it in 2001? If you wanted a big number on the box, yes. If you wanted the speed you paid for, no.
+For office work you lost 9%, and you could live with that. But in Quake III you left a quarter of your frames on the
+road, and a 1.7 GHz Pentium 4 could end up next to an Athlon at 1.2 GHz. The worst part? You only had to wait four
+months. In January 2002 the same chipset came with DDR, for $3 less.
 
-This is the first machine in a series. TODO: one line teasing the next PC.
+And in 2026? I love it! A fast PC with no weak spots is just a fast PC. This one has a single, huge, honest mistake,
+and you can measure it: 9,000 MB/s inside the processor, 560 outside. For €30, that's the best lesson about
+memory you can buy. The Ferrari still runs. Just don't ask it to take the corners!
+
+This is the first post in a series, and I will change one part at a time. Next comes the flagship itself: the 2.0 GHz
+Pentium 4, the $562 one, on the same board and the same Fiat tires. That's 5% more engine. Will we feel any of it?
 
 ## References
 
