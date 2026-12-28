@@ -1,11 +1,8 @@
 name: Deploy to GitHub Pages
 
-# Manual-only while the site is not public yet.
-# To go live: re-enable GitHub Pages (Settings -> Pages, source: GitHub Actions,
-# custom domain nikoschamakos.eu) and restore the push trigger below.
 on:
-  # push:
-  #   branches: [main]
+  push:
+    branches: [main]
   workflow_dispatch:
 
 permissions:
