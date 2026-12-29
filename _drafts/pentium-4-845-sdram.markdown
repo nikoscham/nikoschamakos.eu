@@ -235,14 +235,17 @@ at 1.2 GHz [[12]](#ref-12). So you paid for 1.7 GHz and drove home with 1.4. Ouc
 
 ## First boot
 
-**[Photo: the POST screen or the BIOS]**
-
 The first time I pressed the power button, there was no screen attached. So there was no logo to admire and no memory
 count to watch. I just listened. And then... beep! If you had a PC back then, you know that sound: the machine has
 checked itself and it's ready to go. No picture, no drama. It was alive!
 
 Once I attached a screen, the BIOS got everything right: the 1.9 GHz Pentium 4 and the full 1 GB of memory. I also
 replaced the CMOS battery.
+
+<figure>
+  <img src="{{ '/assets/images/posts/pentium-4/post-screen.jpg' | relative_url }}" alt="A beige EIZO monitor showing the Award BIOS startup screen: Intel Pentium 4 1.90GHz (100x19.0), memory test 1048576K OK, and the BIOS date 09/25/2001 at the bottom" loading="lazy">
+  <figcaption>The startup screen: a 1.9 GHz Pentium 4, 1,048,576 KB of memory, and the BIOS date in the bottom corner.</figcaption>
+</figure>
 
 The BIOS itself has a story to tell. It's an Award BIOS dated September 25, 2001, just two weeks after the i845
 launched, and it still introduces the machine as "infoquest", the company behind the Quest Xpand.
