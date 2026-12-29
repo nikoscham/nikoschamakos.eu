@@ -110,8 +110,8 @@ on the board itself.
 
 The board is a microATX design, almost square. The Socket 478 sits close to the power circuitry at the bottom, next to three
 black DIMM slots for the PC133 SDRAM. Above them is the brown AGP slot for the graphics card and three white PCI
-slots, with the Intel 845 chip in the middle of it all under a small heatsink. TODO: anything else that catches your
-eye: the capacitors, the layout, the colors.
+slots, with the Intel 845 chip in the middle of it all under a small heatsink. After all these
+years, everything on it looked fine.
 
 ### The engine
 
@@ -134,11 +134,11 @@ SL5VK, a Socket 478 Pentium 4 with the original 180 nm Willamette core, made in 
 | Graphics      | Sapphire Radeon 9550 (AGP)                           |
 | Sound         | Creative Sound Blaster Live! Value (CT4830)          |
 | Storage       | 240 GB Crucial SSD (through an IDE-to-SATA adapter), 160 GB Western Digital WD1600AAJB |
-| Power supply  | GPS-350EB-101 A, 350 W                               |
+| Power supply  | Chieftec GPS-350EB-101A, 350 W                       |
 | OS            | Windows 98 and antiX                                 |
 
-<!-- TODO: confirm the power supply. The finished build has a 350 W GPS unit instead of the original 250 W Linkworld.
-     Say why you swapped it: the 12 V rail, age, noise? -->
+The donor's 250 W Linkworld power supply didn't make the cut. I replaced it with a used 350 W Chieftec, which looked
+like the better and more robust of the two.
 
 <figure>
   <img src="{{ '/assets/images/posts/pentium-4/linkworld-psu.jpg' | relative_url }}" alt="Label of a Linkworld LPH6-250WP power supply" loading="lazy">
@@ -152,11 +152,12 @@ SL5VK, a Socket 478 Pentium 4 with the original 180 nm Willamette core, made in 
   <figcaption>maeon's new face: one CD-RW drive, a floppy drive and the right stickers.</figcaption>
 </figure>
 
-TODO: the case. Where did it come from, and why this one?
+The case is a small lie: it looks retro, but it's a modern one that I bought new from Skroutz, the Greek online
+marketplace.
 
 <figure>
   <img src="{{ '/assets/images/posts/pentium-4/build-inside.jpg' | relative_url }}" alt="Inside the finished PC: motherboard, cooler, graphics card, rounded IDE cables and a 350 W power supply" loading="lazy">
-  <figcaption>The finished build, with rounded IDE cables and a fresh 350 W power supply.</figcaption>
+  <figcaption>The finished build, with rounded IDE cables and the 350 W Chieftec power supply.</figcaption>
 </figure>
 
 ## The Fiat tires up close
@@ -168,8 +169,8 @@ earlier: 1 GB in three sticks, from Hynix, M.tec and Samsung.
 
 Intel knew this was a compromise. Even on the day the i845 launched, Intel said that the i850 with RDRAM "continues
 to provide the maximum Pentium 4 processor performance" [[3]](#ref-3). Only four months later, on January 7, 2002,
-the 845 with DDR support (known as the 845D) arrived [[5]](#ref-5), and the SDRAM boards quietly became the budget option of the budget option. TODO: one line on how
-that feels, owning the "before" version.
+the 845 with DDR support (known as the 845D) arrived [[5]](#ref-5), and the SDRAM boards quietly became the budget option of the budget option. Mine is
+the "before" version: the one you bought if you couldn't wait four months.
 
 ## Why on earth SDRAM?
 
@@ -240,8 +241,8 @@ The first time I pressed the power button, there was no screen attached. So ther
 count to watch. I just listened. And then... beep! If you had a PC back then, you know that sound: the machine has
 checked itself and it's ready to go. No picture, no drama. It was alive!
 
-<!-- TODO: did anything need replacing: the CMOS battery, a fan, the capacitors? What did the BIOS say about the CPU and
-     the memory, once a screen was attached? -->
+Once I attached a screen, the BIOS got everything right: the 1.9 GHz Pentium 4 and the full 1 GB of memory. I also
+replaced the CMOS battery.
 
 The BIOS itself has a story to tell. It's an Award BIOS dated September 25, 2001, just two weeks after the i845
 launched, and it still introduces the machine as "infoquest", the company behind the Quest Xpand.
@@ -286,15 +287,11 @@ And one more bottleneck I didn't expect: the disk. The SSD sits behind an IDE-to
 controller tops out at 100 MB/s (ATA/100). So my modern SSD wrote at 76 MB/s and read at 88 MB/s. Not bad, but
 that's an SSD wearing Fiat tires too!
 
-TODO: a line or two on the CPU numbers, maybe next to the same tests on a modern PC.
-
 The graphics card was a story of its own. In Windows 98, the Radeon 9550 runs perfectly with ATI's own driver. On
 modern Linux, its 3D never makes it to the screen. The open-source driver garbles the desktop over AGP until you
 tell it to treat the card like a plain PCI card, and even then current Linux can draw 3D on the card but can't show
 it in a window, so every 3D program falls back to the CPU. The Pentium 4 drew glxgears on its own at about 70 frames
 per second.
-
-TODO: the 3D numbers from Windows 98 (Quake III, 3DMark2001), where the Radeon gets to work.
 
 ## Verdict
 
