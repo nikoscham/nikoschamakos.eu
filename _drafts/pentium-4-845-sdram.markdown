@@ -134,7 +134,7 @@ SL5VK, a Socket 478 Pentium 4 with the original 180 nm Willamette core, made in 
 | Memory        | 1 GB PC133 SDRAM, three sticks (Hynix, M.tec, Samsung) |
 | Graphics      | Sapphire Radeon 9550 (AGP)                           |
 | Sound         | Creative Sound Blaster Live! Value (CT4830)          |
-| Storage       | 240 GB Crucial SSD (through an IDE-to-SATA adapter), 160 GB Western Digital WD1600AAJB |
+| Storage       | 240 GB Crucial SSD (through a StarTech IDE-to-SATA adapter), 160 GB Western Digital WD1600AAJB |
 | Power supply  | Chieftec GPS-350EB-101A, 350 W                       |
 | OS            | Windows 98 and antiX                                 |
 
@@ -154,7 +154,10 @@ like the better and more robust of the two.
 </figure>
 
 The case is a small lie: it looks retro, but it's a modern one that I bought new from Skroutz, the Greek online
-marketplace.
+marketplace. It's a no-name midi tower, listed as the
+[RJA 253](https://www.skroutz.gr/s/57588393/RJA-253-Midi-Tower-Kouti-Ypologisti-Leyko.html). The listing promises a
+"modern design". I'm glad it didn't deliver! It also came with a power supply of its own, but that was a no-name too, so
+it went straight to recycling and the Chieftec took its place.
 
 <figure>
   <img src="{{ '/assets/images/posts/pentium-4/build-inside.jpg' | relative_url }}" alt="Inside the finished PC: motherboard, cooler, graphics card, rounded IDE cables and a 350 W power supply" loading="lazy">
@@ -288,9 +291,10 @@ runs fine on its own fuel tank, but every trip to the RAM is a trip down the cou
 You can see it in 7-Zip too. With a small dictionary that fits in the cache, compression ran at 947 MIPS. With a
 big one that lives in the RAM, it dropped to 684. Decompression, which doesn't need much memory, didn't care at all.
 
-And one more bottleneck I didn't expect: the disk. The SSD sits behind an IDE-to-SATA adapter, and the board's IDE
-controller tops out at 100 MB/s (ATA/100). So my modern SSD wrote at 76 MB/s and read at 88 MB/s. Not bad, but
-that's an SSD wearing Fiat tires too!
+And one more bottleneck I didn't expect: the disk. The SSD sits behind a
+[StarTech IDE-to-SATA adapter](https://www.skroutz.gr/s/30073213/StarTech-IDE-to-SATA-HDD-ODD-Adapter.html). The adapter
+can go up to 133 MB/s, but the board's IDE controller tops out at 100 MB/s (ATA/100). So my modern SSD wrote at 76 MB/s
+and read at 88 MB/s. Not bad, but that's an SSD wearing Fiat tires too!
 
 The graphics card was a story of its own. In Windows 98, the Radeon 9550 runs perfectly with ATI's own driver. On
 modern Linux, its 3D never makes it to the screen. The open-source driver garbles the desktop over AGP until you
