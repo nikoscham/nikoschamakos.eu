@@ -106,7 +106,7 @@ on the board itself.
 
 <figure class="tall">
   <img src="{{ '/assets/images/posts/pentium-4/nb32-board.jpg' | relative_url }}" alt="DFI NB32 motherboard photographed from above" loading="lazy">
-  <figcaption>The DFI NB32-SC (Rev. B) out of the case: Socket 478 at the bottom, three DIMM slots for PC133 SDRAM on the left, one AGP and three PCI slots at the top.</figcaption>
+  <figcaption>The DFI NB32-SC (Rev. B) out of the case: Socket 478 at the bottom, three DIMM slots for PC133 SDRAM on the left, one AGP and three PCI slots at the top. The 845 chip in the middle is bare: its heatsink was off for this photo.</figcaption>
 </figure>
 
 The board is a microATX design, almost square. The Socket 478 sits close to the power circuitry at the bottom, next to three
