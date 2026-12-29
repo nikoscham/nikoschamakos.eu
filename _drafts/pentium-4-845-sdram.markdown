@@ -244,8 +244,8 @@ Once I attached a screen, the BIOS got everything right: the 1.9 GHz Pentium 4 a
 replaced the CMOS battery.
 
 <figure>
-  <img src="{{ '/assets/images/posts/pentium-4/post-screen.jpg' | relative_url }}" alt="A beige EIZO monitor showing the Award BIOS startup screen: Intel Pentium 4 1.90GHz (100x19.0), memory test 1048576K OK, and the BIOS date 09/25/2001 at the bottom" loading="lazy">
-  <figcaption>The startup screen: a 1.9 GHz Pentium 4, 1,048,576 KB of memory, and the BIOS date in the bottom corner.</figcaption>
+  <img src="{{ '/assets/images/posts/pentium-4/post-screen.jpg' | relative_url }}" alt="A beige EIZO FlexScan L767 monitor showing the Award BIOS startup screen: Intel Pentium 4 1.90GHz (100x19.0), memory test 1048576K OK, and the BIOS date 09/25/2001 at the bottom" loading="lazy">
+  <figcaption>maeon on my EIZO FlexScan L767, a beige LCD monitor that suits it perfectly. The startup screen shows the 1.9 GHz Pentium 4, all 1,048,576 KB of memory, and the BIOS date in the bottom corner.</figcaption>
 </figure>
 
 The BIOS itself has a story to tell. It's an Award BIOS dated September 25, 2001, just two weeks after the i845
