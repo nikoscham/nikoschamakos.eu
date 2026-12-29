@@ -66,32 +66,33 @@ road. But at least we could keep both kidneys in place.
 
 ## How I got it
 
-I didn't buy this board on its own. I bought a whole PC, just to get the motherboard out of it.
+To be honest, I didn't buy this board on its own. I bought a whole PC, just to get the motherboard out of it!
 
-I found it on Vendora, the Greek second-hand marketplace, in May 2024. The listing was as plain as the box: "Used
-old desktop (Pentium 4 / mPGA478B / 768 MB RAM)", for €30. For that I got the board, a CPU, some memory, two optical
-drives and a floppy drive. The listing got two things wrong, though: there was less than 768 MB of RAM inside, and
-the "Pentium 4" part turned out to be only half true. More on that in a moment.
+I found it on Vendora, the Greek second-hand marketplace, in May 2024, and the listing was as plain as the box: "Used
+old desktop (Pentium 4 / mPGA478B / 768 MB RAM)", for €30. For that money I got the board, a CPU, some memory, two
+optical drives and a floppy drive. Not bad! The listing got two things wrong, though: there was less than 768 MB of
+RAM inside, and the "Pentium 4" part was, we may say, only half true. More on that in a moment.
 
 <figure>
   <img src="{{ '/assets/images/posts/pentium-4/donor-pc.jpg' | relative_url }}" alt="A beige tower PC from the early 2000s" loading="lazy">
   <figcaption>The donor: a beige tower, exactly as it arrived.</figcaption>
 </figure>
 
-It wasn't quite anonymous, though. Down at the bottom of the front panel, next to the "intel inside, pentium 4"
-sticker, was a small badge: Quest Xpand. Quest was the PC brand of Info Quest, a Greek company, so this was a
-locally built machine, the kind you would buy from a Greek computer shop in the early 2000s.
+But it wasn't just another anonymous beige box. Down at the bottom of the front panel, next to the "intel inside,
+pentium 4" sticker, there was a small badge: Quest Xpand. Quest was the PC brand of Info Quest, a Greek company, so
+what we have here is a locally built machine, the kind you would buy from a Greek computer shop in the early 2000s.
 
 <figure>
   <img src="{{ '/assets/images/posts/pentium-4/quest-xpand-badge.jpg' | relative_url }}" alt="The bottom of the PC's front panel, with an intel inside pentium 4 sticker and a Quest Xpand badge" loading="lazy">
   <figcaption>The only clue to who built it: a Quest Xpand badge, next to the Pentium 4 sticker.</figcaption>
 </figure>
 
-Inside, under a lot of dust, was the DFI board with a Spire CPU cooler, not Intel's stock one, and a Linkworld power
-supply that had seen better days. Under the cooler sat an Intel Celeron 1.70 GHz: a Pentium 4 with half its cache
-cut away (128 KB of L2 instead of 256 KB), a budget CPU in a budget board. Intel only released that Celeron in May
-2002, for $83 [[6]](#ref-6), so unless someone swapped the CPU, this PC was built when boards with DDR were already in
-the shops. The Pentium 4 in this build came later, from my own collection.
+Inside, under a lot (and I mean a lot) of dust, was the DFI board with a Spire CPU cooler instead of Intel's stock
+one, and a Linkworld power supply that had seen better days. And under the cooler? Surprise! An Intel Celeron 1.70
+GHz, which is a Pentium 4 with half its cache cut away (128 KB of L2 instead of 256 KB). A budget CPU in a budget
+board! Intel only released that Celeron in May 2002, for $83 [[6]](#ref-6), so unless someone swapped the CPU, this PC
+was built when boards with DDR were already in the shops. The Pentium 4 in this build came later, from my own
+collection.
 
 <figure>
   <img src="{{ '/assets/images/posts/pentium-4/spire-cooler.jpg' | relative_url }}" alt="Close-up of a Spire CPU cooler, its fan blades and heatsink fins caked in dust" loading="lazy">
@@ -109,10 +110,10 @@ on the board itself.
   <figcaption>The DFI NB32-SC (Rev. B) out of the case: Socket 478 at the bottom, three DIMM slots for PC133 SDRAM on the left, one AGP and three PCI slots at the top. The 845 chip in the middle is bare: its heatsink was off for this photo.</figcaption>
 </figure>
 
-The board is a microATX design, almost square. The Socket 478 sits close to the power circuitry at the bottom, next to three
-black DIMM slots for the PC133 SDRAM. Above them is the brown AGP slot for the graphics card and three white PCI
-slots, with the Intel 845 chip in the middle of it all under a small heatsink. After all these
-years, everything on it looked fine.
+The board is a microATX design, almost square. The Socket 478 sits close to the power circuitry at the bottom, next to
+three black DIMM slots for the good old PC133 SDRAM. Above them we have the brown AGP slot for the graphics card and
+three white PCI slots, with the Intel 845 chip in the middle of it all, under a small heatsink. And after all these
+years, everything on it looked fine!
 
 ### The engine
 
@@ -121,9 +122,9 @@ years, everything on it looked fine.
   <figcaption>1.9GHZ/256/400/1.75V, SL5VK, made in Costa Rica: a Willamette Pentium 4 from 2001.</figcaption>
 </figure>
 
-The label tells the whole story: 1.9 GHz, 256 KB of L2 cache, a 400 MHz front-side bus and 1.75 V. This is an
-SL5VK, a Socket 478 Pentium 4 with the original 180 nm Willamette core, made in Costa Rica. Not quite the
-2 GHz flagship, but one step below it, and from the very same launch.
+The label tells the whole story: 1.9 GHz, 256 KB of L2 cache, a 400 MHz front-side bus and 1.75 V. This is an SL5VK, a
+Socket 478 Pentium 4 with the original 180 nm Willamette core, made in Costa Rica. OK, it's not the 2 GHz flagship,
+but it's just one step below it, and from the very same launch. So yes, still a Ferrari!
 
 ### The parts
 
@@ -138,8 +139,8 @@ SL5VK, a Socket 478 Pentium 4 with the original 180 nm Willamette core, made in 
 | Power supply  | Chieftec GPS-350EB-101A, 350 W                       |
 | OS            | Windows 98 and antiX                                 |
 
-The donor's 250 W Linkworld power supply didn't make the cut. I replaced it with a used 350 W Chieftec, which looked
-like the better and more robust of the two.
+The donor's 250 W Linkworld power supply didn't make the cut. I didn't want to feed a Ferrari with that, so I replaced
+it with a used 350 W Chieftec, which looked like the better and more robust of the two.
 
 <figure>
   <img src="{{ '/assets/images/posts/pentium-4/linkworld-psu.jpg' | relative_url }}" alt="Label of a Linkworld LPH6-250WP power supply" loading="lazy">
@@ -153,11 +154,11 @@ like the better and more robust of the two.
   <figcaption>maeon's new face: one CD-RW drive, a floppy drive and the right stickers.</figcaption>
 </figure>
 
-The case is a small lie: it looks retro, but it's a modern one that I bought new from Skroutz, the Greek online
-marketplace. It's a no-name midi tower, listed as the
-[RJA 253](https://www.skroutz.gr/s/57588393/RJA-253-Midi-Tower-Kouti-Ypologisti-Leyko.html). The listing promises a
-"modern design". I'm glad it didn't deliver! It also came with a power supply of its own, but that was a no-name too, so
-it went straight to recycling and the Chieftec took its place.
+I have to confess that the case is a small lie: it looks retro, but it's a modern one that I bought new from Skroutz,
+the Greek online marketplace. It's a no-name midi tower, listed as the [RJA
+253](https://www.skroutz.gr/s/57588393/RJA-253-Midi-Tower-Kouti-Ypologisti-Leyko.html), and the listing promises a
+"modern design". Luckily for me, it didn't deliver! It also came with its own power supply, but that was a no-name
+too, so it went straight to recycling and the Chieftec took its place.
 
 <figure>
   <img src="{{ '/assets/images/posts/pentium-4/build-inside.jpg' | relative_url }}" alt="Inside the finished PC: motherboard, cooler, graphics card, rounded IDE cables and a 350 W power supply" loading="lazy">
@@ -168,18 +169,19 @@ it went straight to recycling and the Chieftec took its place.
 
 **[Photo: the PC133 SDRAM stick(s), label visible]**
 
-Here they are: the tires. Plain PC133 SDRAM, the same memory a Pentium III would have been happy with a year
-earlier: 1 GB in three sticks, from Hynix, M.tec and Samsung.
+So, here they are, the famous Fiat tires! Plain old PC133 SDRAM, the same memory a Pentium III would have been happy
+with a year earlier: 1 GB in three sticks, from Hynix, M.tec and Samsung.
 
-Intel knew this was a compromise. Even on the day the i845 launched, Intel said that the i850 with RDRAM "continues
-to provide the maximum Pentium 4 processor performance" [[3]](#ref-3). Only four months later, on January 7, 2002,
-the 845 with DDR support (known as the 845D) arrived [[5]](#ref-5), and the SDRAM boards quietly became the budget option of the budget option. Mine is
-the "before" version: the one you bought if you couldn't wait four months.
+And Intel knew very well that this was a compromise. Even on the day the i845 launched, Intel said that the i850 with
+RDRAM "continues to provide the maximum Pentium 4 processor performance" [[3]](#ref-3). Only four months later, on
+January 7, 2002, the 845 with DDR support (known as the 845D) arrived [[5]](#ref-5), and the SDRAM boards quietly
+became the budget option of the budget option. And which one do I have? The "before" version, of course, the one you
+bought if you couldn't wait four months!
 
 ## Why on earth SDRAM?
 
-You may ask: why would Intel put its shiny new 2 GHz engine on tires from the Pentium III days? Well, it wasn't
-really a choice. Three things pushed Intel there.
+You may ask: why would Intel put its shiny new 2 GHz engine on tires from the Pentium III days? Well, we can say that
+it wasn't really a choice, because three things pushed Intel there.
 
 First, money. RDRAM was expensive. Like, really expensive. In March 2001, the cheapest 256 MB of PC800 RDRAM that
 AnandTech could find cost $377. The same 256 MB of PC133 SDRAM cost $94.50, or just $66 if you could live with
@@ -193,8 +195,8 @@ Third, VIA. VIA didn't wait for anyone. It released its own DDR chipsets for the
 license, and Intel took VIA to court on September 7, 2001 [[9]](#ref-9). That's three days before the i845
 launched. Coincidence? I don't think so!
 
-So SDRAM wasn't the plan. It was a spare set of tires, good enough to get the Ferrari out of the garage while the
-real ones were stuck between lawyers and memory makers. And look how fast everything moved:
+So, SDRAM wasn't the plan. It was, we may say, a spare set of tires, good enough to get the Ferrari out of the garage
+while the real ones were stuck between lawyers and memory makers. And look how fast everything moved:
 
 <figure>
 <table>
@@ -220,10 +222,10 @@ board to board, on every chipset of the day [[4]](#ref-4). Same engine, differen
   <figcaption>Memory bandwidth with a Pentium 4, measured by Tom's Hardware in 2001 <a href="#ref-4">[4]</a>, and maeon in 2026. Tom's used Sandra and I used STREAM, so the two numbers are close relatives, not twins.</figcaption>
 </figure>
 
-Look at that! The i850 with RDRAM moved almost two and a half times more data than the i845 with PC133. And here's
-the funny part: in the CPU test, all three boards scored the same, 2,442, 2,462 and 2,456 points in Dhrystone
-[[4]](#ref-4). The engine was fine. It was the tires! And my own board, 25 years later? 621 MB/s. Fiat tires stay
-Fiat tires.
+Look at that! The i850 with RDRAM moved almost two and a half times more data than the i845 with PC133. And here's the
+funny part: in the CPU test, all three boards scored almost the same, 2,442, 2,462 and 2,456 points in Dhrystone
+[[4]](#ref-4). So there was nothing wrong with the engine, it was the tires! And what about my own board, 25 years
+later? 621 MB/s. Once a Fiat tire, always a Fiat tire!
 
 OK, but what did that mean in practice? Games, of course:
 
@@ -239,9 +241,9 @@ at 1.2 GHz [[12]](#ref-12). So you paid for 1.7 GHz and drove home with 1.4. Ouc
 
 ## First boot
 
-The first time I pressed the power button, there was no screen attached. So there was no logo to admire and no memory
-count to watch. I just listened. And then... beep! If you had a PC back then, you know that sound: the machine has
-checked itself and it's ready to go. No picture, no drama. It was alive!
+The first time I pressed the power button, there was no screen attached, so there was no logo to admire and no memory
+count to watch. I just listened, and then... beep! If you had a PC back then, you know that sound: the machine has
+checked itself and it's ready to go. It was alive!
 
 Once I attached a screen, the BIOS got everything right: the 1.9 GHz Pentium 4 and the full 1 GB of memory. I also
 replaced the CMOS battery.
@@ -251,16 +253,24 @@ replaced the CMOS battery.
   <figcaption>maeon on my EIZO FlexScan L767, a beige LCD monitor that suits it perfectly. The startup screen shows the 1.9 GHz Pentium 4, all 1,048,576 KB of memory, and the BIOS date in the bottom corner.</figcaption>
 </figure>
 
-The BIOS itself has a story to tell. It's an Award BIOS dated September 25, 2001, just two weeks after the i845
-launched. You won't see it on the screen, but ask the BIOS from Linux who made this PC, and it still answers
-"infoquest", the company behind the Quest Xpand.
+The BIOS has its own story to tell, too. It's an Award BIOS dated September 25, 2001, just two weeks after the i845
+launched. You won't see it on the screen, but if you ask the BIOS from Linux who made this PC, after all these years
+it still answers "infoquest", the company behind the Quest Xpand!
+
+And then, on the very same screen, a motherboard from 2001 starts a Linux from 2026!
+
+<figure>
+  <img src="{{ '/assets/images/posts/pentium-4/grub-screen.jpg' | relative_url }}" alt="The beige EIZO FlexScan L767 monitor showing the GNU GRUB boot menu, with six antiX-26 entries over a black and white antiX logo" loading="lazy">
+  <figcaption>From the BIOS to antiX 26: the boot menu, a few seconds after the startup screen.</figcaption>
+</figure>
 
 ## So, how fast is it?
 
-First, the tires. I ran STREAM, the standard memory bandwidth test, under Linux. Its best result was about
-620 MB/s. The Pentium 4's front-side bus can move 3.2 GB/s, and even PC133 itself is rated at 1.06 GB/s, so the
-memory delivers less than a fifth of what the CPU could take. In 2001, Tom's Hardware measured 659 MB/s on an i845
-with PC133 [[4]](#ref-4), so 25 years later the board does exactly what it did when it was new.
+Let's start with the tires, of course. I ran STREAM, the standard memory bandwidth test, under Linux, and its best
+result was about 620 MB/s. The Pentium 4's front-side bus can move 3.2 GB/s, and even PC133 itself is rated at 1.06
+GB/s, so the memory delivers less than a fifth of what the CPU could take. Is my board just old and tired? No! In
+2001, Tom's Hardware measured 659 MB/s on an i845 with PC133 [[4]](#ref-4), so 25 years later the board does almost
+exactly what it did when it was new.
 
 <figure>
   <img src="{{ '/assets/images/posts/pentium-4/stream.png' | relative_url }}" alt="A terminal window showing STREAM results on maeon: Copy 508.6, Scale 529.3, Add 626.5 and Triad 620.9 MB/s">
@@ -284,9 +294,9 @@ calculation, starting with data so small it fits inside the CPU, and growing it 
   <figcaption>Memory bandwidth on maeon as the data grows. Inside the Pentium 4's 256 KB L2 cache, about 9,000 MB/s. From the PC133 SDRAM, about 560 MB/s.</figcaption>
 </figure>
 
-There's the whole story in one line! As long as the data fits in the Pentium 4's 256 KB cache, it flies at about
-9,000 MB/s. The moment it doesn't, it falls off a cliff to about 560 MB/s. That's 16 times slower. The Ferrari
-runs fine on its own fuel tank, but every trip to the RAM is a trip down the country road.
+There's the whole story in one line! As long as the data fits in the Pentium 4's 256 KB cache, it flies at about 9,000
+MB/s, and the moment it doesn't, it falls off a cliff to about 560 MB/s. That's 16 times slower! In other words, the
+Ferrari runs fine on its own fuel tank, but every trip to the RAM is a trip down the country road.
 
 You can see it in 7-Zip too. With a small dictionary that fits in the cache, compression ran at 947 MIPS. With a
 big one that lives in the RAM, it dropped to 684. Decompression, which doesn't need much memory, didn't care at all.
@@ -296,22 +306,22 @@ And one more bottleneck I didn't expect: the disk. The SSD sits behind a
 can go up to 133 MB/s, but the board's IDE controller tops out at 100 MB/s (ATA/100). So my modern SSD wrote at 76 MB/s
 and read at 88 MB/s. Not bad, but that's an SSD wearing Fiat tires too!
 
-The graphics card was a story of its own. In Windows 98, the Radeon 9550 runs perfectly with ATI's own driver. On
-modern Linux, its 3D never makes it to the screen. The open-source driver garbles the desktop over AGP until you
-tell it to treat the card like a plain PCI card, and even then current Linux can draw 3D on the card but can't show
-it in a window, so every 3D program falls back to the CPU. The Pentium 4 drew glxgears on its own at about 70 frames
-per second.
+And then we have the graphics card, which was a story of its own. In Windows 98, the Radeon 9550 runs perfectly with
+ATI's own driver. On modern Linux? Not so much, because its 3D never makes it to the screen. The open-source driver
+garbles the desktop over AGP until you tell it to treat the card like a plain PCI card, and even then current Linux
+can draw 3D on the card but can't show it in a window, so every 3D program falls back to the CPU. The poor Pentium 4
+had to draw glxgears on its own, at about 70 frames per second.
 
 ## Verdict
 
-So, was it worth it in 2001? If you wanted a big number on the box, yes. If you wanted the speed you paid for, no.
-For office work you lost 9%, and you could live with that. But in Quake III you left a quarter of your frames on the
-road, and a 1.7 GHz Pentium 4 could end up next to an Athlon at 1.2 GHz. The worst part? You only had to wait four
-months. In January 2002 the same chipset came with DDR, for $3 less.
+So, was it worth it in 2001? If you wanted a big number on the box, yes! If you wanted the speed you paid for, well,
+no. For office work you lost 9%, and we can say that you could live with that. But in Quake III you left a quarter of
+your frames on the road, and a 1.7 GHz Pentium 4 could end up next to an Athlon at 1.2 GHz. And the worst part? You
+only had to wait four months. In January 2002 the same chipset came with DDR, for $3 less. Ouch, again!
 
-And in 2026? I love it! A fast PC with no weak spots is just a fast PC. This one has a single, huge, honest mistake,
-and you can measure it: 9,000 MB/s inside the processor, 560 outside. For €30, that's the best lesson about
-memory you can buy. The Ferrari still runs. Just don't ask it to take the corners!
+And in 2026? I love it! A fast PC with no weak spots is just a fast PC, but this one has a single, huge, honest
+mistake, and you can measure it: 9,000 MB/s inside the processor, 560 outside. For €30, that's the best lesson about
+memory you can buy, and I got to keep both kidneys. The Ferrari still runs, just don't ask it to take the corners!
 
 This is the first post in a series, and I will change one part at a time. Next comes the flagship itself: the 2.0 GHz
 Pentium 4, the $562 one, on the same board and the same Fiat tires. That's 5% more engine. Will we feel any of it?
