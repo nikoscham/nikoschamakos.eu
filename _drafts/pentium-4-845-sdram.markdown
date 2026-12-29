@@ -38,7 +38,7 @@ exotic bird! Never had one, so I stuck with the low-budget Ferrari!
     <tr><td>1.6 GHz</td><td class="num">$294</td><td class="num">$163</td><td class="num">−45%</td></tr>
     <tr><td>1.7 GHz</td><td class="num">$335</td><td class="num">$193</td><td class="num">−42%</td></tr>
     <tr><td>1.8 GHz</td><td class="num">$562</td><td class="num">$256</td><td class="num">−54%</td></tr>
-    <tr class="mine"><td>1.9 GHz <span class="note">(the one in maeon)</span></td><td class="num">—</td><td class="num">$375</td><td class="num">new</td></tr>
+    <tr class="mine"><td>1.9 GHz <span class="note">(the one in my PC)</span></td><td class="num">—</td><td class="num">$375</td><td class="num">new</td></tr>
     <tr><td>2.0 GHz</td><td class="num">—</td><td class="num">$562</td><td class="num">new</td></tr>
   </tbody>
 </table>
@@ -50,7 +50,8 @@ NB32-SC, built around that 2001 chipset. It has the then-new Socket 478 for the 
 Pentium 4 CPUs, but it strangles them because it uses slow, slow, and slow
 SDRAM. Does it run? Yes! Can I flex about my PC running at almost 2 GHz in the early
 2000s? Yes! Can I post it on Instagram? Yes... Oops, Instagram didn't exist back
-in 2001! But does it run well? Well, let's see.
+in 2001! But does it run well? Well, let's see. The PC I built around it is called maeon, so when you see that name in
+the photos and charts below, that's the Ferrari.
 
 At the heart of the system we have the Intel 845 chipset: the poor man's way, we
 may say, to have a Pentium 4. Instead of the expensive dual-channel RDRAM used
@@ -248,7 +249,8 @@ replaced the CMOS battery.
 </figure>
 
 The BIOS itself has a story to tell. It's an Award BIOS dated September 25, 2001, just two weeks after the i845
-launched, and it still introduces the machine as "infoquest", the company behind the Quest Xpand.
+launched. You won't see it on the screen, but ask the BIOS from Linux who made this PC, and it still answers
+"infoquest", the company behind the Quest Xpand.
 
 ## So, how fast is it?
 
