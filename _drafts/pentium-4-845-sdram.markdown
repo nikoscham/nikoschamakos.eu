@@ -119,7 +119,7 @@ years, everything on it looked fine!
 
 <figure>
   <img src="{{ '/assets/images/posts/pentium-4/pentium-4-1900.jpg' | relative_url }}" alt="Intel Pentium 4 processor labelled 1.9GHZ/256/400/1.75V SL5VK Costa Rica" loading="lazy">
-  <figcaption>1.9GHZ/256/400/1.75V, SL5VK, made in Costa Rica: a Willamette Pentium 4 from 2001.</figcaption>
+  <figcaption>Here it is, the Ferrari engine! 1.9GHZ/256/400/1.75V, SL5VK, a Willamette Pentium 4 from 2001, made not in Maranello but in Costa Rica.</figcaption>
 </figure>
 
 The label tells the whole story: 1.9 GHz, 256 KB of L2 cache, a 400 MHz front-side bus and 1.75 V. This is an SL5VK, a
