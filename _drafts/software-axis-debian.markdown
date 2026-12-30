@@ -5,19 +5,19 @@ description: "Wheat spread fast from east to west and slowly from north to south
 date: 2027-01-22
 ---
 
-In April 1980, a war was underway between two groups of computer engineers. On one hand, we had those who believed that
-a number should be stored in memory starting from its big end, and on the other, we had those who believed that it
-should start from its little end. Danny Cohen, who tried to stop the war, borrowed two names for them from *Gulliver's
-Travels*, where people fight over which end of a boiled egg to break first: the Big-Endians and the Little-Endians. He
-also gave his paper the best title in the history of computer science, "On Holy Wars and a Plea for Peace"
-[[2]](#ref-2). Well, there was no peace. We can say that the PC simply won, and since the PC starts from the little end,
-almost everybody else had to follow.
+In *Gulliver's Travels*, two nations go to war over a very serious question: from which end should you break a boiled egg?
+The Big-Endians want the big end, the Little-Endians want the little one, and nobody is willing to discuss it. In April 1980,
+the computer engineers were having more or less the same war. Some of them stored a number in memory starting from its big
+end, the others started from the little end, and each side was sure that the other one was crazy. Danny Cohen tried to stop
+them. He borrowed the two names from the book, and he gave his paper the best title in the history of computer science, "On
+Holy Wars and a Plea for Peace" [[2]](#ref-2). Well, there was no peace. The PC simply won, and since the PC starts from
+the little end, almost everybody else had to follow.
 
 Now let's go some thousands of years back. If you read my post about the [console wars]({{ '/2027/01/08/console-wars-head-start.html' | relative_url }}),
 you already know that I'm reading *Guns, Germs, and Steel* by Jared Diamond, and that his head start didn't survive the PlayStation. But I
 left one idea half finished there, and it's my favorite one, the axis. Eurasia is wide while the Americas are tall [[1]](#ref-1). If you take
 your wheat and walk east or west, the climate stays more or less the same and the wheat keeps growing. If you walk north
-or south, the same wheat meets the wrong seasons and needs a very long time to adapt. In other words, the farmers of
+or south, the same wheat meets the wrong seasons and needs a very long time to adapt. So the farmers of
 Eurasia had a highway, and the farmers of the Americas had a country road full of bumps. And while I was reading about
 the poor wheat, I thought: wait a minute, I know this problem! It's called porting!
 
@@ -34,7 +34,7 @@ operating system, same programs. Their only real difference is the one from the 
 with bytes and not with digits, but you get the idea.) Even the name is a joke, because the `el` at the end is "little
 endian" written backwards. Yes, really!
 
-And that's where the trap lies. For us, `mipsel` is the strange one, the twin who counts backwards. But the PC counts
+But be careful here! For us, `mipsel` is the strange one, the twin who counts backwards. But the PC counts
 backwards too, and most programs are written on a PC! So `mipsel` lives on the same latitude as our PCs, and it's the
 normal-looking `mips` that lives somewhere up north, in the cold. If a programmer makes a small mistake with the order of
 the bytes, on `mipsel` nobody will ever notice, while on `mips` the program falls on its face.
@@ -162,9 +162,9 @@ For the MIPS twins the share hardly falls, so their programs were mostly slow an
 better bring a book! For the IBM cousins, on the other hand, the bus almost stops coming. But it stops for both of them, so
 this time we can't blame the eggs.
 
-## The fine print
+## What could be wrong
 
-Before you go and tell everybody that software has latitudes, here is what could be wrong with all this:
+Before you go and tell everybody that software has latitudes, please read this list first:
 
 - Two pairs of processors are just two pairs. That's a hint, not a law.
 - The result passed, but with its tongue hanging out. I had asked for the gap to have the right sign in at least 6 of the 8
@@ -183,7 +183,7 @@ volunteers, they waited for a month, and nobody came [[6]](#ref-6).
 
 But here comes the best part. In the same message they mention that many newer MIPS chips can switch direction, so they can
 simply run `mipsel` instead. In other words, nobody managed to teach the wheat to grow in the north, so they picked up the
-whole field and moved it to the south! After almost forty years of holy war, that's one way to make peace. Ouch!
+whole field and moved it to the south! After almost forty years of holy war, that's one way to make peace!
 
 If you want to try it yourself, download the `Packages` files of the `main` section for `i386`, `amd64` and your favorite
 processor. Keep only the packages whose `Architecture` is that processor (and not `all`), group them by `Source`, because

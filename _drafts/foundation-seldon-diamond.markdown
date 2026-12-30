@@ -44,7 +44,7 @@ you. That's Seldon's restaurant. More people, better prediction.
 But now let's say that only the first 11 customers read the menu. Everybody who comes later just looks around, picks a table
 at random and says "I'll have what they're having". How many plates of the good dish now? I simulated it, and you will be wrong by
 about 19 points. With 100 customers, 19 points. With 100,000 customers, again 19 points! The restaurant is full, the kitchen is
-on fire, and you still know nothing more than what the first few tables told you. In other words, all these people are not new
+on fire, and you still know nothing more than what the first few tables told you. All these people are not new
 information. They are echoes.
 
 Why 11? Because farming on Earth started independently in about 11 places, and almost everybody else learned it from a neighbor
@@ -62,7 +62,7 @@ to begin. Then all the other worlds are settled from the old ones. Does the best
 
 With 11 beginnings, the best place wins in 40% of the galaxies. If you just rolled a die with four sides you would get 25%, so
 Seldon would be better than a die, but I wouldn't give him an Empire. To be right 95% of the time he needs about 380
-independent beginnings. Not people, beginnings! And that's where the trap lies. Seldon counts heads, when he should count how many of them
+independent beginnings. Not people, beginnings! Seldon counts heads, when he should count how many of them
 started thinking on their own.
 
 By the way, the mathematics here is old. The customers who copy each other are known as Pólya's urn, from the 1920s.
@@ -93,7 +93,7 @@ world until some people in the palace decided that it shouldn't. If one person c
 **The Mule.** One mutant conquers in a few months what Seldon had planned for centuries. Diamond has nothing to say about
 mutants. But to be fair, Seldon didn't either! No point.
 
-Two and a half out of six. Ouch!
+Two and a half out of six. With a score like that, you repeat the class!
 
 ## The ox and the robot
 
@@ -116,7 +116,7 @@ clever mayor will talk his way out of it. That's not his job, and he would be th
 Could Seldon work on Earth? I'm afraid not either. We had about 11 beginnings and he needs hundreds. A quintillion people can't help him, if they all order
 what the first tables ordered.
 
-And now the fine print. A novel is not data, and I knew the end of the story before I "predicted" it, so please don't take the
+Of course, a novel is not data, and I knew the end of the story before I "predicted" it, so please don't take the
 score too seriously. Asimov was thinking of Rome and not of Diamond, who published his book five years after Asimov died. The galaxy with the four quarters is a toy, and
 on a real continent the land runs out, which makes things a bit more predictable. Even the number 11 is under discussion, and it depends on what you call a beginning.
 

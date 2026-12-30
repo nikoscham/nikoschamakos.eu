@@ -5,8 +5,8 @@ description: "In history, the early start wins. In the console wars, the first c
 date: 2027-01-08
 ---
 
-On May 11, 1995, at the first E3 in Los Angeles, Sega played its big card. The Saturn wasn't coming in September, as everybody
-thought. It was already in the shops, that same day, for $399! The PlayStation would need four more months to arrive, so Sega
+Sega had a perfect plan. On May 11, 1995, at the first E3 in Los Angeles, it announced that the Saturn wasn't coming in
+September, as everybody thought. It was already in the shops, that same day, for $399! The PlayStation would need four more months to arrive, so Sega
 had all this time alone in the field. Then it was Sony's turn. A man called Steve Race walked to the microphone, said "Two
 ninety-nine", and walked away [[1]](#ref-1). And that was it. The Saturn sold 9 million units and the PlayStation 102
 million [[2]](#ref-2).
@@ -49,7 +49,7 @@ discontinued on March 31, 2001.
 The difference is what the others do while you are ahead. When the first farmers were planting their wheat, nobody on the other
 side of the ocean was watching them and thinking "nice, I will wait a bit and come out with a better wheat for $100 less". They
 didn't even know. But Sony knew everything about the Saturn. In the console business the field is full of spies, the seeds get
-better and cheaper every year, and the one who plants last plants the best seeds. In other words, a head start is worth a lot when
+better and cheaper every year, and the one who plants last plants the best seeds. A head start is worth a lot when
 nobody can see you, and very little when everybody is looking.
 
 ## The continent with the wrong shape
@@ -87,7 +87,7 @@ as hard as it wanted, but the land around it was already empty.
 
 ## Or maybe we have it backwards
 
-And that's where the trap lies. We said that the first console loses, as if being first was the disease. But who is in a hurry
+Wait a minute, though. We said that the first console loses, as if being first was the disease. But who is in a hurry
 to start a new generation? Usually it's the one who isn't doing well in the current one! Sega rushed to the Dreamcast because
 the Saturn was dying. Nintendo rushed to the Wii U when the Wii had lost its shine. Microsoft came out first with the Xbox 360
 after the first Xbox had lost to the PlayStation 2 by 24 to 160. And the winner? The winner is sitting on a mountain of games and

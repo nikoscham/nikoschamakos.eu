@@ -104,7 +104,7 @@ With pellets of 8 mm, the same reactor needs 85 cubic meters of catalyst instead
 So, this is our machine: 1,000 tonnes of ammonia every day, with 85 cubic meters of catalyst. That's a bit more than one big shipping container,
 the 40-foot one. Now let's do the math. In 2022 the world made 123 million tonnes of nitrogen for
 fertilizer, and the best estimates say that it was feeding 48% of all people, which means 3.85 billion [[3]](#ref-3)
-[[6]](#ref-6). In other words, 32 kg of nitrogen per person per year. If the reactor works 90% of the time, we get this:
+[[6]](#ref-6). That's 32 kg of nitrogen per person per year. If the reactor works 90% of the time, we get this:
 
 <figure>
 <table>
