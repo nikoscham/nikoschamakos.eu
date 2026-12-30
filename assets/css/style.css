@@ -198,10 +198,6 @@ time {
 /* Upright photos: about as tall as a landscape photo, centered */
 .post-content figure.tall img { width: auto; max-width: 100%; max-height: 30rem; margin: 0 auto; }
 .post-content figure.tall figcaption { text-align: center; }
-/* Two portraits side by side, with one caption */
-.post-content figure.pair { display: flex; flex-wrap: wrap; justify-content: center; gap: 0 1rem; }
-.post-content figure.pair img { width: calc(50% - 0.5rem); max-width: 280px; }
-.post-content figure.pair figcaption { flex-basis: 100%; text-align: center; }
 .post-content blockquote {
   margin: 1.5rem 0;
   padding: 0.1rem 1.25rem;

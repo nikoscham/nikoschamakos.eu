@@ -12,21 +12,10 @@ in it came from the air, and that changed everything. Until that day, if you wan
 had beans, or you had ships that crossed the ocean with bird droppings from Peru and nitrate from the desert of Chile
 [[2]](#ref-2). Yes, really! Bird droppings were a very serious business.
 
-<figure>
-  <img src="{{ '/assets/images/posts/ammonia/guano-ships.jpg' | relative_url }}" alt="Old black and white photo of a rocky coast, with many sailing ships anchored close to the cliffs." loading="lazy">
-  <figcaption>Ships waiting for bird droppings at the Chincha Islands of Peru, around 1866. Photo from the album of HMS Topaze, <a href="https://commons.wikimedia.org/wiki/File:Carguio_de_guano_en_las_islas_Chincha..jpg">Wikimedia Commons</a>.</figcaption>
-</figure>
-
 The funny thing is that nitrogen is everywhere. It's 78% of the air that you are breathing right now. The plants are swimming in it and
 they are starving for it, because the two atoms of the N₂ molecule hold each other so tightly that no wheat can separate them. It's
 like sitting in front of a full fridge with a lock on the door. Haber found the key, Carl Bosch made it big enough for a
 factory, and today about half of the people on this planet eat from that fridge [[3]](#ref-3).
-
-<figure class="pair">
-  <img src="{{ '/assets/images/posts/ammonia/haber.jpg' | relative_url }}" alt="Portrait of Fritz Haber, bald, with a mustache and pince-nez glasses." loading="lazy">
-  <img src="{{ '/assets/images/posts/ammonia/bosch.jpg' | relative_url }}" alt="Portrait of Carl Bosch, with short hair, a mustache, round glasses and a bow tie." loading="lazy">
-  <figcaption>Fritz Haber (left) found the key, and Carl Bosch (right) made it big. Photos: Nobel Foundation, Wikimedia Commons (<a href="https://commons.wikimedia.org/wiki/File:Fritz_Haber.png">Haber</a>, <a href="https://commons.wikimedia.org/wiki/File:Carl_Bosch.jpg">Bosch</a>).</figcaption>
-</figure>
 
 I'm a chemical engineer, so for us this is something like the Beatles. Every student meets the ammonia reactor sooner or later. But there is a
 simple question that you will not find in most textbooks: how many people does one reactor feed? Well, let's see.
