@@ -184,6 +184,9 @@ The table shows how many times out of four they did the same as the real company
 to think first, up to 6,000 tokens for each answer. The quick answers of each model took about 15 seconds for everything, and the slow
 Qwen needed 16 minutes. The script and all the answers are [on GitHub](https://github.com/nikoscham/nikoschamakos.eu/tree/main/experiments/console-ceo).
 
+So 4/4 means that the model always did the same as the real company, and 0/4 that it never did. It's not a score! For the Saturn,
+4/4 is four times the same mistake.
+
 <table>
   <thead><tr><th>What the company did</th><th class="num">Llama</th><th class="num">Mistral</th><th class="num">Qwen</th><th class="num" style="white-space: normal">Slow Qwen</th></tr></thead>
   <tbody>
