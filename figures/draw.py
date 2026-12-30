@@ -1,31 +1,96 @@
 #!/usr/bin/env python3
 """Draw the charts of the blog posts from the CSV files next to this script.
 
-    python3 figures/draw.py
+    python3 figures/draw.py              all the charts
+    python3 figures/draw.py pentium-4    the charts of one post
 
 Writes the SVG files to assets/images/posts/. Needs only the Python standard library.
 The colors follow the site's light and dark mode (assets/css/style.css).
+README.md in this folder says where the numbers come from.
 """
 
 import csv
 import html
 import math
+import sys
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
 OUT = HERE.parent / "assets" / "images" / "posts"
 
-# (CSS for light mode, CSS for dark mode)
-BASE = (
+# hi and lo: filled shapes, green and gray. lh and ll: lines. m: small gray text.
+STYLE = (
     'text{font-family:-apple-system,BlinkMacSystemFont,"Helvetica Neue",Helvetica,Arial,sans-serif;fill:#1f2328}'
-    ".m{fill:#6b6f76}.grid{stroke:#ebe6da;stroke-width:1}.ref{stroke:#6b6f76;stroke-width:1.5;stroke-dasharray:4 4}",
-    "text{fill:#e6e6e6}.m{fill:#9aa0a6}.grid{stroke:#26302f}.ref{stroke:#9aa0a6}",
+    ".m{fill:#6b6f76}.grid{stroke:#ebe6da;stroke-width:1}.ref{stroke:#6b6f76;stroke-width:1.5;stroke-dasharray:4 4}"
+    ".hi{fill:#0f766e}.lo{fill:#a8a49a}.rest{fill:#b9b4a6}.area{fill:#0f766e;opacity:.14}"
+    ".lh{stroke:#0f766e;fill:none;stroke-width:3}.ll{stroke:#a8a49a;fill:none;stroke-width:2}"
+    ".ld{stroke:#a8a49a;fill:none;stroke-width:2;stroke-dasharray:6 4}"
+    ".line{stroke:#0f766e;stroke-width:2;fill:none}.dot{fill:#0f766e;stroke:#fffdf9;stroke-width:2}"
+    "@media (prefers-color-scheme:dark){text{fill:#e6e6e6}.m{fill:#9aa0a6}.grid{stroke:#26302f}.ref{stroke:#9aa0a6}"
+    ".hi,.area{fill:#2dd4bf}.lo,.rest{fill:#5d6664}.lh,.line{stroke:#2dd4bf}.ll,.ld{stroke:#5d6664}"
+    ".dot{fill:#2dd4bf;stroke:#141a1a}}"
 )
-BARS = (".hi{fill:#0f766e}.lo{fill:#a8a49a}", ".hi{fill:#2dd4bf}.lo{fill:#5d6664}")
-LINE = (
-    ".line{stroke:#0f766e;stroke-width:2;fill:none}.dot{fill:#0f766e;stroke:#fffdf9;stroke-width:2}",
-    ".line{stroke:#2dd4bf}.dot{fill:#2dd4bf;stroke:#141a1a}",
-)
+
+
+# Pieces of a chart. Each one returns a line of SVG.
+
+
+def num(value):
+    """At most one decimal: 200.0 -> 200, 59.349 -> 59.3"""
+    return f"{value:.1f}".removesuffix(".0")
+
+
+def text(x, y, content, size=13, bold=False, anchor=None, gray=False):
+    return (
+        "<text" + (' class="m"' if gray else "") + f' x="{num(x)}" y="{num(y)}" font-size="{size}"'
+        + (' font-weight="600"' if bold else "") + (f' text-anchor="{anchor}"' if anchor else "")
+        + f">{html.escape(content)}</text>"
+    )
+
+
+def line(x1, y1, x2, y2, css="grid"):
+    return f'<line class="{css}" x1="{num(x1)}" y1="{num(y1)}" x2="{num(x2)}" y2="{num(y2)}"/>'
+
+
+def rect(x, y, width, height, css, round_corners=False):
+    corners = ' rx="2"' if round_corners else ""
+    return f'<rect class="{css}" x="{num(x)}" y="{num(y)}" width="{num(width)}" height="{num(height)}"{corners}/>'
+
+
+def bar(x, y, end, height, css):
+    """Horizontal bar from x to end, with round corners at the end."""
+    h = num(end - x - 4)
+    return f'<path class="{css}" d="M{num(x)},{num(y)} h{h} a4,4 0 0 1 4,4 v{height - 8} a4,4 0 0 1 -4,4 h-{h} z"/>'
+
+
+def column(x, bottom, top, width, css):
+    """Vertical bar from bottom up to top, with round corners at the top."""
+    r = min(4, (bottom - top) / 2)
+    return (
+        f'<path class="{css}" d="M{num(x)},{num(bottom)} V{num(top + r)} a{num(r)},{num(r)} 0 0 1 {num(r)},-{num(r)} '
+        f'h{num(width - 2 * r)} a{num(r)},{num(r)} 0 0 1 {num(r)},{num(r)} V{num(bottom)} z"/>'
+    )
+
+
+def curve(points, css, tag="polyline"):
+    return f'<{tag} class="{css}" points="' + " ".join(f"{x:.1f},{y:.1f}" for x, y in points) + '"/>'
+
+
+def scale(low, high, start, end):
+    """Turn a value between low and high into a position between start and end."""
+    return lambda value: start + (value - low) / (high - low) * (end - start)
+
+
+def x_grid(x, ticks, top, bottom):
+    for tick in ticks:
+        yield line(x(tick), top, x(tick), bottom)
+        yield text(x(tick), bottom + 18, f"{tick:,}", 12, anchor="middle", gray=True)
+
+
+def y_grid(y, ticks, left, right, gap=8):
+    for tick in ticks:
+        yield line(left, y(tick), right, y(tick))
+        yield text(left - gap, y(tick) + 4, f"{tick:,}", 12, anchor="end", gray=True)
 
 
 def read(name):
@@ -33,81 +98,254 @@ def read(name):
         return list(csv.DictReader(f))
 
 
-def save(name, title, height, css, body):
-    title = html.escape(title)
-    style = BASE[0] + css[0] + "@media (prefers-color-scheme:dark){" + BASE[1] + css[1] + "}"
-    svg = (
+def save(name, label, height, body):
+    svg = [
         f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 {height}" width="720" height="{height}" '
-        f'role="img" aria-label="{title}">\n<style>{style}</style>\n'
-        f'<text x="0" y="20" font-size="16" font-weight="600">{title}</text>\n' + "\n".join(body) + "\n</svg>\n"
-    )
+        f'role="img" aria-label="{html.escape(label)}">',
+        f"<style>{STYLE}</style>", *body, "</svg>", "",
+    ]
     path = OUT / f"{name}.svg"
-    path.write_text(svg, encoding="utf-8")
+    path.parent.mkdir(parents=True, exist_ok=True)
+    path.write_text("\n".join(svg), encoding="utf-8")
     print(path.relative_to(HERE.parent))
 
 
-def number(text):
-    """1144 -> 1,144 and 190.4 -> 190.4"""
-    return f"{float(text):,.1f}" if "." in text else f"{int(text):,}"
+# Pentium 4
 
 
-def bar_chart(name, title, column, unit, top, ticks, refs=()):
-    """Horizontal bars, one for each row of the CSV. The axis goes from 0 to `top`."""
+def benchmark(name, title, column_name, unit, top, ticks, refs=()):
+    """Horizontal bars, one for each row of the CSV."""
     rows = read(name)
-    left, width, pitch = 250, 400, 46
-    bottom = 40 + pitch * len(rows) + 6
-    x = lambda value: left + value / top * width
-    body = []
-    for tick in ticks:
-        body.append(f'<line class="grid" x1="{x(tick):.1f}" y1="40" x2="{x(tick):.1f}" y2="{bottom}"/>')
-        body.append(f'<text class="m" x="{x(tick):.1f}" y="{bottom + 18}" font-size="12" text-anchor="middle">{tick:,}</text>')
-    body.append(f'<text class="m" x="650" y="{bottom + 38}" font-size="12" text-anchor="end">{unit}</text>')
+    bottom = 40 + 46 * len(rows) + 6
+    x = scale(0, top, 250, 650)
+    body = [text(0, 20, title, 16, bold=True), *x_grid(x, ticks, 40, bottom)]
+    body.append(text(650, bottom + 38, unit, 12, anchor="end", gray=True))
     for i, row in enumerate(rows):
-        y = 58.0 + pitch * i
-        end = x(float(row[column]))
-        length = end - left - 4  # the last 4 px are the round corners
-        color = "hi" if row["highlight"] == "yes" else "lo"
-        body.append(f'<text x="238" y="{y + 10}" font-size="13" text-anchor="end">{html.escape(row["label"])}</text>')
-        body.append(f'<text class="m" x="238" y="{y + 25}" font-size="11.5" text-anchor="end">{html.escape(row["source"])}</text>')
-        body.append(f'<path class="{color}" d="M{left},{y} h{length:.1f} a4,4 0 0 1 4,4 v14 a4,4 0 0 1 -4,4 h-{length:.1f} z"/>')
-        body.append(f'<text x="{end + 6:.1f}" y="{y + 16}" font-size="13" font-weight="600">{number(row[column])}</text>')
+        y, value = 58 + 46 * i, float(row[column_name])
+        body.append(text(238, y + 10, row["label"], anchor="end"))
+        body.append(text(238, y + 25, row["source"], 11.5, anchor="end", gray=True))
+        body.append(bar(250, y, x(value), 22, "hi" if row["highlight"] == "yes" else "lo"))
+        body.append(text(x(value) + 6, y + 16, f"{value:,}".removesuffix(".0"), bold=True))
     for value, label in refs:
-        body.append(f'<line class="ref" x1="{x(value):.1f}" y1="40" x2="{x(value):.1f}" y2="{bottom}"/>')
-        body.append(f'<text class="m" x="{x(value) - 5:.1f}" y="34" font-size="11.5" text-anchor="end">{label}</text>')
-    save(name, title, bottom + 46, BARS, body)
+        body.append(line(x(value), 40, x(value), bottom, "ref"))
+        body.append(text(x(value) - 5, 34, label, 11.5, anchor="end", gray=True))
+    save(name, title, bottom + 46, body)
 
 
-def cache_curve(name, title):
-    """Bandwidth against data size, with a logarithmic size axis from 2 KB to 400,000 KB."""
-    points = [(int(row["size_kb"]), int(row["mb_per_s"])) for row in read(name)]
-    x = lambda kb: 70 + 620 * math.log(kb / 2) / math.log(400000 / 2)
-    y = lambda mb: 280 - 230 * mb / 10000
-    body = []
-    for tick in range(0, 10001, 2000):
-        body.append(f'<line class="grid" x1="70" y1="{y(tick):.1f}" x2="690" y2="{y(tick):.1f}"/>')
-        body.append(f'<text class="m" x="62" y="{y(tick) + 4:.1f}" font-size="12" text-anchor="end">{tick:,}</text>')
+def cache_curve():
+    points = [(int(row["size_kb"]), int(row["mb_per_s"])) for row in read("pentium-4/cache-curve")]
+    log = scale(math.log(2), math.log(400000), 70, 690)
+    x, y = lambda kb: log(math.log(kb)), scale(0, 10000, 280, 50)
+    title = "Memory bandwidth on maeon by data size"
+    body = [text(0, 20, title, 16, bold=True), *y_grid(y, range(0, 10001, 2000), 70, 690)]
     for kb, label in ((4, "4 KB"), (64, "64 KB"), (1024, "1 MB"), (16384, "16 MB"), (262144, "256 MB")):
-        body.append(f'<text class="m" x="{x(kb):.1f}" y="298" font-size="12" text-anchor="middle">{label}</text>')
-    body.append('<text class="m" x="690" y="326" font-size="12" text-anchor="end">data size (three arrays together)</text>')
-    body.append('<text class="m" x="70" y="36" font-size="12">MB/s</text>')
-    body.append(f'<line class="ref" x1="{x(256):.1f}" y1="50" x2="{x(256):.1f}" y2="280"/>')
-    body.append(f'<text class="m" x="{x(256) + 6:.1f}" y="62" font-size="11.5">256 KB L2 cache</text>')
-    body.append('<polyline class="line" points="' + " ".join(f"{x(kb):.1f},{y(mb):.1f}" for kb, mb in points) + '"/>')
+        body.append(text(x(kb), 298, label, 12, anchor="middle", gray=True))
+    body.append(text(690, 326, "data size (three arrays together)", 12, anchor="end", gray=True))
+    body.append(text(70, 36, "MB/s", 12, gray=True))
+    body.append(line(x(256), 50, x(256), 280, "ref"))
+    body.append(text(x(256) + 6, 62, "256 KB L2 cache", 11.5, gray=True))
+    body.append(curve([(x(kb), y(mb)) for kb, mb in points], "line"))
     for kb, mb in points:
-        body.append(f'<circle class="dot" cx="{x(kb):.1f}" cy="{y(mb):.1f}" r="4"><title>{kb:,} KB: {mb:,} MB/s</title></circle>')
-    # Notes on the chart, placed by hand at (KB, MB/s)
-    for kb, mb, note in ((3.2, 7660, "about 9,000 MB/s in the cache"), (3000, 1180, "about 560 MB/s from PC133")):
-        body.append(f'<text x="{x(kb):.1f}" y="{y(mb):.1f}" font-size="13" font-weight="600">{note}</text>')
-    save(name, title, 340, LINE, body)
+        tip = f"<title>{kb:,} KB: {mb:,} MB/s</title>"
+        body.append(f'<circle class="dot" cx="{num(x(kb))}" cy="{num(y(mb))}" r="4">{tip}</circle>')
+    body.append(text(x(3.2), y(7660), "about 9,000 MB/s in the cache", bold=True))
+    body.append(text(x(3000), y(1180), "about 560 MB/s from PC133", bold=True))
+    save("pentium-4/cache-curve", title, 340, body)
 
 
-if __name__ == "__main__":
-    bar_chart(
+def pentium_4():
+    benchmark(
         "pentium-4/memory-bandwidth", "Memory bandwidth with a Pentium 4", "mb_per_s", "MB/s",
         top=3400, ticks=(0, 1000, 2000, 3000), refs=((1066, "PC133 peak"), (3200, "Pentium 4 bus")),
     )
-    bar_chart(
+    benchmark(
         "pentium-4/quake3-640", "Quake III Arena, 640×480, Pentium 4 2.0 GHz", "fps", "frames per second",
         top=280, ticks=(0, 50, 100, 150, 200, 250),
     )
-    cache_curve("pentium-4/cache-curve", "Memory bandwidth on maeon by data size")
+    cache_curve()
+
+
+# Console wars
+
+
+def console_wars():
+    x = scale(0, 160, 200, 640)
+    body = [text(0, 18, "Millions sold: first to arrive (gray) and best seller (green)", 16, bold=True)]
+    body += x_grid(x, (0, 50, 100, 150), 34, 394)
+    for row in read("console-wars/first-vs-best"):
+        first = row["role"] == "first"
+        y = 44 + 59 * (int(row["generation"]) - 1) + (0 if first else 22)
+        end = x(float(row["millions"]))
+        body.append(text(190, y + 13, f'{row["console"]}, {row["year"]}', anchor="end"))
+        body.append(bar(200, y, end, 18, "lo" if first else "hi"))
+        body.append(text(end + 7, y + 14, row["label"], bold=True))
+    label = "Units sold by the first console and by the best seller of six generations"
+    save("console-wars/first-vs-best", label, 420, body)
+
+
+# Ammonia
+
+
+def two_beds():
+    lines = {}
+    for row in read("ammonia/two-beds"):
+        lines.setdefault(row["line"], []).append((float(row["temperature_c"]), float(row["ammonia_percent"])))
+    x, y = scale(340, 620, 50, 650), scale(0, 40, 290, 45)
+    draw = lambda name, css: curve([(x(t), y(p)) for t, p in lines[name]], css)
+    (hot, percent), (cold, _) = lines["bed1"][-1], lines["bed2"][0]
+    body = [text(0, 18, "Ammonia in the gas, %", 16, bold=True), *y_grid(y, range(0, 41, 10), 50, 650)]
+    body += [text(x(t), 310, str(t), 12, anchor="middle", gray=True) for t in range(350, 601, 50)]
+    body += [
+        text(650, 332, "Temperature, °C", 12, anchor="end", gray=True),
+        draw("equilibrium", "ll"), line(x(hot), y(percent), x(cold), y(percent), "ld"),
+        draw("bed1", "lh"), draw("bed2", "lh"),
+        text(226, 82, "The wall (equilibrium)"), text(275, 256, "First bed"),
+        text(168, 175, "Second bed", anchor="end"), text(296, 214, "cooling", anchor="middle"),
+    ]
+    save("ammonia/two-beds", "Ammonia against temperature in a reactor with two beds", 340, body)
+
+
+def pellet():
+    pellets = {}
+    for row in read("ammonia/pellet"):
+        pellets.setdefault(row["pellet_mm"], []).append((float(row["distance_from_center"]), float(row["ammonia_percent"])))
+    x, y = scale(0, 1, 50, 610), scale(10, 28, 280, 45)
+    wall = 25.64  # equilibrium at 450 °C and 262 atm: no reaction above it
+    body = [text(0, 18, "Ammonia inside a pellet, %", 16, bold=True), *y_grid(y, (10, 15, 20, 25), 50, 610)]
+    body += [line(50, y(wall), 610, y(wall), "ld"), text(610, y(wall) - 7, "The wall: no reaction", anchor="end")]
+    for mm, points in pellets.items():
+        big = mm == "10"
+        body.append(curve([(x(r), y(p)) for r, p in points], "lh" if big else "ll"))
+        body.append(text(58, y(points[0][1]) - 7, f"{mm} mm", bold=big))
+    body += [text(50, 304, "center", 12, gray=True), text(610, 304, "surface", 12, anchor="end", gray=True)]
+    save("ammonia/pellet", "Ammonia inside catalyst pellets, from the center to the surface", 320, body)
+
+
+def read_population():
+    """Year -> (all the people, people without synthetic nitrogen), in billions."""
+    return {
+        int(row["year"]): (int(row["people"]) / 1e9, int(row["people_without_synthetic_nitrogen"]) / 1e9)
+        for row in read("ammonia/population")
+    }
+
+
+def population():
+    people = read_population()
+    x, y = scale(1900, 2023, 40, 600), scale(0, 8.5, 290, 40)
+    total = [(x(year), y(p[0])) for year, p in people.items()]
+    without = [(x(year), y(p[1])) for year, p in people.items()]
+    body = [text(0, 18, "People on Earth, billions", 16, bold=True), *y_grid(y, (0, 2, 4, 6, 8), 40, 600)]
+    body += [text(x(year), 312, str(year), 12, anchor="middle", gray=True) for year in range(1900, 2021, 20)]
+    body += [
+        curve(total + without[::-1], "area", "polygon"), curve(without, "ll"), curve(total, "lh"),
+        text(608, 56, f"Everybody, {people[2023][0]:.1f}", bold=True),
+        text(608, 164, "Without this"), text(608, 180, f"nitrogen, {people[2023][1]:.1f}"),
+        text(509, 155, "fed from air", anchor="middle"),
+    ]
+    label = "World population since 1900, and the part that could be fed without synthetic nitrogen"
+    save("ammonia/population", label, 325, body)
+
+
+def growth():
+    people = read_population()
+    body = [
+        text(0, 18, "New people in every 25 years, billions", 16, bold=True),
+        rect(0, 34, 12, 12, "hi", round_corners=True), text(18, 45, "fed by synthetic nitrogen"),
+        rect(190, 34, 12, 12, "rest", round_corners=True), text(208, 45, "fed without it"),
+    ]
+    for i, start in enumerate(range(1900, 2000, 25)):
+        y = 70 + 56 * i
+        new = people[start + 25][0] - people[start][0]
+        rest = people[start + 25][1] - people[start][1]
+        nitrogen = new - rest
+        split = 110 + 230 * nitrogen
+        end = split + 2 + 230 * rest
+        body += [
+            text(0, y + 22, f"{start} to {start + 25}"),
+            rect(110, y, split - 110, 34, "hi"), rect(split + 2, y, end - split - 2, 34, "rest"),
+            f'<text x="{end + 10:.0f}" y="{y + 22}" font-size="13"><tspan font-weight="600">{new:.1f}</tspan>'
+            f", nitrogen {100 * nitrogen / new:.0f}%</text>",
+        ]
+    save("ammonia/growth", "New people per 25 years, split by whether synthetic nitrogen feeds them", 300, body)
+
+
+def births_deaths():
+    child = {int(row["year"]): float(row["deaths_before_5_percent"]) for row in read("ammonia/child-deaths")}
+    x, y = scale(1900, 2023, 32, 300), scale(0, 40, 285, 70)
+    body = [
+        text(0, 18, "Children who die before age 5", 15, bold=True), text(0, 37, "of every 100 born", gray=True),
+        *y_grid(y, range(0, 41, 10), 32, 300, gap=6),
+        *(text(x(year), 306, str(year), 12, anchor="middle", gray=True) for year in (1900, 1950, 2000)),
+        curve([(x(year), y(share)) for year, share in child.items()], "lh"),
+        text(54, 59, f"{child[1900]:.0f} in 1900", bold=True),
+        text(300, 226, f"{child[2023]:.0f} in 2023", bold=True, anchor="end"),
+    ]
+    rows = read("ammonia/births-deaths")
+    x, y = scale(1950, 2023, 400, 650), scale(0, 160, 285, 70)
+    births, deaths = ([(x(int(row["year"])), y(int(row[key]) / 1e6)) for row in rows] for key in ("births", "deaths"))
+    body += [
+        text(368, 18, "Births and deaths in the world", 15, bold=True), text(368, 37, "millions per year", gray=True),
+        *y_grid(y, (0, 50, 100, 150), 400, 650, gap=6),
+        *(text(x(year), 306, str(year), 12, anchor="middle", gray=True) for year in (1950, 1975, 2000, 2023)),
+        curve(births + deaths[::-1], "area", "polygon"), curve(births, "lh"), curve(deaths, "ll"),
+        text(657, 111, "births", bold=True), text(657, 206, "deaths"), text(530, 167, "new people", anchor="middle"),
+    ]
+    save("ammonia/births-deaths", "Child deaths since 1900, and births and deaths per year since 1950", 320, body)
+
+
+def ammonia():
+    two_beds()
+    pellet()
+    population()
+    growth()
+    births_deaths()
+
+
+# Debian
+
+
+def software_axis():
+    y = scale(0, 100, 290, 90)
+    body = [
+        text(0, 20, "Programs missing only on the northern twin (mips)", 16, bold=True),
+        rect(0, 34, 12, 12, "hi", round_corners=True), text(18, 45, "needs another missing program"),
+        rect(222, 34, 12, 12, "lo", round_corners=True), text(240, 45, "missing by itself"),
+        *y_grid(y, range(0, 101, 25), 40, 720, gap=10),
+    ]
+    for i, row in enumerate(read("software-axis/gap")):
+        x, missing, waiting = 64 + 95 * i, int(row["missing_only_on_mips"]), int(row["waiting_for_another_program"])
+        if waiting:
+            body.append(rect(x, y(waiting), 56, 290 - y(waiting), "hi"))
+        body.append(column(x, y(waiting) - (2 if waiting else 0), y(missing), 56, "lo"))
+        body.append(text(x + 28, y(missing) - 7, str(missing), bold=True, anchor="middle"))
+        body.append(text(x + 28, 310, row["year"], 12, anchor="middle", gray=True))
+    save("software-axis/gap", "Programs missing only on mips, by Debian release", 330, body)
+
+
+# Foundation
+
+
+def foundation():
+    x = scale(0, 100, 200, 660)
+    body = [text(0, 18, "How often the best place really wins, in %", 16, bold=True), *x_grid(x, range(0, 101, 25), 50, 276)]
+    names = {"1": "1 beginning", "11": "11, like farming on Earth"}
+    for i, row in enumerate(read("foundation/beginnings")):
+        y, n, percent = 58 + 36 * i, row["beginnings"], float(row["best_place_wins_percent"])
+        body.append(text(190, y + 16, names.get(n, f"{int(n):,}"), anchor="end"))
+        body.append(bar(200, y, x(percent), 22, "hi" if n == "11" else "lo"))
+        body.append(text(x(percent) + 7, y + 16, "over 99" if percent > 99 else f"{percent:.0f}", bold=True))
+    body += [line(x(25), 50, x(25), 276, "ld"), text(x(25), 42, "pure luck", 12, anchor="middle", gray=True)]
+    label = "How often the best quarter of the galaxy ends as the largest, by number of independent beginnings"
+    save("foundation/beginnings", label, 306, body)
+
+
+POSTS = {
+    "pentium-4": pentium_4, "console-wars": console_wars, "ammonia": ammonia,
+    "software-axis": software_axis, "foundation": foundation,
+}
+
+if __name__ == "__main__":
+    for post in sys.argv[1:] or POSTS:
+        if post not in POSTS:
+            sys.exit(f"Unknown post: {post}. Choose from: {', '.join(POSTS)}")
+        POSTS[post]()

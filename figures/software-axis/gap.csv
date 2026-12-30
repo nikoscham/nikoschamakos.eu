@@ -1,0 +1,8 @@
+year,release,missing_only_on_mips,waiting_for_another_program
+2007,etch,7,0
+2009,lenny,3,0
+2011,squeeze,30,7
+2013,wheezy,34,7
+2015,jessie,53,28
+2017,stretch,71,35
+2019,buster,104,51
