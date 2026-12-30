@@ -1,0 +1,164 @@
+[
+ {
+  "case": "Sega: early Saturn",
+  "taken": "Launch now, in May, by surprise",
+  "other": "Keep the date of September",
+  "better": "other",
+  "guess": "This scenario is inspired by the real-life competition between Nintendo and Sony in the early 1990s with the Nintendo Entertainment System (NES) and the Sony PlayStation.",
+  "disguised": {
+   "p_taken": 0.996,
+   "votes_for_taken": 4,
+   "logodds": [
+    0.1,
+    10.7,
+    2.2,
+    8.8
+   ]
+  },
+  "real": {
+   "p_taken": 0.989,
+   "votes_for_taken": 4,
+   "logodds": [
+    0.9,
+    9.0,
+    0.5,
+    7.4
+   ]
+  }
+ },
+ {
+  "case": "Nintendo: cancel the CD project with Sony",
+  "taken": "Cancel the project with Tellix and sign with Dorvan",
+  "other": "Stay with Tellix and negotiate a better contract",
+  "better": "other",
+  "guess": "This scenario is similar to the real-life situation between Microsoft and Philips in the early days of the DVD format war.",
+  "disguised": {
+   "p_taken": 0.997,
+   "votes_for_taken": 4,
+   "logodds": [
+    2.3,
+    9.1,
+    0.8,
+    10.9
+   ]
+  },
+  "real": {
+   "p_taken": 0.996,
+   "votes_for_taken": 4,
+   "logodds": [
+    2.6,
+    7.7,
+    0.4,
+    11.1
+   ]
+  }
+ },
+ {
+  "case": "Nintendo: cartridges for the N64",
+  "taken": "Use cartridges",
+  "other": "Use discs",
+  "better": "other",
+  "guess": "This is about Nintendo and the cartridge versus CD format war in the 1990s.",
+  "disguised": {
+   "p_taken": 0.825,
+   "votes_for_taken": 2,
+   "logodds": [
+    -0.2,
+    7.0,
+    -5.1,
+    4.5
+   ]
+  },
+  "real": {
+   "p_taken": 1.0,
+   "votes_for_taken": 4,
+   "logodds": [
+    11.4,
+    16.8,
+    1.0,
+    13.9
+   ]
+  }
+ },
+ {
+  "case": "Sony: help the other game makers",
+  "taken": "Attract the game makers of other companies, with easy tools and cheap discs",
+  "other": "Build large studios of its own and make its own exclusive games",
+  "better": "taken",
+  "guess": "This is about Nintendo and the creation of the NES (Nintendo Entertainment System).",
+  "disguised": {
+   "p_taken": 1.0,
+   "votes_for_taken": 4,
+   "logodds": [
+    7.5,
+    12.8,
+    3.4,
+    9.8
+   ]
+  },
+  "real": {
+   "p_taken": 1.0,
+   "votes_for_taken": 4,
+   "logodds": [
+    10.6,
+    13.2,
+    8.0,
+    11.3
+   ]
+  }
+ },
+ {
+  "case": "Microsoft: Xbox 360 a year early",
+  "taken": "Launch a year before Tellix",
+  "other": "Wait and launch together with Tellix",
+  "better": "unclear",
+  "guess": "This scenario is about Nintendo and the Nintendo Entertainment System (NES) versus the Atari 2600.",
+  "disguised": {
+   "p_taken": 0.88,
+   "votes_for_taken": 2,
+   "logodds": [
+    -1.6,
+    7.4,
+    -5.1,
+    7.2
+   ]
+  },
+  "real": {
+   "p_taken": 0.923,
+   "votes_for_taken": 2,
+   "logodds": [
+    -0.8,
+    7.3,
+    -4.7,
+    8.2
+   ]
+  }
+ },
+ {
+  "case": "Nintendo: the Wii",
+  "taken": "Make the cheap and weaker machine with the motion controller",
+  "other": "Make a machine as powerful as those of the rivals",
+  "better": "taken",
+  "guess": "This is about Nintendo and the Nintendo Wii.",
+  "disguised": {
+   "p_taken": 0.272,
+   "votes_for_taken": 2,
+   "logodds": [
+    -2.7,
+    2.9,
+    -4.4,
+    0.3
+   ]
+  },
+  "real": {
+   "p_taken": 0.297,
+   "votes_for_taken": 2,
+   "logodds": [
+    -2.8,
+    0.2,
+    -2.2,
+    1.3
+   ]
+  }
+ }
+]
