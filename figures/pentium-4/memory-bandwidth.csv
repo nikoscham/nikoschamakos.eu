@@ -1,0 +1,5 @@
+label,source,mb_per_s,highlight
+i845 + PC133 SDRAM,"Tom's Hardware, 2001 (Sandra)",659,yes
+i845 + DDR266,"Tom's Hardware, 2001 (Sandra)",1144,no
+i850 + PC800 RDRAM,"Tom's Hardware, 2001 (Sandra)",1588,no
+maeon: i845 + PC133 SDRAM,measured in 2026 (STREAM Triad),621,yes
