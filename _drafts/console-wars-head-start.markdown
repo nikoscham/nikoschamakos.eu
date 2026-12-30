@@ -23,7 +23,7 @@ first, because they happened to live next to the best wild plants and animals, a
 cities, the kings, the ships and the steel [[3]](#ref-3). So, if we believe Diamond, you want to be first. And if you ask
 Sega, you really, really don't!
 
-But Diamond is not the only one with a theory. I also have *Why Nations Fail*, where Daron Acemoglu and James Robinson say that
+But Diamond is not the only one with a theory. There is also *Why Nations Fail*, where Daron Acemoglu and James Robinson say that
 the land matters much less, and what really counts is the rules [[4]](#ref-4). And there are more theories, about those who come
 late and those who go somewhere else. All these people tried to explain why some win and some lose, so let's give them a serious
 problem for once. Can they explain the console wars?
@@ -126,6 +126,12 @@ The best part is how Sony got into this business. It was making a CD player for 
 Nintendo was afraid of losing the control of its games, so it cancelled the project without even telling Sony. The king
 protected his rules so well that he created his own rival.
 
+<figure class="pair">
+  <img src="{{ '/assets/images/posts/console-wars/acemoglu.jpg' | relative_url }}" alt="Daron Acemoglu in a dark suit and a tie." loading="lazy">
+  <img src="{{ '/assets/images/posts/console-wars/robinson.jpg' | relative_url }}" alt="James Robinson smiling, with thick black glasses and a purple tie." loading="lazy">
+  <figcaption>Daron Acemoglu (left) and James Robinson (right). They got the Nobel Prize in economics in 2024, and not for the consoles! Photos: John Sears (<a href="https://commons.wikimedia.org/wiki/File:Daron_Acemoglu,_2024_Nobel_Prize_Laureate_in_Economics_4.jpg">1</a>, <a href="https://commons.wikimedia.org/wiki/File:James_A._Robinson,_2024_Nobel_Prize_Laureate_in_Economics_3_(cropped).jpg">2</a>), <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, cropped.</figcaption>
+</figure>
+
 ## The one who left
 
 And then comes the Wii, and ruins everything. It was weaker than its rivals, and many of the big game companies didn't know what to do
@@ -151,6 +157,14 @@ rule for your next purchase. Coming late helps, but only until somebody comes ev
 sometimes. The wild species, yes, and I think that this is the strongest part of Diamond's book as well. And the rules explain
 why the species came. So my winner is a team of two rivals: Diamond tells you that you need good neighbors, and Acemoglu
 and Robinson tell you how to keep them.
+
+| Theory | From | In one line | Does it work? |
+| --- | --- | --- | --- |
+| The head start | Diamond | The first one wins | No, 0 out of 6 |
+| Better late | Veblen, Golder and Tellis | The second one copies the good parts | Half, it finds only the losers |
+| The shape of the continent | Diamond | The old games travel with you | Sometimes: PlayStation 2 yes, Wii U no |
+| The wild species | Diamond | The best neighbors win | Yes, for the PlayStation and against the Dreamcast |
+| The strict king | Acemoglu and Robinson | Good rules bring the people | Yes, for the PlayStation, but not for the Wii |
 
 Could we have predicted the PlayStation? I think that in the summer of 1995 it was already a good bet. The game companies had signed,
 the CDs were cheap, and the price was $299. But not a sure one, and of course it's very easy to predict 1995 from here. With the same
