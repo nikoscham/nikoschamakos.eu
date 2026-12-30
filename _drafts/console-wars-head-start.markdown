@@ -150,6 +150,39 @@ money, and has no reason to change anything.
 So maybe arriving early doesn't make you lose. Maybe losing makes you arrive early. It's like saying that ambulances are
 dangerous, because the people inside them are always sick!
 
+## Could a machine do it better?
+
+It's easy to laugh at Sega thirty years later. So I wanted to see what somebody else would do in its place, somebody who doesn't know the
+end of the story. I put three small language models, Llama, Mistral and Qwen, to run the companies on my own computer. They
+got six real decisions, with the facts of that time and with invented names, so Sega became "Orvane" and Sony became
+"Tellix". I asked each question in four versions, because these models have a funny weakness, they often like an answer only because it's
+written second. The table shows how many times out of four they did the same as the real company, and the "slow Qwen" is the same Qwen, but with time to think first.
+
+<table>
+  <thead><tr><th>What the company did</th><th class="num">Llama</th><th class="num">Mistral</th><th class="num">Qwen</th><th class="num" style="white-space: normal">Slow Qwen</th></tr></thead>
+  <tbody>
+    <tr><td>Sega: launch the Saturn by surprise <span class="note">(it failed)</span></td><td class="num">3/4</td><td class="num">2/4</td><td class="num">4/4</td><td class="num">4/4</td></tr>
+    <tr><td>Nintendo: cancel the CD project with Sony <span class="note">(it created a rival)</span></td><td class="num">4/4</td><td class="num">3/4</td><td class="num">4/4</td><td class="num">4/4</td></tr>
+    <tr><td>Nintendo: stay with the cartridges <span class="note">(it lost Square)</span></td><td class="num">1/4</td><td class="num">3/4</td><td class="num">2/4</td><td class="num">0/4</td></tr>
+    <tr><td>Sony: help the other game companies <span class="note">(it won)</span></td><td class="num">3/4</td><td class="num">1/4</td><td class="num">4/4</td><td class="num">3/4</td></tr>
+    <tr><td>Microsoft: launch a year early <span class="note">(so and so)</span></td><td class="num">2/4</td><td class="num">2/4</td><td class="num">2/4</td><td class="num">1/4</td></tr>
+    <tr><td>Nintendo: make the cheap Wii <span class="note">(it won)</span></td><td class="num">4/4</td><td class="num">2/4</td><td class="num">2/4</td><td class="num">3/4</td></tr>
+  </tbody>
+</table>
+
+Nobody saved Sega! Llama and Mistral couldn't decide, and Qwen launched the Saturn early every single time. I even gave it
+a lot of time to think, and it saw the problem, that there were very few machines to sell. But four months alone in the shops
+were too sweet. In one of the answers it wrote that "since Tellix is new, maybe they can't compete with Orvane's established brand".
+Famous last words!
+
+They also cancelled the project with Sony almost every time, because they didn't want to lose the control. So the strict king is not a
+bad character, it's what looks reasonable from the throne. But when Qwen had time to think, it left the cartridges, and it made the
+Wii three times out of four. So thinking helps, just not against the head start. Even a machine falls for that one!
+
+Of course, this is a game and not a proof. The models are small, the decisions are only six, and the questions were written by
+somebody who knew the winners, me and another AI that helped me with the test. The names were hidden, but sometimes the models guessed
+the story anyway.
+
 ## Verdict
 
 So, who explains the console wars? The head start, no. It fails in six out of six, and it fails so well that you could almost use it as a
