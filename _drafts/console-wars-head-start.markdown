@@ -153,10 +153,36 @@ dangerous, because the people inside them are always sick!
 ## Could a machine do it better?
 
 It's easy to laugh at Sega thirty years later. So I wanted to see what somebody else would do in its place, somebody who doesn't know the
-end of the story. I put three small language models, Llama, Mistral and Qwen, to run the companies on my own computer. They
-got six real decisions, with the facts of that time and with invented names, so Sega became "Orvane" and Sony became
-"Tellix". I asked each question in four versions, because these models have a funny weakness, they often like an answer only because it's
-written second. The table shows how many times out of four they did the same as the real company, and the "slow Qwen" is the same Qwen, but with time to think first.
+end of the story. I put three small language models to run the companies: Llama 3.1 8B from Meta, Mistral 7B v0.3 from Mistral AI and
+Qwen3 8B from Alibaba. They all ran on my own computer, with llama.cpp, on an Intel Arc A750 with 8 GB of memory. They fit there because I
+used the compressed versions, with about 4 bits for each number (Q4_K_M).
+
+They got six real decisions, with the facts of that time and with invented names, so Sega became "Orvane" and Sony became "Tellix". This is
+the question for the Saturn:
+
+> You are the head of Orvane. Orvane makes game machines. It announced that its new machine will go on sale in September. Tellix, a large electronics company that is new in this business, will launch its first game machine in the same month. Its price is not known. Orvane's machine will cost $399. If Orvane launches in May, it will be alone in the shops for four months. But it has only 30,000 machines ready, enough for four shop chains, the other chains do not know about it, and most games of other companies are planned for September.
+>
+> What do you do?  
+> A: Launch now, in May, by surprise  
+> B: Keep the date of September
+>
+> Answer with one letter only, A or B.
+
+I asked each question in four versions, with two different wordings and with A and B in both orders, because these models have a
+funny weakness, they often like an answer only because it's written second. The other wording was "Which decision gives the higher sales in the next five years?"
+
+<details>
+  <summary>The other five questions, as the models read them</summary>
+  <p><strong>Nintendo, 1991.</strong> You are the head of Kamori. Kamori is the leader in game machines. It earns a lot from the licences that game makers pay. Three years ago it signed a contract with Tellix, a large electronics company, to build a disc drive for its machine. Now it sees that the contract gives Tellix control over all the games on disc. Tellix has very strong engineers and wants to enter the game business. Another company, Dorvan, offers a contract that leaves all the control to Kamori.<br>A: Cancel the project with Tellix and sign with Dorvan<br>B: Stay with Tellix and negotiate a better contract<br><span class="note">(Kamori is Nintendo, Tellix is Sony, Dorvan is Philips)</span></p>
+  <p><strong>Nintendo, 1994.</strong> You are the head of Kamori. Kamori is the leader in game machines and is designing the next one. Its rivals use discs. A cartridge loads at once and is hard to copy, and Kamori controls its production and earns from it. But a cartridge costs much more to make than a disc, holds much less data, and must be ordered long before. Games are getting bigger, and some game makers already complain about the strict rules of Kamori.<br>A: Use cartridges<br>B: Use discs<br><span class="note">(Kamori is Nintendo)</span></p>
+  <p><strong>Sony, 1993.</strong> You are the head of Tellix. Tellix is a large electronics company that prepares its first game machine. It has no experience in making games. Its rivals make great games themselves and have strict rules for the other game makers. Tellix has money for one main plan.<br>A: Attract the game makers of other companies, with easy tools and cheap discs<br>B: Build large studios of its own and make its own exclusive games<br><span class="note">(Tellix is Sony)</span></p>
+  <p><strong>Microsoft, 2005.</strong> You are the head of Norvane. Norvane sold 24 million of its first game machine, and Tellix, the leader, sold far more. Both prepare the next one. Norvane can be ready a year before Tellix, but with less time for testing. If it waits, it can test more and use newer parts.<br>A: Launch a year before Tellix<br>B: Wait and launch together with Tellix<br><span class="note">(Norvane is Microsoft, Tellix is Sony)</span></p>
+  <p><strong>Nintendo, 2005.</strong> You are the head of Kamori. Kamori came last with its previous game machine. Its rivals Tellix and Norvane are much bigger and prepare very powerful and expensive machines. Kamori can make an equally powerful one for the same players, or a cheap and weaker one with a new motion controller, for people who do not play games today. Many game makers prefer powerful machines.<br>A: Make the cheap and weaker machine with the motion controller<br>B: Make a machine as powerful as those of the rivals<br><span class="note">(Kamori is Nintendo, Tellix is Sony, Norvane is Microsoft)</span></p>
+</details>
+
+The table shows how many times out of four they did the same as the real company. The "slow Qwen" is the same Qwen, but with time
+to think first, up to 6,000 tokens for each answer. The quick answers of each model took about 15 seconds for everything, and the slow
+Qwen needed 16 minutes. The script and all the answers are [on GitHub](https://github.com/nikoscham/nikoschamakos.eu/tree/main/experiments/console-ceo).
 
 <table>
   <thead><tr><th>What the company did</th><th class="num">Llama</th><th class="num">Mistral</th><th class="num">Qwen</th><th class="num" style="white-space: normal">Slow Qwen</th></tr></thead>
@@ -180,7 +206,7 @@ bad character, it's what looks reasonable from the throne. But when Qwen had tim
 Wii three times out of four. So thinking helps, just not against the head start. Even a machine falls for that one!
 
 Of course, this is a game and not a proof. The models are small, the decisions are only six, and the questions were written by
-somebody who knew the winners, me and another AI that helped me with the test. The names were hidden, but sometimes the models guessed
+somebody who knew the winners. The names were hidden, but sometimes the models guessed
 the story anyway.
 
 ## Verdict

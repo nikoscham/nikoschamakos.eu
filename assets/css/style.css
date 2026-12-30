@@ -215,7 +215,9 @@ time {
 /* Data tables: numbers right-aligned in even-width digits, one highlighted row */
 .post-content td.num, .post-content th.num { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
 .post-content tr.mine td { background: var(--cream); font-weight: 600; }
-.post-content td .note { color: var(--muted); font-weight: 400; font-size: 0.8rem; }
+.post-content details { margin: 1.5rem 0; font-size: 0.9rem; }
+.post-content summary { cursor: pointer; color: var(--accent); font-weight: 600; }
+.post-content td .note, .post-content details .note { color: var(--muted); font-weight: 400; font-size: 0.8rem; }
 code {
   padding: 0.1em 0.3em;
   background: var(--code-bg);
