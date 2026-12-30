@@ -41,7 +41,7 @@ the bytes, on `mipsel` nobody will ever notice, while on `mips` the program fall
 
 <figure>
   <img src="{{ '/assets/images/posts/software-axis/sgi-indy.jpg' | relative_url }}" alt="A flat, bright blue desktop computer with the Silicon Graphics logo and the name Indy on the front." loading="lazy">
-  <figcaption>A citizen of the cold north: the Silicon Graphics Indy, a MIPS workstation from 1993 that could run the <code>mips</code> version of Debian. Photo: <a href="https://commons.wikimedia.org/wiki/File:Silicon_Graphics_Indy.jpg">Bilby</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, resized.</figcaption>
+  <figcaption>A citizen of the cold north: the Silicon Graphics Indy, a MIPS workstation from 1993 that could run the <code>mips</code> version of Debian. Photo: <a href="https://commons.wikimedia.org/wiki/File:Silicon_Graphics_Indy.jpg">Bilby</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>.</figcaption>
 </figure>
 
 There is also a second pair, `ppc64el` and `s390x`, both from the expensive world of IBM servers. They count in opposite

@@ -25,6 +25,12 @@ of the Earth and explains why they went the way they went, with plants, animals,
 [[3]](#ref-3). The one looks forward and the other looks backward. So, could Diamond take Seldon's job? And would Seldon survive on
 Earth? Well, let's see.
 
+<figure class="pair">
+  <img src="{{ '/assets/images/posts/foundation/asimov.jpg' | relative_url }}" alt="Black and white portrait of Isaac Asimov." loading="lazy">
+  <img src="{{ '/assets/images/posts/foundation/diamond.jpg' | relative_url }}" alt="Photo of Jared Diamond in 2016." loading="lazy">
+  <figcaption>Isaac Asimov (left), who invented Seldon, and Jared Diamond (right), who is applying for his job. Photos: <a href="https://commons.wikimedia.org/wiki/File:Isaac_Asimov_(cropped).jpg">Phillip Leonian</a>, public domain, and <a href="https://commons.wikimedia.org/wiki/File:Jared_Diamond_author_academic.jpg">Kenneth Zirkel</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>.</figcaption>
+</figure>
+
 ## A restaurant with 25 million tables
 
 Let's start with Seldon, and let's leave the Galaxy for a moment and go to a restaurant. The menu has four dishes. One of them is

@@ -82,7 +82,7 @@ as hard as it wanted, but the land around it was already empty.
 
 <figure>
   <img src="{{ '/assets/images/posts/console-wars/dreamcast.png' | relative_url }}" alt="A white Sega Dreamcast console next to its white controller." loading="lazy">
-  <figcaption>The Sega Dreamcast: a great farm, no wheat. Photo: <a href="https://commons.wikimedia.org/wiki/File:Dreamcast-Console-Set.png">Evan-Amos</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, resized.</figcaption>
+  <figcaption>The Sega Dreamcast: a great farm, no wheat. Photo: <a href="https://commons.wikimedia.org/wiki/File:Dreamcast-Console-Set.png">Evan-Amos</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>.</figcaption>
 </figure>
 
 ## Or maybe we have it backwards

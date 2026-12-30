@@ -52,7 +52,7 @@ atmospheres flying into the air!" [[9]](#ref-9). Haber opened the lock, but it w
 
 <figure class="tall">
   <img src="{{ '/assets/images/posts/ammonia/reactor-karlsruhe.jpg' | relative_url }}" alt="A tall, narrow and rusty steel cylinder with thick bolted flanges, standing on the grass in front of a university building." loading="lazy">
-  <figcaption>The door: a high-pressure ammonia reactor that BASF built in 1921, now at the university in Karlsruhe, the city where Haber had his laboratory. Photo: <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe,_Hochdruckreaktor_zur_Ammoniak-Synthese_--_2013_--_5282.jpg">Dietmar Rabich</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, resized.</figcaption>
+  <figcaption>The door: a high-pressure ammonia reactor that BASF built in 1921, now at the university in Karlsruhe, the city where Haber had his laboratory. Photo: <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe,_Hochdruckreaktor_zur_Ammoniak-Synthese_--_2013_--_5282.jpg">Dietmar Rabich</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>.</figcaption>
 </figure>
 
 ## Let's build one
