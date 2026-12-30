@@ -14,7 +14,7 @@ million [[2]](#ref-2).
 <figure class="pair">
   <img src="{{ '/assets/images/posts/console-wars/kalinske.jpg' | relative_url }}" alt="Tom Kalinske in a dark jacket, with a serious face." loading="lazy">
   <img src="{{ '/assets/images/posts/console-wars/kutaragi.jpg' | relative_url }}" alt="Ken Kutaragi smiling, in a Hawaiian shirt and a necklace of flowers." loading="lazy">
-  <figcaption>Tom Kalinske (left), the head of Sega of America, who announced the early Saturn, and Ken Kutaragi (right), the father of the PlayStation, both many years later. Guess who sold 102 million! Photos: <a href="https://commons.wikimedia.org/wiki/File:Tom_Kalinske_by_Gage_Skidmore.jpg">Gage Skidmore</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, cropped, and <a href="https://commons.wikimedia.org/wiki/File:Ken_kutaragi.jpg">Joi Ito</a>, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>.</figcaption>
+  <figcaption>Tom Kalinske (left), the head of Sega of America, who announced the early Saturn, and Ken Kutaragi (right), the father of the PlayStation. Guess who sold 102 million! Photos: <a href="https://commons.wikimedia.org/wiki/File:Tom_Kalinske_by_Gage_Skidmore.jpg">Gage Skidmore</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, cropped, and <a href="https://commons.wikimedia.org/wiki/File:Ken_kutaragi.jpg">Joi Ito</a>, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>.</figcaption>
 </figure>
 
 At the same time, I'm reading *Guns, Germs, and Steel*, where Jared Diamond explains why some people ended up with the guns

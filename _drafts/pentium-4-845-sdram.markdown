@@ -17,7 +17,7 @@ better.
 <figure class="pair">
   <img src="{{ '/assets/images/posts/pentium-4/barrett.jpg' | relative_url }}" alt="Craig Barrett smiling, in a tuxedo and a black bow tie." loading="lazy">
   <img src="{{ '/assets/images/posts/pentium-4/ruiz.jpg' | relative_url }}" alt="Héctor Ruiz in a dark suit and a paisley tie, with a serious look." loading="lazy">
-  <figcaption>The two sides of the race, some years later: Craig Barrett (left), the CEO of Intel in 2001, and Héctor Ruiz (right), the president of AMD, still not impressed by the clock speed. Photos: <a href="https://commons.wikimedia.org/wiki/File:Craig_Barrett_by_Gage_Skidmore.jpg">Gage Skidmore</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, and <a href="https://commons.wikimedia.org/wiki/File:Hector_ruiz.jpg">World Economic Forum</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a>, cropped.</figcaption>
+  <figcaption>The two sides of the race: Craig Barrett (left), the CEO of Intel in 2001, and Héctor Ruiz (right), the president of AMD, not impressed by the clock speed. Photos: <a href="https://commons.wikimedia.org/wiki/File:Craig_Barrett_by_Gage_Skidmore.jpg">Gage Skidmore</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, and <a href="https://commons.wikimedia.org/wiki/File:Hector_ruiz.jpg">World Economic Forum</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a>, cropped.</figcaption>
 </figure>
 
 The Pentium 4 series reached the 2 GHz milestone with some extraordinary prices
