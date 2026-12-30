@@ -39,6 +39,11 @@ backwards too, and most programs are written on a PC! So `mipsel` lives on the s
 normal-looking `mips` that lives somewhere up north, in the cold. If a programmer makes a small mistake with the order of
 the bytes, on `mipsel` nobody will ever notice, while on `mips` the program falls on its face.
 
+<figure>
+  <img src="{{ '/assets/images/posts/software-axis/sgi-indy.jpg' | relative_url }}" alt="A flat, bright blue desktop computer with the Silicon Graphics logo and the name Indy on the front." loading="lazy">
+  <figcaption>A citizen of the cold north: the Silicon Graphics Indy, a MIPS workstation from 1993 that could run the <code>mips</code> version of Debian. Photo: <a href="https://commons.wikimedia.org/wiki/File:Silicon_Graphics_Indy.jpg">Bilby</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, resized.</figcaption>
+</figure>
+
 There is also a second pair, `ppc64el` and `s390x`, both from the expensive world of IBM servers. They count in opposite
 directions too, but they are more like distant cousins than twins, so I trust them less.
 
