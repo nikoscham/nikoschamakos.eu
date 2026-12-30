@@ -17,6 +17,12 @@ they are starving for it, because the two atoms of the N₂ molecule hold each o
 like sitting in front of a full fridge with a lock on the door. Haber found the key, Carl Bosch made it big enough for a
 factory, and today about half of the people on this planet eat from that fridge [[3]](#ref-3).
 
+<figure class="pair">
+  <img src="{{ '/assets/images/posts/ammonia/haber.jpg' | relative_url }}" alt="Portrait of Fritz Haber, bald, with a mustache and pince-nez glasses." loading="lazy">
+  <img src="{{ '/assets/images/posts/ammonia/bosch.jpg' | relative_url }}" alt="Portrait of Carl Bosch, with short hair, a mustache, round glasses and a bow tie." loading="lazy">
+  <figcaption>Fritz Haber (left) found the key, and Carl Bosch (right) made it big. Photos: Nobel Foundation, Wikimedia Commons (<a href="https://commons.wikimedia.org/wiki/File:Fritz_Haber.png">Haber</a>, <a href="https://commons.wikimedia.org/wiki/File:Carl_Bosch.jpg">Bosch</a>).</figcaption>
+</figure>
+
 I'm a chemical engineer, so for us this is something like the Beatles. Every student meets the ammonia reactor sooner or later. But there is a
 simple question that you will not find in most textbooks: how many people does one reactor feed? Well, let's see.
 
