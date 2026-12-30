@@ -36,6 +36,7 @@ plugins:
 # Setting `exclude:` replaces Jekyll's default list, so the defaults are repeated here.
 exclude:
   - AGENTS.md
+  - experiments/
   - figures/
   - README.md
   - CNAME
