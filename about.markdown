@@ -23,5 +23,4 @@ University of Athens watching droplets sit on tiny structured surfaces, and work
 engineering software should run in a browser tab.
 
 <span class="lead-in">The rest of the time</span> I'm rescuing old PCs, installing Linux on things, and wiring up microcontrollers that mostly
-work. Some of them made it onto [Instructables](https://www.instructables.com/member/nikoscham/). The rest, including
-the ones that didn't work, end up here.
+work. The builds end up here, including the ones that didn't work.
