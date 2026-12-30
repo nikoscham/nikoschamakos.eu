@@ -12,10 +12,21 @@ in it came from the air, and that changed everything. Until that day, if you wan
 had beans, or you had ships that crossed the ocean with bird droppings from Peru and nitrate from the desert of Chile
 [[2]](#ref-2). Yes, really! Bird droppings were a very serious business.
 
+<figure>
+  <img src="{{ '/assets/images/posts/ammonia/guano-ships.jpg' | relative_url }}" alt="Old black and white photo of a rocky coast, with many sailing ships anchored close to the cliffs." loading="lazy">
+  <figcaption>Ships waiting for bird droppings at the Chincha Islands of Peru, around 1866. Photo from the album of HMS Topaze, <a href="https://commons.wikimedia.org/wiki/File:Carguio_de_guano_en_las_islas_Chincha..jpg">Wikimedia Commons</a>.</figcaption>
+</figure>
+
 The funny thing is that nitrogen is everywhere. It's 78% of the air that you are breathing right now. The plants are swimming in it and
 they are starving for it, because the two atoms of the N₂ molecule hold each other so tightly that no wheat can separate them. It's
 like sitting in front of a full fridge with a lock on the door. Haber found the key, Carl Bosch made it big enough for a
 factory, and today about half of the people on this planet eat from that fridge [[3]](#ref-3).
+
+<figure class="pair">
+  <img src="{{ '/assets/images/posts/ammonia/haber.jpg' | relative_url }}" alt="Portrait of Fritz Haber, bald, with a mustache and pince-nez glasses." loading="lazy">
+  <img src="{{ '/assets/images/posts/ammonia/bosch.jpg' | relative_url }}" alt="Portrait of Carl Bosch, with short hair, a mustache, round glasses and a bow tie." loading="lazy">
+  <figcaption>Fritz Haber (left) found the key, and Carl Bosch (right) made it big. Photos: Nobel Foundation, Wikimedia Commons (<a href="https://commons.wikimedia.org/wiki/File:Fritz_Haber.png">Haber</a>, <a href="https://commons.wikimedia.org/wiki/File:Carl_Bosch.jpg">Bosch</a>).</figcaption>
+</figure>
 
 I'm a chemical engineer, so for us this is something like the Beatles. Every student meets the ammonia reactor sooner or later. But there is a
 simple question that you will not find in most textbooks: how many people does one reactor feed? Well, let's see.
@@ -49,6 +60,11 @@ But 300 atmospheres is the pressure under 3 kilometers of water, and we want it 
 When BASF heard that the new process
 needed 100 atmospheres, the head of its laboratories was horrified. "Just yesterday we had an autoclave under a mere seven
 atmospheres flying into the air!" [[9]](#ref-9). Haber opened the lock, but it was Bosch who had to build the door.
+
+<figure class="tall">
+  <img src="{{ '/assets/images/posts/ammonia/reactor-karlsruhe.jpg' | relative_url }}" alt="A tall, narrow and rusty steel cylinder with thick bolted flanges, standing on the grass in front of a university building." loading="lazy">
+  <figcaption>The door: a high-pressure ammonia reactor that BASF built in 1921, now at the university in Karlsruhe, the city where Haber had his laboratory. Photo: <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe,_Hochdruckreaktor_zur_Ammoniak-Synthese_--_2013_--_5282.jpg">Dietmar Rabich</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, resized.</figcaption>
+</figure>
 
 ## Let's build one
 
