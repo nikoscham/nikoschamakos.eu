@@ -107,8 +107,12 @@ And now the fine print. Six generations are not a lot for statistics, and I noti
 later, so please don't take my "one in 864" chance of pure luck too seriously. But I don't think it's luck. The late ones see
 your price and buy cheaper parts, and the early ones are often in a hurry because they are already losing.
 
-The limit of 9 million was my choice. With a lower one, the fifth generation would
-start with the 3DO, which sold about 2 million, and it wouldn't change who won. The Xbox 360
+I also counted only the consoles that sold at least 9 million units, to leave out the small ones, and that was my choice. With
+a lower limit, the fifth generation would start with the 3DO, which sold about 2 million, and it wouldn't change who won. With
+a limit of 10 million it would! The Saturn and the Dreamcast would disappear, and the first to arrive would be the PlayStation
+and the PlayStation 2, which both won. But leaving out the losers because they lost too much would be a strange way to count.
+
+The Xbox 360
 finished last by only 3 million units, so there it was very close. The Switch and the newest consoles are still selling, and in the last generation the Xbox was first by just two days, which is not really a head start, it's a long
 weekend. Also, Nintendo often plays in its own continent, so counting the Switch together with the PlayStation 4 is a matter of taste.
 If you take it out, the Wii U is still last.
