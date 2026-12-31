@@ -20,3 +20,4 @@ This folder is not published on the website (see `exclude` in `_config.yml`).
 | `ammonia/births-deaths.csv` | Our World in Data, "Births and deaths", from UN World Population Prospects 2024 (CC BY 4.0) |
 | `software-axis/gap.csv` | My own count from the Debian package lists |
 | `foundation/beginnings.csv` | My own simulation, 2,000 histories for each row |
+| `sauropod/energy.csv` | My own simulation, from `experiments/sauropod-hearts/result-sauropod.json`; the drawing of the animal uses it too |

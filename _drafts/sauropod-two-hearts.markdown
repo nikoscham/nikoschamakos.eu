@@ -1,0 +1,149 @@
+---
+layout: post
+title: "One Heart or Two? How a Sauropod Gets Blood to Its Head"
+description: "In 1992, two researchers gave a dinosaur eight hearts. I simulated the plumbing, first of a giraffe and then of a sauropod, to see if it needed even two."
+date: 2027-02-01
+---
+
+In August 1992, *The Lancet*, one of the most serious medical journals in the world, published a paper about the heart of a dinosaur.
+Actually, about the hearts. The authors looked at the neck of *Barosaurus*, they thought about the poor heart that had to push blood
+all the way up there, and they made what they called "an educated guess": it had seven more of them along the way [[1]](#ref-1).
+Eight hearts! Each one takes the blood from the one below and passes it to the one above, like people passing buckets up a ladder.
+
+I have loved dinosaurs since I was a kid, and I'm an engineer, so I can't leave something like this alone. A neck is a pipe, a heart is a
+pump, and blood is a liquid that somebody has to lift. So let's forget eight for a moment and ask something simpler. Did it need
+even two?
+
+## The bill for being tall
+
+Every meter that you lift blood costs you about 78 mmHg, the same unit that the doctor uses on your arm. Your own pressure is around
+120 over 80, so a neck of two meters already costs more than you have. A giraffe pays that bill every day. The mean pressure at its heart
+is between 200 and 250 mmHg [[3]](#ref-3), and if your doctor saw this number on you, you wouldn't be going home.
+
+Now take a sauropod with a neck of 8 meters and lift it straight up. The blood column alone costs 620 mmHg, and the brain wants some
+pressure too. Roger Seymour and Harvey Lillywhite did this math in 2000, they found about 700 mmHg, and they decided that it was too
+much for any reasonable heart [[2]](#ref-2). For *Barosaurus*, the left ventricle alone would weigh about two tonnes
+[[9]](#ref-9). That's a car inside the chest, and it has to beat!
+
+So, either the neck stayed low, or there was a trick.
+
+## First, a giraffe
+
+Nobody has ever measured the blood pressure of a sauropod, for obvious reasons. So I built a giraffe first, because for a giraffe we have
+numbers to compare with. It's a circuit in Python: a heart that beats, elastic arteries, a body, a head, and neck veins that can collapse.
+I told it to keep 100 mmHg at the head, 1.6 meters above the heart, and to pump 16 liters per minute, as measured in real giraffes
+[[4]](#ref-4).
+
+It answered with 226 mmHg at the heart, right in the middle of the real range. Don't clap yet, because this one is easy. It's mostly the 100
+that I gave it, plus the weight of the blood. The veins are a better test.
+
+There is an old idea that says the heart doesn't have to lift anything. The blood that goes down pulls up the blood that goes up, like
+when you empty a fish tank with a hose. It's called a siphon, and if it worked, my giraffe would need only 106 mmHg. But for this, the
+pressure in the vein near the head must fall to 115 mmHg *below* zero, and a vein is not a hose. It's soft, so it goes flat. In real
+giraffes the pressure there is positive [[3]](#ref-3). In 2016 some researchers even built the siphon of a sauropod with real tubes, and at about
+14 meters the water started to boil at the top and the siphon broke [[7]](#ref-7). No free lunch for tall animals.
+
+My giraffe isn't perfect. When it lowers its head to drink, the pressure at its heart falls, as it does in real ones [[6]](#ref-6). But 1.9 liters
+of blood collect in its neck veins, and the real number is closer to 1.2 [[5]](#ref-5). My veins are probably too big.
+
+## The shape of a flat vein
+
+How easily does blood go through a vein that has collapsed? The easy way is to pretend that it's a smaller round pipe, but a flat vein looks
+more like a dumbbell, with two small channels at the sides and the walls touching in the middle. For this part I used
+[FEAScript](https://feascript.com/), my open source finite element library in JavaScript. The flow inside a straight pipe has the
+same equation as heat in a metal plate, so the library doesn't even need to know that it's looking at a giraffe.
+
+The flat vein lets through only 36% of the blood that a round one with the same area would. And how much does this change at the heart? Nothing!
+The vein just opens a bit more, and the heart never finds out. I spent some time on it, so now you have to know it too.
+
+## Now, the big one
+
+My sauropod weighs 20 tonnes and has a neck of 8 meters. I scaled its heart from the giraffe, and it came out with 21 beats and about
+250 liters per minute, which is a full bathtub and a bit more. Then I started to lift the neck, first with one heart:
+
+<figure>
+  <img src="{{ '/assets/images/posts/sauropod/necks.svg' | relative_url }}" alt="Drawing of a sauropod with its neck at six angles, and a person next to it. The pressure that its heart needs is 102 mmHg with the neck horizontal, 263 at 15 degrees, 413 at 30, 542 at 45, 641 at 60 and 724 with the neck vertical. The two lowest necks are green, because a giraffe does about the same." loading="lazy">
+  <figcaption>The same animal, six necks, and what each one asks from the heart. The neck and the person are to scale.</figcaption>
+</figure>
+
+With the neck horizontal, one heart is fine and the whole question disappears. At 15 degrees it needs 263 mmHg, a bit more than a giraffe, and we
+know that this is more or less possible, because giraffes exist. After that we are alone, and with the neck straight up the heart needs 724 mmHg.
+
+Then I put a second heart inside the neck, and I asked how much of the animal's energy goes to pumping:
+
+<figure>
+  <img src="{{ '/assets/images/posts/sauropod/energy.svg' | relative_url }}" alt="Line chart of the energy that the hearts use against the angle of the neck. With one heart it rises from 5% with a horizontal neck to 13% at 15 degrees and 36% with a vertical neck. With a second heart in the middle of the neck it reaches 17%. With a second heart low in the neck it stays between 5 and 6%. A dashed line shows the giraffe at 12%." loading="lazy">
+  <figcaption>The energy that the hearts burn, as a part of everything that the animal burns at rest. The flat dashed line is my giraffe, with the same calculation.</figcaption>
+</figure>
+
+With the neck straight up, the one heart burns more than a third of the energy of the animal, only to keep the blood moving. It's not the first
+time that somebody finds something like this. Seymour did the math again in 2009, and he got about half of the energy that it eats [[8]](#ref-8).
+
+And with two hearts? About 6%, at any angle!
+
+<figure>
+<table>
+  <thead><tr><th>Neck straight up</th><th class="num">Pressure at the main heart</th><th class="num">Main ventricle</th><th class="num">Second one</th></tr></thead>
+  <tbody>
+    <tr><td>One heart</td><td class="num">724 mmHg</td><td class="num">286 kg</td><td class="num">none</td></tr>
+    <tr><td>Second heart mid-neck</td><td class="num">326 mmHg</td><td class="num">103 kg</td><td class="num">3 kg</td></tr>
+    <tr class="mine"><td>Second heart low in the neck</td><td class="num">100 mmHg</td><td class="num">26 kg</td><td class="num">8 kg</td></tr>
+  </tbody>
+</table>
+<figcaption>Table 1: What the hearts must do and how much muscle they need, in my simulation.</figcaption>
+</figure>
+
+## The elevator
+
+Why is the difference so big? Somebody still has to lift the blood 8 meters, no? Yes, but look at how much blood. Only 2% of it goes to the head.
+The rest goes to the legs, the stomach and the tail, and it doesn't need 724 mmHg at all. But one heart has one pressure for everybody. It's like
+a block of flats where one person lives on the 20th floor, and to bring them water you raise the pressure in the whole building. A second
+pump, only for that flat, is much cheaper.
+
+This also says where to put it. I expected the middle of the neck, half the way for each heart, very fair. Wrong! In the middle, the
+main heart still has to push 4 meters up, and it does it with all the blood. The best place is low, right at the start of the neck. So the ladder
+with the buckets is not the best design. One good pump at the bottom is enough.
+
+## Verdict
+
+So, did the sauropods need two hearts? With the neck low, no. With the neck high all day, a second heart would be a
+wonderful idea, and that's exactly the problem, because a wonderful idea is not a fossil. Nobody has found a trace of a second heart, and
+hearts almost never fossilize anyway. Extra hearts do exist in nature. An octopus has three, and the idea was defended with
+examples like this [[10]](#ref-10). But the small one in my table, with its 8 kilos, has to make about 650 mmHg, almost three times the
+pressure of a giraffe. The animal doesn't escape the problem. It only makes it smaller and moves it to the neck. Seymour and
+Lillywhite looked at the extra hearts too, and they said that they were not feasible [[2]](#ref-2).
+
+If I had to bet, I would bet on one heart and a neck that stayed low most of the time, and went up only when there was something really good up
+there. But not everybody agrees. Other researchers looked at how living animals hold their necks, and they think that the sauropods held
+them high [[8]](#ref-8). If they are right, then somebody has to explain the pump.
+
+And now the fine print. My sauropod is a giraffe that was scaled up, with the metabolism of a mammal, and nobody knows if it had
+one. The model and its results are [on GitHub](https://github.com/nikoscham/nikoschamakos.eu/tree/main/experiments/sauropod-hearts). My second heart feeds only the head, while a real neck is full of muscles that want blood too. I tried four times more blood, and the two
+hearts still needed only 8%. And my single heart weighs 286 kg, very far from the two tonnes of the published one. Their animal
+is about twice as heavy as mine, and I give mine only the muscle that it needs, but this doesn't explain all of it. So trust the
+shape of the lines more than the kilos.
+
+Eight hearts, then? No, I don't think so. But I'm not going to laugh at the two authors either. They saw a real problem, and more than
+thirty years later we still don't know how the animal solved it. Life found a way. It just didn't leave us the drawings.
+
+## References
+
+<ol class="references">
+  <li id="ref-1">Daniel Choy and Peter Altman, "<a href="https://doi.org/10.1016/0140-6736(92)91722-K">The cardiovascular system of barosaurus: an educated guess</a>". <em>The Lancet</em> 340, 1992.</li>
+  <li id="ref-2">Roger Seymour and Harvey Lillywhite, "<a href="https://doi.org/10.1098/rspb.2000.1225">Hearts, neck posture and metabolic intensity of sauropod dinosaurs</a>". <em>Proceedings of the Royal Society B</em> 267, 2000.</li>
+  <li id="ref-3">Graham Mitchell and others, "<a href="https://journals.biologists.com/jeb/article/209/13/2515/16123/The-origin-of-mean-arterial-and-jugular-venous">The origin of mean arterial and jugular venous blood pressures in giraffes</a>". <em>Journal of Experimental Biology</em> 209, 2006.</li>
+  <li id="ref-4">Morten Smerup and others, "<a href="https://cob.silverchair.com/jeb/article/219/3/457/16781/The-thick-left-ventricular-wall-of-the-giraffe">The thick left ventricular wall of the giraffe heart normalises wall tension, but limits stroke volume and cardiac output</a>". <em>Journal of Experimental Biology</em> 219, 2016. The giraffes were under anaesthesia.</li>
+  <li id="ref-5">Emil Brøndum and others, "<a href="https://journals.physiology.org/doi/full/10.1152/ajpregu.90804.2008">Jugular venous pooling during lowering of the head affects blood pressure of the anesthetized giraffe</a>". <em>American Journal of Physiology</em> 297, 2009.</li>
+  <li id="ref-6">"<a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12012874/">Hemodynamics and drinking in the giraffe</a>". <em>Acta Physiologica</em>, 2025.</li>
+  <li id="ref-7">"<a href="https://journals.biologists.com/jeb/article/219/8/1154/16774/Neck-length-and-mean-arterial-pressure-in-the">Neck length and mean arterial pressure in the sauropod dinosaurs</a>". <em>Journal of Experimental Biology</em> 219, 2016.</li>
+  <li id="ref-8">Wikipedia, "<a href="https://en.wikipedia.org/wiki/Sauropod_neck_posture">Sauropod neck posture</a>".</li>
+  <li id="ref-9">University of Adelaide, "<a href="https://www.adelaide.edu.au/news/news180.html">Dinosaurs: new study counters age-old theory</a>".</li>
+  <li id="ref-10">"<a href="https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(05)60870-7/fulltext">Multiple hearts in animals other than Barosaurus</a>". <em>The Lancet</em> 352, 1998.</li>
+</ol>
+
+{% comment %}
+To check in the full papers before publishing, because I have seen only abstracts and summaries:
+- [1] the seven extra hearts; [3] pressure of a giraffe at the heart, 200 to 250 mmHg, and positive pressure in the jugular
+- [4] 16 liters per minute; [5] the 1.2 liters in the neck veins (from a later review); [6] pressure falls with the head down
+- [7] the siphon breaks; [8] half of the energy (Seymour 2009); [9] two tonnes and 5% of the body; [10] which animals it mentions
+{% endcomment %}

@@ -1,0 +1,17 @@
+hearts,neck_angle,percent_of_metabolism,pressure_mmhg
+one,0,5.2,102
+one,15,13.2,263
+one,30,20.8,413
+one,45,27.3,542
+one,60,32.3,641
+one,90,36.5,724
+second_low,15,5.3,100
+second_middle,15,5.2,100
+second_low,30,5.5,100
+second_middle,30,8.8,170
+second_low,45,5.6,100
+second_middle,45,12.1,235
+second_low,60,5.7,100
+second_middle,60,14.6,284
+second_low,90,5.8,100
+second_middle,90,16.8,326

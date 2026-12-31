@@ -30,6 +30,11 @@ STYLE = (
     ".hi,.area{fill:#2dd4bf}.lo,.rest{fill:#5d6664}.lh,.line{stroke:#2dd4bf}.ll,.ld{stroke:#5d6664}"
     ".dot{fill:#2dd4bf;stroke:#141a1a}}"
 )
+# Only in the drawing of the sauropod
+ANIMAL = (
+    "<style>.heart{fill:#c2410c}.person{fill:#1f2328}"
+    "@media (prefers-color-scheme:dark){.heart{fill:#fb923c}.person{fill:#e6e6e6}}</style>"
+)
 
 
 # Pieces of a chart. Each one returns a line of SVG.
@@ -339,9 +344,78 @@ def foundation():
     save("foundation/beginnings", label, 306, body)
 
 
+# Sauropod
+
+
+def sauropod_necks():
+    """The animal to scale, 28 pixels for each meter, with its neck at every angle of the simulation."""
+    bx, by, ground, meter = 372, 300, 408, 28
+    title = "What one heart must do to reach the head"
+    body = [
+        ANIMAL, text(0, 18, title, 16, bold=True), text(0, 38, "mean pressure at the heart, in mmHg", gray=True),
+        rect(0, 54, 12, 12, "hi", round_corners=True), text(18, 65, "about as hard as for a giraffe, or easier"),
+        rect(0, 76, 12, 12, "lo", round_corners=True), text(18, 87, "harder than for a giraffe"),
+        line(0, ground, 720, ground, "ref"),
+    ]
+    rows = [row for row in read("sauropod/energy") if row["hearts"] == "one"]
+    for row in reversed(rows):
+        angle = int(row["neck_angle"])
+        css, end = "hi" if angle <= 15 else "lo", 8 * meter
+        neck = (f"M-14,-24 C40,-17 120,-9 {end - 6},-6 C{end + 6},-9 {end + 14},-6 {end + 24},0 "
+                f"C{end + 26},5 {end + 16},7 {end - 4},6 C120,10 50,20 -14,30 z")
+        body.append(f'<path class="{css}" opacity="{0.9 if angle <= 15 else 0.6}" transform="translate({bx} {by}) rotate({-angle})" d="{neck}"/>')
+        a = math.radians(angle)
+        x, y = bx + (end + 34) * math.cos(a), by - (end + 34) * math.sin(a)
+        if angle == 90:
+            body.append(text(x, y - 6, f"90°: {row['pressure_mmhg']}", bold=True, anchor="middle"))
+        else:
+            body.append(text(x, y + 5, f"{angle}°: {row['pressure_mmhg']}", bold=True))
+    for x in (222, 338):                                     # the legs of the far side, then the near ones
+        body.append(f'<path class="lo" opacity="0.6" d="M{x},310 h30 l-5,50 l3,{ground - 360} h-24 l2,-{ground - 360} z"/>')
+    body.append(
+        '<path class="lo" d="M396,288 C376,268 350,258 322,252 C285,244 245,246 215,262 C170,284 90,318 4,330 '
+        'C90,328 160,318 200,312 C196,330 198,350 202,364 L200,408 L228,408 L230,366 C236,356 242,346 246,338 '
+        'C275,350 300,350 318,342 L322,366 L320,408 L348,408 L350,364 C364,352 392,342 402,322 C408,310 406,297 396,288 z"/>'
+    )
+    body.append(f'<path class="heart" d="M{bx - 12},{by + 14} c-16,-11 -13,-23 -6,-23 c4,0 6,3 6,6 c0,-3 2,-6 6,-6 c7,0 10,12 -6,23 z"/>')
+    # a person of 1.75 m
+    px, top = 520, ground - 1.75 * meter
+    body.append(f'<circle class="person" cx="{px}" cy="{num(top + 4)}" r="4"/>')
+    body.append(f'<path class="person" d="M{px - 6},{num(top + 10)} h12 v17 h-2.5 v{num(ground - top - 27)} h-3 v-18 h-1 v18 h-3 v-{num(ground - top - 27)} h-2.5 z"/>')
+    body.append(text(px + 14, ground - 12, "you", 12, gray=True))
+    save("sauropod/necks", title + ", for six angles of the neck", 420, body)
+
+
+def sauropod_energy():
+    x, y = scale(0, 90, 44, 540), scale(0, 40, 300, 60)
+    title = "How much of its energy a sauropod spends on its hearts"
+    body = [
+        text(0, 18, title, 16, bold=True), text(0, 38, "% of the energy it burns at rest", gray=True),
+        *y_grid(y, range(0, 41, 10), 44, 540),
+        *(text(x(angle), 318, f"{angle}°", 12, anchor="middle", gray=True) for angle in range(0, 91, 15)),
+        text(540, 340, "angle of the neck above the horizontal", 12, anchor="end", gray=True),
+        line(44, y(11.8), 540, y(11.8), "ref"), text(549, y(11.8) + 4, "giraffe, one heart, 12%", 12, gray=True),
+    ]
+    rows = read("sauropod/energy")
+    for hearts, css, name, bold in (("one", "ll", "one heart", False), ("second_middle", "ld", "second heart mid-neck", False),
+                                    ("second_low", "lh", "second heart low in the neck", True)):
+        points = [(int(row["neck_angle"]), float(row["percent_of_metabolism"])) for row in rows if row["hearts"] == hearts]
+        body.append(curve([(x(angle), y(percent)) for angle, percent in points], css))
+        end = y(points[-1][1])
+        body.append(text(549, end - 2, f"{points[-1][1]:.0f}%", bold=True))
+        body.append(text(549, end + 14, name, 12, bold=bold))
+    save("sauropod/energy", title + ", by the angle of its neck", 348, body)
+
+
+def sauropod():
+    sauropod_necks()
+    sauropod_energy()
+
+
 POSTS = {
     "pentium-4": pentium_4, "console-wars": console_wars, "ammonia": ammonia,
     "software-axis": software_axis, "foundation": foundation,
+    "sauropod": sauropod,
 }
 
 if __name__ == "__main__":
