@@ -248,6 +248,8 @@ If you take it out, the Wii U is still last.
 So, if you ever make a console, take your time. Let somebody else plant the first field, watch carefully, be nice to the
 farmers, and then walk to the microphone and say your number!
 
+The code and the results of this post are [on GitHub](https://github.com/nikoscham/nikoschamakos.eu/tree/main/experiments/console-ceo).
+
 ## References
 
 <ol class="references">

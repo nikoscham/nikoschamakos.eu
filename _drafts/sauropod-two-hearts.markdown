@@ -118,13 +118,15 @@ there. But not everybody agrees. Other researchers looked at how living animals 
 them high [[8]](#ref-8). If they are right, then somebody has to explain the pump.
 
 And now the fine print. My sauropod is a giraffe that was scaled up, with the metabolism of a mammal, and nobody knows if it had
-one. The model and its results are [on GitHub](https://github.com/nikoscham/nikoschamakos.eu/tree/main/experiments/sauropod-hearts). My second heart feeds only the head, while a real neck is full of muscles that want blood too. I tried four times more blood, and the two
+one. My second heart feeds only the head, while a real neck is full of muscles that want blood too. I tried four times more blood, and the two
 hearts still needed only 8%. And my single heart weighs 286 kg, very far from the two tonnes of the published one. Their animal
 is about twice as heavy as mine, and I give mine only the muscle that it needs, but this doesn't explain all of it. So trust the
 shape of the lines more than the kilos.
 
 Eight hearts, then? No, I don't think so. But I'm not going to laugh at the two authors either. They saw a real problem, and more than
 thirty years later we still don't know how the animal solved it. Life found a way. It just didn't leave us the drawings.
+
+The code and the results of this post are [on GitHub](https://github.com/nikoscham/nikoschamakos.eu/tree/main/experiments/sauropod-hearts).
 
 ## References
 

@@ -332,6 +332,8 @@ memory you can buy, and I got to keep both kidneys. The Ferrari still runs, just
 This is the first post in a series, and I will change one part at a time. Next comes the flagship itself: the 2.0 GHz
 Pentium 4, the $562 one, on the same board and the same Fiat tires. That's 5% more engine. Will we feel any of it?
 
+The numbers behind the charts of this post are [on GitHub](https://github.com/nikoscham/nikoschamakos.eu/tree/main/figures/pentium-4).
+
 ## References
 
 <ol class="references">

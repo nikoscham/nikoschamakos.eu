@@ -184,6 +184,8 @@ If you want to try it yourself, download the `Packages` files of the `main` sect
 processor. Keep only the packages whose `Architecture` is that processor (and not `all`), group them by `Source`, because
 one program may give many packages, and then compare the lists. No kidneys needed, just some patience!
 
+The code and the data of this post are [on GitHub](https://github.com/nikoscham/nikoschamakos.eu/tree/main/experiments/software-axis).
+
 ## References
 
 <ol class="references">

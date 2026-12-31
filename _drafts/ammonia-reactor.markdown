@@ -187,6 +187,8 @@ the most expensive part. The 48% is an estimate, and the 32 kg per person is an 
 waste and less meat, the same reactor could feed many more. Still, the next time that you eat a slice of bread, remember that about
 half of the nitrogen in you has passed through a hot steel tube like this one [[14]](#ref-14). You are partly a product of chemical engineering. You're welcome!
 
+The code and the results of this post are [on GitHub](https://github.com/nikoscham/nikoschamakos.eu/tree/main/experiments/ammonia).
+
 ## References
 
 <ol class="references">

@@ -122,6 +122,8 @@ on a real continent the land runs out, which makes things a bit more predictable
 
 So, if you ever want to predict the future, don't ask how many people there are. Ask how many of them read the menu!
 
+The code and the results of this post are [on GitHub](https://github.com/nikoscham/nikoschamakos.eu/tree/main/experiments/foundation).
+
 ## References
 
 <ol class="references">
