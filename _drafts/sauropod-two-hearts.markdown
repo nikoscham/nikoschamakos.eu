@@ -74,7 +74,7 @@ one was about 24, and the tallest at least 28 [[14]](#ref-14). With the neck str
 tree. It can pay all the 763 mmHg and still look at the middle of the trunk.
 
 But maybe most of its food wasn't up there. The mouths and the teeth of *Diplodocus* and *Apatosaurus*, two cousins of *Barosaurus*, show that they were eating near the
-ground, with a wide mouth that takes everything, like a lawn mower [[15]](#ref-15). Others, like *Brachiosaurus*, probably ate higher. The living relatives of the plants down there, like the horsetails, give about as
+ground, with a wide mouth that takes everything, like a lawn mower [[15]](#ref-15). Others, like *Brachiosaurus*, probably ate higher, and the same study says so. The living relatives of the plants down there, like the horsetails, give about as
 much energy as the leaves that animals eat today [[16]](#ref-16). And the big conifers started small too. With the neck at only 15 degrees, the head is already at 6 meters,
 higher than a giraffe, so it could eat a young tree of this size from the top to the ground. And it can move left and right for a whole lunch without one step. Maybe the long neck was not a ladder. Maybe it was the hose of a vacuum cleaner.
 
@@ -115,7 +115,7 @@ with the buckets is not the best design. One good pump at the bottom is enough.
 
 ## Now all of them
 
-*Barosaurus* was not the only one with this problem, so I put five more real animals in the same circuit, with their published necks [[25]](#ref-25) and weights [[24]](#ref-24), and with the neck straight up. I don't say that they
+*Barosaurus* was not the only one with this problem, so I put five more real animals in the same circuit, with their published necks [[25]](#ref-25) and weights [[24]](#ref-24) [[26]](#ref-26), and with the neck straight up. I don't say that they
 all stood like this, it's only a fair race:
 
 <figure>
@@ -262,8 +262,9 @@ The code and the results of this post are [on GitHub](https://github.com/nikosch
   <li id="ref-21">Times Higher Education, <a href="https://www.timeshighereducation.com/node/45994">article about the work of Donald Henderson</a>.</li>
   <li id="ref-22">Donald Henderson, "<a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC1810024">Tipsy punters: sauropod dinosaur pneumaticity, buoyancy and aquatic habits</a>". <em>Proceedings of the Royal Society B</em> 271, 2004.</li>
   <li id="ref-23">Mike Taylor and Mathew Wedel, "<a href="https://www.miketaylor.org.uk/dino/pubs/svpca2016/abstract.html">How big did Barosaurus get?</a>". 2016. The 8.5 meters are for the skeleton in New York.</li>
-  <li id="ref-24">Wikipedia, "<a href="https://en.wikipedia.org/wiki/Barosaurus">Barosaurus</a>". The other weights are also from the Wikipedia pages of the animals, and I took a round number inside each range.</li>
+  <li id="ref-24">Martin Sander and others, "<a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC3045712/">Biology of the sauropod dinosaurs: the evolution of gigantism</a>". <em>Biological Reviews</em> 86, 2011. The weights are in its table. The estimates for one animal can be very different, so I took a round number between them.</li>
   <li id="ref-25">Mike Taylor and Mathew Wedel, "<a href="https://peerj.com/articles/36">Why sauropods had long necks; and why giraffes have short necks</a>". <em>PeerJ</em> 1, 2013. The six necks are from its table, and those of <em>Brachytrachelopan</em>, <em>Barosaurus</em> and <em>Supersaurus</em> are estimates.</li>
+  <li id="ref-26">Wikipedia, "<a href="https://en.wikipedia.org/wiki/Brachytrachelopan">Brachytrachelopan</a>", for its 5 tonnes.</li>
 </ol>
 
 {% comment %}
@@ -273,10 +274,10 @@ To check in the full papers before publishing, because I have seen only abstract
 - [7] the siphon breaks; [8] half of the energy (Seymour 2009); [9] two tonnes and 5% of the body; [10] which animals it mentions
 - [11] the vortex; [12] the number is about 4; [13] 38% direct flow and 30% residual volume
 - [14] read: 19.3, 22.4 or 22.8, 25.0 and 28.4 m, all minimum heights. 24 m is the middle of the four. Newer work gives even taller trees
-- [15] and [16] only the abstracts. Whitlock says ground height for Diplodocus and Apatosaurus; Hummel thinks that the high browsers did eat Araucaria
+- [15] read in part: ground height for Diplodocus and Apatosaurus; Brachiosaurus "probably mid- to upper-canopy", from the neck and the limbs. [16] only the abstract; Hummel thinks that the high browsers did eat Araucaria
 - [17] and [22] only the abstract; [19] only through Taylor; [21] only a search summary of the article, 80%
 - [20] read in full. The 2 meters are an assumption of the paper, from the height of the elephant
 - the oxygen of one breath (almost half an hour) is my own rough estimate
-- [23] abstract; [24] Wikipedia: Brachytrachelopan 5 t, Giraffatitan 23 to 40, Mamenchisaurus hochuanensis 14 to 18, Supersaurus 35 to 44; Diplodocus carnegii 12 to 15 only from a search summary
-- [25] the table read in the arXiv version; Brachiosaurus ate higher: no source yet
+- [23] abstract; [24] table read: Diplodocus carnegii 12 to 15.2 t, Barosaurus 12.0 and 20.0, Giraffatitan (as Brachiosaurus brancai) 16 to 78, most 29 to 47, Mamenchisaurus hochuanensis 14.3 to 18.2, Supersaurus 40.2; [26] only Wikipedia
+- [25] the table read in the arXiv version
 {% endcomment %}

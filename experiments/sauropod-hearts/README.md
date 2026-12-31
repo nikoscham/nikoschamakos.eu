@@ -71,7 +71,8 @@ This says what a second heart would save. It does not say that the animal had on
 
 - The part of the energy depends on the neck and not on the weight, because the output of the heart and the metabolism both grow with the weight to the power 0.75.
 - The necks are from the table of Taylor and Wedel (2013); *Brachytrachelopan*, *Barosaurus* and *Supersaurus* are estimates there. The weights are round numbers
-  inside the ranges of Wikipedia: 5, 12 to 15, 12 to 20, 23 to 40, 14 to 18 (*M. hochuanensis*) and 35 to 44 tonnes.
+  between the estimates in the table of Sander and others (2011): *Diplodocus* 12 to 15.2 tonnes, *Barosaurus* 12 and 20, *Giraffatitan* 16 to 78 (most of them 29 to 47),
+  *M. hochuanensis* 14.3 to 18.2, *Supersaurus* 40.2. That of *Brachytrachelopan* is from Wikipedia. The part of the energy does not depend on them.
 - The second heart sits at one eighth of the neck. The flow to the head and the vessels of the neck grow with the weight to the power 0.75, from 5 L/min at 20 tonnes.
 - A vertical neck is not a claim about how they lived. It is the same test for all.
 
