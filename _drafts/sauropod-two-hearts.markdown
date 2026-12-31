@@ -140,6 +140,13 @@ solves the flow 1,600 times in each beat, so every 1.7 milliseconds. The blood i
 Three beats take 5 minutes on 6 cores of my computer.
 
 <figure>
+  <img src="{{ '/assets/images/posts/sauropod/heart-mesh.jpg' | relative_url }}" alt="Three views of the mesh of the second heart, an egg with two pipes on top made of small triangles. First from outside, then cut open so that the tetrahedra inside are visible, and then cut open when it is squeezed, narrower and with smaller cells." loading="lazy">
+  <figcaption>The 58,752 pieces. When the heart squeezes, the same pieces fit in less space.</figcaption>
+</figure>
+
+And this is what the blood does inside:
+
+<figure>
   <img src="{{ '/assets/images/posts/sauropod/heart-3d.jpg' | relative_url }}" alt="Four 3D views of an egg-shaped chamber with two pipes on top, its front wall transparent like glass, and the paths of the blood drawn inside as thin tubes. First, it squeezes and red, fast blood leaves from the right pipe. Second, it is narrow and almost empty. Third, blood comes down from the left pipe and fills it. Fourth, the blood inside turns in one large circle." loading="lazy">
   <figcaption>One beat of the second heart, with the front wall made of glass so that we can look inside. The tubes show where the blood is going at that moment. Blue is slow and dark red is fast, up to 1.5 meters per second.</figcaption>
 </figure>

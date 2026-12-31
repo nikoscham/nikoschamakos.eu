@@ -17,7 +17,7 @@ It needs Python with NumPy and SciPy, and Node.js for the vein. The last one tak
 | `vein.py`, `vein.mjs` | The form of a vein that collapses, and the flow inside it, solved with FEAScript (0.5.0) |
 | `circulation.py` | The circuit. It uses the resistance of the vein from `result-vein.json` |
 | `sauropod.py` | The same circuit for the sauropod, with a second heart in the neck |
-| `heart3d.py`, `heart3d_read.py`, `heart3d_draw.py` | The second heart in 3D, with OpenFOAM: the case, the numbers and the pictures |
+| `heart3d.py`, `heart3d_read.py`, `heart3d_draw.py`, `heart3d_mesh.py` | The second heart in 3D, with OpenFOAM: the case, the numbers and the pictures |
 | `species.py` | Six real species in the same circuit |
 | `snorkel.py` | The same *Barosaurus* with its body in deep water |
 | `result-*.json` | The results of December 31, 2026 |
@@ -91,6 +91,7 @@ decomposePar -case $CASE && mkdir $CASE/run
 (cd $CASE/run && mpirun -np 6 pimpleFoam -parallel -case $CASE)
 python3 heart3d_read.py $CASE 4000
 pvpython --force-offscreen-rendering heart3d_draw.py $CASE heart.png 6.09 6.50 7.51 8.10
+pvpython --force-offscreen-rendering heart3d_mesh.py $CASE mesh.png
 ```
 
 This one takes about 5 minutes. OpenFOAM must start from a folder inside the case, or it does not find the motion of the wall.
