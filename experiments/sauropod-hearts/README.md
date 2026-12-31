@@ -75,6 +75,11 @@ This one takes about 5 minutes. OpenFOAM must start from a folder inside the cas
 
 | | 18,362 cells | 58,752 cells | 137,410 cells |
 | --- | --- | --- | --- |
+| Size of the cells | 6 mm | 4 mm | 3 mm |
+| Steps in a beat | 800 (3.5 ms) | 1,600 (1.7 ms) | 2,400 (1.2 ms) |
+| Highest Courant number | 8.8 | 7.3 | 6.2 |
+| Beats | 3 | 3 | 2 |
+| Time on 6 processors | 46 s | 5 min | 15 min |
 | Pressure lost on the way out, last beat | 3.3 mmHg | 3.2 mmHg | 3.0 mmHg |
 | Highest speed, last beat | 1.4 m/s | 1.4 m/s | 1.4 m/s |
 | Old blood still inside after 1 beat | 64% | 63% | 63% |
@@ -96,6 +101,8 @@ Against published measurements of healthy people. I have read only abstracts and
 - The result after 3 beats changes with the mesh, so the post does not use it.
 - The circuit assumed a loss of 16 mmHg. With 3.6, the hearts still burn 5.7% of the metabolism.
 - Before the heart, I checked OpenFOAM with a straight pipe: 0.14% from the exact answer.
+- The cells are tetrahedra of one size, without thin layers near the wall. The time scheme is Euler and the speed scheme is `linearUpwind`.
+- The figure shows streamlines, the direction of the blood at one moment, from the 58,752 cells.
 - The valves are perfect and have no leaflets, the motion of the wall is given, and there is no turbulence model.
 - The tracers are 4,000 points that move with the blood. The old blood is what was in the egg at the start, when it was full.
 

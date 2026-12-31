@@ -110,9 +110,13 @@ All this time the second heart was only a few lines in a circuit. So I built it 
 that engineers use for pipes, cars and airplanes. It's an egg as big as a large mug, with one pipe in and one pipe out. Its walls squeeze
 once every 2.8 seconds, and each time they push out 230 mL of blood, a small glass.
 
+For those who like the details, I cut the blood into 58,752 small tetrahedra, about 4 mm each, and the mesh moves together with the walls. OpenFOAM (`pimpleFoam`)
+solves the flow 1,600 times in each beat, so every 1.7 milliseconds. The blood is a simple liquid, four times thicker than water, without a turbulence model.
+Three beats take 5 minutes on 6 cores of my computer.
+
 <figure>
-  <img src="{{ '/assets/images/posts/sauropod/heart-3d.jpg' | relative_url }}" alt="Four cuts through an egg-shaped chamber with two pipes on top. First, it squeezes and dark red, fast blood leaves from the right pipe. Second, it is narrow and almost empty. Third, blood comes down from the left pipe and fills it. Fourth, the blood inside turns in one large circle." loading="lazy">
-  <figcaption>One beat of the second heart, cut in the middle. The darker the red, the faster the blood, up to 1.4 meters per second. The arrows show only the direction.</figcaption>
+  <img src="{{ '/assets/images/posts/sauropod/heart-3d.jpg' | relative_url }}" alt="Four 3D views of an egg-shaped chamber with two pipes on top, its front wall transparent like glass, and the paths of the blood drawn inside as thin tubes. First, it squeezes and red, fast blood leaves from the right pipe. Second, it is narrow and almost empty. Third, blood comes down from the left pipe and fills it. Fourth, the blood inside turns in one large circle." loading="lazy">
+  <figcaption>One beat of the second heart, with the front wall made of glass so that we can look inside. The tubes show where the blood is going at that moment. Blue is slow and dark red is fast, up to 1.4 meters per second.</figcaption>
 </figure>
 
 Look at the last picture! The blood that comes in doesn't stop at the bottom. It turns around and makes one big vortex, and something similar
@@ -127,6 +131,22 @@ For this we can compare with real people. In healthy hearts, measured with MRI, 
 somebody who only entered the shop to ask for the time, and 30% stays for two beats or more [[13]](#ref-13). In mine, only 11% goes straight through, and
 36% stays. So your heart is the better design, and I'm glad to hear it! Mine pushes out only a third of its blood with each beat, while a human one
 pushes out more than half.
+
+But can we trust the mesh? The usual test is to make the cells smaller and see if the answer changes, so I did it three times, with smaller time steps too:
+
+<figure>
+<table>
+  <thead><tr><th>Cell size</th><th class="num">Cells</th><th class="num">Steps per beat</th><th class="num">Pressure lost</th><th class="num">Old blood left</th></tr></thead>
+  <tbody>
+    <tr><td>6&nbsp;mm</td><td class="num">18,362</td><td class="num">800</td><td class="num">3.3 mmHg</td><td class="num">36%</td></tr>
+    <tr class="mine"><td>4&nbsp;mm</td><td class="num">58,752</td><td class="num">1,600</td><td class="num">3.2 mmHg</td><td class="num">37%</td></tr>
+    <tr><td>3&nbsp;mm</td><td class="num">137,410</td><td class="num">2,400</td><td class="num">3.0 mmHg</td><td class="num">36%</td></tr>
+  </tbody>
+</table>
+<figcaption>Table 2: The same heart on three meshes, with the pressure lost at the exit and the old blood that is still inside after two beats. The pictures come from the middle one.</figcaption>
+</figure>
+
+The percentage of old blood stays almost the same. The pressure still falls a little, but between 3.3 and 3.0 no dinosaur will notice.
 
 So, as a pump, it works, but nobody would give it a prize. And be careful, because I cheated in the most important place. I told the walls how to move, and they obeyed. If a real
 muscle could squeeze against 646 mmHg, all day and for a whole life, no simulation of the blood can tell you.
