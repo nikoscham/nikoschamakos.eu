@@ -104,6 +104,33 @@ This also says where to put it. I expected the middle of the neck, half the way 
 main heart still has to push 4 meters up, and it does it with all the blood. The best place is low, right at the start of the neck. So the ladder
 with the buckets is not the best design. One good pump at the bottom is enough.
 
+## Let's build the second heart
+
+All this time the second heart was only a few lines in a circuit. So I built it in 3D, with [OpenFOAM](https://www.openfoam.com/), the free software
+that engineers use for pipes, cars and airplanes. It's an egg as big as a large mug, with one pipe in and one pipe out. Its walls squeeze
+once every 2.8 seconds, and each time they push out 230 mL of blood, a small glass.
+
+<figure>
+  <img src="{{ '/assets/images/posts/sauropod/heart-3d.jpg' | relative_url }}" alt="Four cuts through an egg-shaped chamber with two pipes on top. First, it squeezes and dark red, fast blood leaves from the right pipe. Second, it is narrow and almost empty. Third, blood comes down from the left pipe and fills it. Fourth, the blood inside turns in one large circle." loading="lazy">
+  <figcaption>One beat of the second heart, cut in the middle. The darker the red, the faster the blood, up to 1.4 meters per second. The arrows show only the direction.</figcaption>
+</figure>
+
+Look at the last picture! The blood that comes in doesn't stop at the bottom. It turns around and makes one big vortex, and something similar
+happens inside your own heart, right now [[11]](#ref-11). There is even a number for it, how long the jet is compared to its width, and in healthy hearts
+it's about 4 [[12]](#ref-12). Mine has 4.0! Don't be impressed, because I chose the width of the pipe myself, so a part of it is luck.
+
+I wanted to know two things. First, does the blood lose a lot of pressure at the exit? No, only about 3 mmHg, next to the 646 that the heart has
+to make. In my circuit I had assumed 16, so I was too strict, but the 6% stays 6%. Second, is there a corner where the blood stands still? Because blood that
+stands still makes clots, and a clot on the way to the brain is the last thing that you want.
+
+For this we can compare with real people. In healthy hearts, measured with MRI, 38% of the blood comes in and leaves with the very next beat, like
+somebody who only entered the shop to ask for the time, and 30% stays for two beats or more [[13]](#ref-13). In mine, only 11% goes straight through, and
+36% stays. So your heart is the better design, and I'm glad to hear it! Mine pushes out only a third of its blood with each beat, while a human one
+pushes out more than half.
+
+So, as a pump, it works, but nobody would give it a prize. And be careful, because I cheated in the most important place. I told the walls how to move, and they obeyed. If a real
+muscle could squeeze against 646 mmHg, all day and for a whole life, no simulation of the blood can tell you.
+
 ## Verdict
 
 So, did the sauropods need two hearts? With the neck low, no. With the neck high all day, a second heart would be a
@@ -120,7 +147,8 @@ them high [[8]](#ref-8). If they are right, then somebody has to explain the pum
 And now the fine print. My sauropod is a giraffe that was scaled up, with the metabolism of a mammal, and nobody knows if it had
 one. My second heart feeds only the head, while a real neck is full of muscles that want blood too. I tried four times more blood, and the two
 hearts still needed only 8%. And my single heart weighs 286 kg, very far from the two tonnes of the published one. Their animal
-is about twice as heavy as mine, and I give mine only the muscle that it needs, but this doesn't explain all of it. So trust the
+is about twice as heavy as mine, and I give mine only the muscle that it needs, but this doesn't explain all of it. The valves of the
+3D heart are perfect, they open and close on time and they have no leaflets, so a real one would lose more. So trust the
 shape of the lines more than the kilos.
 
 Eight hearts, then? No, I don't think so. But I'm not going to laugh at the two authors either. They saw a real problem, and more than
@@ -141,6 +169,9 @@ The code and the results of this post are [on GitHub](https://github.com/nikosch
   <li id="ref-8">Wikipedia, "<a href="https://en.wikipedia.org/wiki/Sauropod_neck_posture">Sauropod neck posture</a>".</li>
   <li id="ref-9">University of Adelaide, "<a href="https://www.adelaide.edu.au/news/news180.html">Dinosaurs: new study counters age-old theory</a>".</li>
   <li id="ref-10">"<a href="https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(05)60870-7/fulltext">Multiple hearts in animals other than Barosaurus</a>". <em>The Lancet</em> 352, 1998.</li>
+  <li id="ref-11">Philip Kilner and others, "<a href="https://doi.org/10.1038/35008075">Asymmetric redirection of flow through the heart</a>". <em>Nature</em> 404, 2000.</li>
+  <li id="ref-12">Morteza Gharib and others, "<a href="https://www.pnas.org/doi/10.1073/pnas.0600520103">Optimal vortex formation as an index of cardiac health</a>". <em>PNAS</em> 103, 2006.</li>
+  <li id="ref-13">"<a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC5833126/">Test-retest variability of left ventricular 4D flow cardiovascular magnetic resonance measurements in healthy subjects</a>". 45 healthy people.</li>
 </ol>
 
 {% comment %}
@@ -148,4 +179,5 @@ To check in the full papers before publishing, because I have seen only abstract
 - [1] the seven extra hearts; [3] pressure of a giraffe at the heart, 200 to 250 mmHg, and positive pressure in the jugular
 - [4] 16 liters per minute; [5] the 1.2 liters in the neck veins (from a later review); [6] pressure falls with the head down
 - [7] the siphon breaks; [8] half of the energy (Seymour 2009); [9] two tonnes and 5% of the body; [10] which animals it mentions
+- [11] the vortex; [12] the number is about 4; [13] 38% direct flow and 30% residual volume
 {% endcomment %}
