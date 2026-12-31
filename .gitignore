@@ -5,6 +5,11 @@ _site
 vendor
 .bundle
 .DS_Store
+__pycache__
+node_modules
+
+# FEAScript, downloaded for the experiments
+/feascript.mjs
 
 # Private notes, kept out of git
 NOTES.md

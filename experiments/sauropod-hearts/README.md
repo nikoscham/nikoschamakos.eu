@@ -4,12 +4,13 @@ The circulation of an animal with a long neck, as a circuit: a heart that beats,
 neck veins that collapse. The first animal is the giraffe, because we have measurements of it. Then a sauropod of 20 tonnes lifts its neck, with one heart and with two.
 
 ```
-FEASCRIPT=/path/to/FEAScript-core/dist/feascript.esm.js python3 experiments/sauropod-hearts/vein.py
+curl -o feascript.mjs https://raw.githubusercontent.com/FEAScript/FEAScript-core/d253a4e/dist/feascript-lite.esm.min.js
+FEASCRIPT=$PWD/feascript.mjs python3 experiments/sauropod-hearts/vein.py
 python3 experiments/sauropod-hearts/circulation.py
 python3 experiments/sauropod-hearts/sauropod.py
 ```
 
-It needs Python with NumPy and SciPy, and Node.js for the first command. The last one takes about half a minute.
+It needs Python with NumPy and SciPy, and Node.js for the vein. The last one takes about half a minute.
 
 | File | What it is |
 | --- | --- |

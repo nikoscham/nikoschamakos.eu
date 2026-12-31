@@ -1,7 +1,7 @@
 """The section of a neck vein that collapses: its form, and how easily the blood goes through it.
 The vein is a thin elastic ring that bends and does not stretch. For each area we find the form with the least bending,
 where the walls can touch but not cross. Then FEAScript (vein.mjs) solves the flow inside.
-Run: FEASCRIPT=/path/to/feascript.esm.js python3 vein.py -> result-vein.json"""
+Run: FEASCRIPT=/path/to/feascript.mjs python3 vein.py -> result-vein.json"""
 import json, math, os, subprocess
 import numpy as np
 from scipy.optimize import minimize
