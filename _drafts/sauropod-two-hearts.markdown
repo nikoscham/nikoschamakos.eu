@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "One Heart or Two? How a Sauropod Gets Blood to Its Head"
-description: "In 1992, two researchers gave a dinosaur eight hearts. I simulated the plumbing, first of a giraffe and then of a sauropod, to see if it needed even two."
+description: "In 1992, two researchers gave a dinosaur eight hearts. I simulated the plumbing, first of a giraffe and then of a sauropod, to see if it needed even two. Then I put it in a lake."
 date: 2027-02-01
 ---
 
@@ -58,18 +58,28 @@ The vein just opens a bit more, and the heart never finds out. I spent some time
 
 ## Now, the big one
 
-My sauropod weighs 20 tonnes and has a neck of 8 meters. I scaled its heart from the giraffe, and it came out with 21 beats and about
+My sauropod weighs 20 tonnes and has a neck of 8 meters. It's not a real species, I chose round numbers, but it's close to *Barosaurus*, which had a neck of about 8.5
+meters [[23]](#ref-23) and weighed 12 to 20 tonnes [[24]](#ref-24). I scaled its heart from the giraffe, and it came out with 21 beats and about
 250 liters per minute, which is a full bathtub and a bit more. Then I started to lift the neck, first with one heart:
 
 <figure>
-  <img src="{{ '/assets/images/posts/sauropod/necks.svg' | relative_url }}" alt="Drawing of a sauropod with its neck at six angles, and a person next to it. The pressure that its heart needs is 102 mmHg with the neck horizontal, 263 at 15 degrees, 413 at 30, 542 at 45, 641 at 60 and 724 with the neck vertical. The two lowest necks are green, because a giraffe does about the same." loading="lazy">
-  <figcaption>The same animal, six necks, and what each one asks from the heart. The neck and the person are to scale.</figcaption>
+  <img src="{{ '/assets/images/posts/sauropod/necks.svg' | relative_url }}" alt="Drawing of a sauropod with its neck at six angles, next to a person and a typical conifer of 24 meters. The head of the animal with its neck up is at 12 meters. The pressure that its heart needs is 102 mmHg with the neck horizontal, 263 at 15 degrees, 413 at 30, 542 at 45, 641 at 60 and 724 with the neck vertical. The two lowest necks are green, because a giraffe does about the same." loading="lazy">
+  <figcaption>The same animal, six necks, and what each one asks from the heart. The neck, the person and the tree are to scale.</figcaption>
 </figure>
 
 With the neck horizontal, one heart is fine and the whole question disappears. At 15 degrees it needs 263 mmHg, a bit more than a giraffe, and we
 know that this is more or less possible, because giraffes exist. After that we are alone, and with the neck straight up the heart needs 724 mmHg.
 
-Then I put a second heart inside the neck, and I asked how much of the animal's energy goes to pumping:
+So how did it eat from the big trees? It didn't! We have four fossil logs from the same rocks as *Barosaurus*, and the smallest one was a tree of at least 19 meters, a typical
+one was about 24, and the tallest at least 28 [[14]](#ref-14). With the neck straight up, the head of my animal is at 12. So there is no angle that brings it to the top of a grown
+tree. It can pay all the 724 mmHg and still look at the middle of the trunk.
+
+But maybe most of its food wasn't up there. The mouths and the teeth of *Diplodocus* and *Apatosaurus*, two cousins of *Barosaurus*, show that they were eating near the
+ground, with a wide mouth that takes everything, like a lawn mower [[15]](#ref-15). Others, like *Brachiosaurus*, probably ate higher. The living relatives of the plants down there, like the horsetails, give about as
+much energy as the leaves that animals eat today [[16]](#ref-16). And the big conifers started small too. With the neck at only 15 degrees, the head is already at 6 meters,
+higher than a giraffe, so it could eat a young tree of this size from the top to the ground. And it can move left and right for a whole lunch without one step. Maybe the long neck was not a ladder. Maybe it was the hose of a vacuum cleaner.
+
+Back to the hearts. I put a second one inside the neck, and I asked how much of the animal's energy goes to pumping:
 
 <figure>
   <img src="{{ '/assets/images/posts/sauropod/energy.svg' | relative_url }}" alt="Line chart of the energy that the hearts use against the angle of the neck. With one heart it rises from 5% with a horizontal neck to 13% at 15 degrees and 36% with a vertical neck. With a second heart in the middle of the neck it reaches 17%. With a second heart low in the neck it stays between 5 and 6%. A dashed line shows the giraffe at 12%." loading="lazy">
@@ -151,6 +161,39 @@ The percentage of old blood stays almost the same. The pressure still falls a li
 So, as a pump, it works, but nobody would give it a prize. And be careful, because I cheated in the most important place. I told the walls how to move, and they obeyed. If a real
 muscle could squeeze against 646 mmHg, all day and for a whole life, no simulation of the blood can tell you.
 
+## Or just add a lake
+
+There is one more way out, and it's older than the eight hearts. If you had an old book about dinosaurs, you know the picture. A huge sauropod stands at the bottom of a
+lake, and only the head comes out, like the periscope of a submarine. The neck was a snorkel! And for the heart this is not a stupid idea. Blood is heavy, but
+water is almost as heavy, and it presses the body from outside. For each meter, the blood costs 78 mmHg and the water pays back 74.
+
+So I took the animal with one heart and the neck straight up, and I filled the lake slowly:
+
+<figure>
+  <img src="{{ '/assets/images/posts/sauropod/snorkel.svg' | relative_url }}" alt="Drawing of a sauropod with its neck vertical in a lake, with the surface of the water at five heights. When it holds its breath, its heart needs 724 mmHg with the water at the heart, 576 with 2 meters of water over the heart, 429 with 4, 282 with 6 and 135 with 8. When it breathes, it needs 724 at every depth." loading="lazy">
+  <figcaption>The same heart, with the water at five heights. Look at the first column, and don't look at the second one yet.</figcaption>
+</figure>
+
+With 8 meters of water over the heart, it needs only 135 mmHg, and the energy falls from 36% to 7%. No second heart, no eight hearts, just a lake. I was
+ready to write that the old books were right.
+
+But you saw the second column, didn't you? The first one is for an animal that holds its breath. Its lungs are closed, so everything inside has the pressure of the
+lake. When it breathes, the snorkel is open at the top, and its lungs have the pressure of the air. The heart lives next to them, in the same chest, so it has
+to lift the blood 8 meters again, alone. The lake helps the heart only while the animal doesn't breathe. As a design, this has a small problem.
+
+And the breath itself? To take air in, the chest has to open with the whole lake sitting on it. When healthy men suck air as hard as they can, they make about 100
+centimeters of water, and women about 70 [[17]](#ref-17). The unit says it all. One meter over your lungs, and your best breath ever is just enough. Let's say that a big
+animal can do it, and let's only send the bill. With the lungs of a mammal of this size [[18]](#ref-18), at 8 meters the breathing alone would cost 108% of the energy that the animal
+burns at rest. Sauropods probably breathed more like birds, with less air, but half of the air is still 54%. Kenneth Kermack said already in 1951 that
+the water wouldn't let the lungs open [[19]](#ref-19). I just didn't expect the same argument to kill the heart too.
+
+One animal really does it. The elephant crosses rivers walking on the bottom, with only the tip of its trunk outside. It has only about 2 meters of water over its lungs, and
+even for this, its lungs are glued to the chest with strong tissue, probably because the small vessels there would break
+[[20]](#ref-20). My sauropod wants 8 meters.
+
+So, one deep breath and then down, like a whale? By a rough sum it could stay almost half an hour. Only that it can't go down, because it floats! A sauropod, with all the air in
+its body, had about 80% of the density of water [[21]](#ref-21), and digital sauropods in digital water even tip over [[22]](#ref-22). To sink, mine would have to eat 5 tonnes of stones first.
+
 ## Verdict
 
 So, did the sauropods need two hearts? With the neck low, no. With the neck high all day, a second heart would be a
@@ -160,6 +203,8 @@ examples like this [[10]](#ref-10). But the small one in my table, with its 8 ki
 pressure of a giraffe. The animal doesn't escape the problem. It only makes it smaller and moves it to the neck. Seymour and
 Lillywhite looked at the extra hearts too, and they said that they were not feasible [[2]](#ref-2).
 
+And the lake works only for a sauropod that is full of stones and doesn't breathe.
+
 If I had to bet, I would bet on one heart and a neck that stayed low most of the time, and went up only when there was something really good up
 there. But not everybody agrees. Other researchers looked at how living animals hold their necks, and they think that the sauropods held
 them high [[8]](#ref-8). If they are right, then somebody has to explain the pump.
@@ -168,7 +213,7 @@ And now the fine print. My sauropod is a giraffe that was scaled up, with the me
 one. My second heart feeds only the head, while a real neck is full of muscles that want blood too. I tried four times more blood, and the two
 hearts still needed only 8%. And my single heart weighs 286 kg, very far from the two tonnes of the published one. Their animal
 is about twice as heavy as mine, and I give mine only the muscle that it needs, but this doesn't explain all of it. The valves of the
-3D heart are perfect, they open and close on time and they have no leaflets, so a real one would lose more. So trust the
+3D heart are perfect, they open and close on time and they have no leaflets, so a real one would lose more. In the lake it has the lungs of a mammal, and I left out its windpipe of 8 meters. So trust the
 shape of the lines more than the kilos.
 
 Eight hearts, then? No, I don't think so. But I'm not going to laugh at the two authors either. They saw a real problem, and more than
@@ -192,6 +237,17 @@ The code and the results of this post are [on GitHub](https://github.com/nikosch
   <li id="ref-11">Philip Kilner and others, "<a href="https://doi.org/10.1038/35008075">Asymmetric redirection of flow through the heart</a>". <em>Nature</em> 404, 2000.</li>
   <li id="ref-12">Morteza Gharib and others, "<a href="https://www.pnas.org/doi/10.1073/pnas.0600520103">Optimal vortex formation as an index of cardiac health</a>". <em>PNAS</em> 103, 2006.</li>
   <li id="ref-13">"<a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC5833126/">Test-retest variability of left ventricular 4D flow cardiovascular magnetic resonance measurements in healthy subjects</a>". 45 healthy people.</li>
+  <li id="ref-14">Carole Gee and others, "<a href="https://giw.utahgeology.org/giw/index.php/GIW/article/view/41">Silicified logs of Agathoxylon hoodii from Rainbow Draw, and their implications for araucariaceous conifer forests in the Upper Jurassic Morrison Formation</a>". <em>Geology of the Intermountain West</em> 6, 2019.</li>
+  <li id="ref-15">John Whitlock, "<a href="https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3071828/">Inferences of diplodocoid feeding behavior from snout shape and microwear analyses</a>". <em>PLoS ONE</em> 6, 2011.</li>
+  <li id="ref-16">Jürgen Hummel and others, "<a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC2600911">In vitro digestibility of fern and gymnosperm foliage: implications for sauropod feeding ecology and diet selection</a>". <em>Proceedings of the Royal Society B</em>, 2008.</li>
+  <li id="ref-17">"<a href="https://pubmed.ncbi.nlm.nih.gov/9817693/">Determinants of maximal inspiratory pressure. The Baltimore Longitudinal Study of Aging</a>". Healthy people from 20 to 90 years old.</li>
+  <li id="ref-18">Walter Stahl, "Scaling of respiratory variables in mammals". <em>Journal of Applied Physiology</em> 22, 1967. I took the numbers from the table of <a href="https://arxiv.org/abs/2005.12362">a newer paper</a>.</li>
+  <li id="ref-19">Kenneth Kermack, "A note on the habits of the sauropods". <em>Annals and Magazine of Natural History</em> 4, 1951. I read about it in Michael Taylor, "<a href="https://arxiv.org/abs/1302.5142">Aspects of the history, anatomy, taxonomy and palaeobiology of sauropod dinosaurs</a>".</li>
+  <li id="ref-20">John West, "<a href="https://www.elephants.com/pdf/whyelephantscansnorkel.pdf">Why doesn't the elephant have a pleural space?</a>". <em>News in Physiological Sciences</em> 17, 2002.</li>
+  <li id="ref-21">Times Higher Education, <a href="https://www.timeshighereducation.com/node/45994">article about the work of Donald Henderson</a>.</li>
+  <li id="ref-22">Donald Henderson, "<a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC1810024">Tipsy punters: sauropod dinosaur pneumaticity, buoyancy and aquatic habits</a>". <em>Proceedings of the Royal Society B</em> 271, 2004.</li>
+  <li id="ref-23">Mike Taylor and Mathew Wedel, "<a href="https://www.miketaylor.org.uk/dino/pubs/svpca2016/abstract.html">How big did Barosaurus get?</a>". 2016. The 8.5 meters are for the skeleton in New York.</li>
+  <li id="ref-24">Wikipedia, "<a href="https://en.wikipedia.org/wiki/Barosaurus">Barosaurus</a>".</li>
 </ol>
 
 {% comment %}
@@ -200,4 +256,10 @@ To check in the full papers before publishing, because I have seen only abstract
 - [4] 16 liters per minute; [5] the 1.2 liters in the neck veins (from a later review); [6] pressure falls with the head down
 - [7] the siphon breaks; [8] half of the energy (Seymour 2009); [9] two tonnes and 5% of the body; [10] which animals it mentions
 - [11] the vortex; [12] the number is about 4; [13] 38% direct flow and 30% residual volume
+- [14] read: 19.3, 22.4 or 22.8, 25.0 and 28.4 m, all minimum heights. 24 m is the middle of the four. Newer work gives even taller trees
+- [15] and [16] only the abstracts. Whitlock says ground height for Diplodocus and Apatosaurus; Hummel thinks that the high browsers did eat Araucaria
+- [17] and [22] only the abstract; [19] only through Taylor; [21] only a search summary of the article, 80%
+- [20] read in full. The 2 meters are an assumption of the paper, from the height of the elephant
+- the oxygen of one breath (almost half an hour) is my own rough estimate
+- [23] and [24] only search summaries; Brachiosaurus ate higher: no source yet
 {% endcomment %}

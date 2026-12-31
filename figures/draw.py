@@ -30,10 +30,10 @@ STYLE = (
     ".hi,.area{fill:#2dd4bf}.lo,.rest{fill:#5d6664}.lh,.line{stroke:#2dd4bf}.ll,.ld{stroke:#5d6664}"
     ".dot{fill:#2dd4bf;stroke:#141a1a}}"
 )
-# Only in the drawing of the sauropod
+# Only in the drawings of the sauropod
 ANIMAL = (
-    "<style>.heart{fill:#c2410c}.person{fill:#1f2328}"
-    "@media (prefers-color-scheme:dark){.heart{fill:#fb923c}.person{fill:#e6e6e6}}</style>"
+    "<style>.heart,.bad{fill:#c2410c}.person{fill:#1f2328}.tree{fill:#7d8f6b}.good{fill:#0f766e}.water{fill:#3b82a6;opacity:.1}"
+    "@media (prefers-color-scheme:dark){.heart,.bad{fill:#fb923c}.person{fill:#e6e6e6}.tree{fill:#62755a}.good{fill:#2dd4bf}.water{fill:#38bdf8}}</style>"
 )
 
 
@@ -347,9 +347,44 @@ def foundation():
 # Sauropod
 
 
+# The parts of the sauropod, with 28 pixels for each meter: the neck lies along x, and the feet are at y = 408
+NECK = ("M-14,-24 C40,-17 120,-9 218,-6 C230,-9 238,-6 248,0 C250,5 240,7 220,6 C120,10 50,20 -14,30 z")
+BODY = (
+    # the legs of the far side, then the near ones
+    '<path class="lo" opacity="0.6" d="M222,310 h30 l-5,50 l3,48 h-24 l2,-48 z"/>'
+    '<path class="lo" opacity="0.6" d="M338,310 h30 l-5,50 l3,48 h-24 l2,-48 z"/>'
+    '<path class="lo" d="M396,288 C376,268 350,258 322,252 C285,244 245,246 215,262 C170,284 90,318 4,330 '
+    'C90,328 160,318 200,312 C196,330 198,350 202,364 L200,408 L228,408 L230,366 C236,356 242,346 246,338 '
+    'C275,350 300,350 318,342 L322,366 L320,408 L348,408 L350,364 C364,352 392,342 402,322 C408,310 406,297 396,288 z"/>'
+    '<path class="heart" d="M360,314 c-16,-11 -13,-23 -6,-23 c4,0 6,3 6,6 c0,-3 2,-6 6,-6 c7,0 10,12 -6,23 z"/>'
+)
+
+
+def person(x, ground, meter):
+    """1.75 m"""
+    k = 1.75 * meter / 49
+    return (f'<g class="person" transform="translate({num(x)} {num(ground - 49 * k)}) scale({k:.3f})"><circle cx="0" cy="4" r="4"/>'
+            '<path d="M-6,10 h12 v17 h-2.5 v22 h-3 v-18 h-1 v18 h-3 v-22 h-2.5 z"/></g>')
+
+
+def conifer(x, ground, height, wide):
+    """A grown conifer like today's Araucaria: a bare trunk and a crown like an umbrella."""
+    top, step = ground - height, height * 0.052
+    parts = [f'<path class="lo" d="M{x - 9},{ground} L{x - 3},{num(top + 20)} h6 L{x + 9},{ground} z"/>']
+    for i, w in enumerate((26, 44, 58, 68, 72, 66)):         # the branches, from the top
+        y, w = top + 22 + step * i, w * wide
+        parts.append(f'<path class="tree" d="M{x},{num(y - 22)} C{num(x + w * 0.4)},{num(y - 12)} {num(x + w * 0.8)},{num(y - 10)} {num(x + w)},{num(y - 14)} '
+                     f'C{num(x + w - 4)},{num(y + 6)} {x + 16},{num(y + 10)} {x},{num(y + 8)} C{x - 16},{num(y + 10)} {num(x - w + 4)},{num(y + 6)} {num(x - w)},{num(y - 14)} '
+                     f'C{num(x - w * 0.8)},{num(y - 10)} {num(x - w * 0.4)},{num(y - 12)} {x},{num(y - 22)} z"/>')
+    return "".join(parts)
+
+
 def sauropod_necks():
-    """The animal to scale, 28 pixels for each meter, with its neck at every angle of the simulation."""
-    bx, by, ground, meter = 372, 300, 408, 28
+    """The animal to scale, with its neck at every angle of the simulation, next to a tree of its time."""
+    meter, ground = 18, 460
+    k = meter / 28                                           # the paths of the animal are drawn with 28 pixels for each meter
+    left = 24                                                # of the tail
+    bx, by = left + 372 * k, ground - 108 * k
     title = "What one heart must do to reach the head"
     body = [
         ANIMAL, text(0, 18, title, 16, bold=True), text(0, 38, "mean pressure at the heart, in mmHg", gray=True),
@@ -361,29 +396,43 @@ def sauropod_necks():
     for row in reversed(rows):
         angle = int(row["neck_angle"])
         css, end = "hi" if angle <= 15 else "lo", 8 * meter
-        neck = (f"M-14,-24 C40,-17 120,-9 {end - 6},-6 C{end + 6},-9 {end + 14},-6 {end + 24},0 "
-                f"C{end + 26},5 {end + 16},7 {end - 4},6 C120,10 50,20 -14,30 z")
-        body.append(f'<path class="{css}" opacity="{0.9 if angle <= 15 else 0.6}" transform="translate({bx} {by}) rotate({-angle})" d="{neck}"/>')
+        body.append(f'<path class="{css}" opacity="{0.9 if angle <= 15 else 0.6}" transform="translate({num(bx)} {num(by)}) rotate({-angle}) scale({k:.3f})" d="{NECK}"/>')
         a = math.radians(angle)
-        x, y = bx + (end + 34) * math.cos(a), by - (end + 34) * math.sin(a)
+        x, y = bx + (end + 26) * math.cos(a), by - (end + 26) * math.sin(a)
         if angle == 90:
-            body.append(text(x, y - 6, f"90°: {row['pressure_mmhg']}", bold=True, anchor="middle"))
+            body.append(text(x, y - 4, f"90°: {row['pressure_mmhg']}", bold=True, anchor="middle"))
         else:
             body.append(text(x, y + 5, f"{angle}°: {row['pressure_mmhg']}", bold=True))
-    for x in (222, 338):                                     # the legs of the far side, then the near ones
-        body.append(f'<path class="lo" opacity="0.6" d="M{x},310 h30 l-5,50 l3,{ground - 360} h-24 l2,-{ground - 360} z"/>')
-    body.append(
-        '<path class="lo" d="M396,288 C376,268 350,258 322,252 C285,244 245,246 215,262 C170,284 90,318 4,330 '
-        'C90,328 160,318 200,312 C196,330 198,350 202,364 L200,408 L228,408 L230,366 C236,356 242,346 246,338 '
-        'C275,350 300,350 318,342 L322,366 L320,408 L348,408 L350,364 C364,352 392,342 402,322 C408,310 406,297 396,288 z"/>'
-    )
-    body.append(f'<path class="heart" d="M{bx - 12},{by + 14} c-16,-11 -13,-23 -6,-23 c4,0 6,3 6,6 c0,-3 2,-6 6,-6 c7,0 10,12 -6,23 z"/>')
-    # a person of 1.75 m
-    px, top = 520, ground - 1.75 * meter
-    body.append(f'<circle class="person" cx="{px}" cy="{num(top + 4)}" r="4"/>')
-    body.append(f'<path class="person" d="M{px - 6},{num(top + 10)} h12 v17 h-2.5 v{num(ground - top - 27)} h-3 v-18 h-1 v18 h-3 v-{num(ground - top - 27)} h-2.5 z"/>')
-    body.append(text(px + 14, ground - 12, "you", 12, gray=True))
-    save("sauropod/necks", title + ", for six angles of the neck", 420, body)
+    body.append(f'<g transform="translate({left} {num(ground - 408 * k)}) scale({k:.3f})">{BODY}</g>')
+    body += [person(510, ground, meter), conifer(630, ground, 24 * meter, 0.95)]
+    for x, name, size in ((510, "you", ""), (630, "a typical conifer of the time", "24 m or more")):
+        body += [text(x, ground + 18, name, 12, bold=True, anchor="middle"), text(x, ground + 33, size, 12, anchor="middle", gray=True)]
+    save("sauropod/necks", title + ", for six angles of the neck, next to a conifer of 24 meters", ground + 42, body)
+
+
+def sauropod_snorkel():
+    """The animal to scale, 28 pixels for each meter, with the surface of the water at each depth of the simulation."""
+    meter, ground, bx = 28, 408, 372
+    by = ground - 108
+    title = "One heart under water, with and without breathing"
+    rows = read("sauropod/snorkel")
+    body = [ANIMAL, text(0, 18, title, 16, bold=True), text(0, 38, "mean pressure that the heart must make, in mmHg", gray=True)]
+    for row in rows:                                         # one layer of water for each depth, so the deep part is darker
+        y = by - int(row["depth_m"]) * meter
+        body += [rect(0, y, 720, ground - y, "water"), line(0, y, 720, y)]
+    body.append(line(0, ground, 720, ground, "ref"))
+    body.append(f'<path class="lo" transform="translate({bx} {by}) rotate(-90)" d="{NECK}"/>')
+    body.append(BODY)
+    body.append(person(436, ground, meter))
+    body.append(text(449, ground - 12, "you, holding your breath too", 12, gray=True))
+    body.append(text(572, 54, "holds its breath", 12, bold=True, anchor="end"))
+    body.append(text(700, 54, "breathes", 12, bold=True, anchor="end"))
+    for row in rows:
+        depth = int(row["depth_m"]); y = by - depth * meter
+        body.append(text(420, y + 17, {8: "8 m over the heart", 0: "at the heart"}.get(depth, f"{depth} m"), 12, gray=True))
+        body.append(text(572, y + 18, row["holds_mmhg"], 15, bold=True, anchor="end").replace("<text", '<text class="good"'))
+        body.append(text(700, y + 18, row["breathes_mmhg"], 15, bold=True, anchor="end").replace("<text", '<text class="bad"'))
+    save("sauropod/snorkel", title + ", for five depths", 420, body)
 
 
 def sauropod_energy():
@@ -410,6 +459,7 @@ def sauropod_energy():
 def sauropod():
     sauropod_necks()
     sauropod_energy()
+    sauropod_snorkel()
 
 
 POSTS = {

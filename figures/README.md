@@ -20,4 +20,5 @@ This folder is not published on the website (see `exclude` in `_config.yml`).
 | `ammonia/births-deaths.csv` | Our World in Data, "Births and deaths", from UN World Population Prospects 2024 (CC BY 4.0) |
 | `software-axis/gap.csv` | My own count from the Debian package lists |
 | `foundation/beginnings.csv` | My own simulation, 2,000 histories for each row |
-| `sauropod/energy.csv` | My own simulation, from `experiments/sauropod-hearts/result-sauropod.json`; the drawing of the animal uses it too |
+| `sauropod/energy.csv` | My own simulation, from `experiments/sauropod-hearts/result-sauropod.json`; the drawing of the animal uses it too. The tree of 24 m is the middle of four fossil logs of Rainbow Draw, Utah, as a minimum height (Gee and others, 2019); its shape is mine, after today's *Araucaria* |
+| `sauropod/snorkel.csv` | My own simulation, from `experiments/sauropod-hearts/result-snorkel.json` |

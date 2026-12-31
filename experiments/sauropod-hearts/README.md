@@ -18,6 +18,7 @@ It needs Python with NumPy and SciPy, and Node.js for the vein. The last one tak
 | `circulation.py` | The circuit. It uses the resistance of the vein from `result-vein.json` |
 | `sauropod.py` | The same circuit for the sauropod, with a second heart in the neck |
 | `heart3d.py`, `heart3d_read.py`, `heart3d_draw.py` | The second heart in 3D, with OpenFOAM: the case, the numbers and the pictures |
+| `snorkel.py` | The same sauropod with its body in deep water |
 | `result-*.json` | The results of December 31, 2026 |
 
 ## The giraffe, against the measurements
@@ -105,6 +106,36 @@ Against published measurements of healthy people. I have read only abstracts and
 - The figure shows streamlines, the direction of the blood at one moment, from the 58,752 cells.
 - The valves are perfect and have no leaflets, the motion of the wall is given, and there is no turbulence model.
 - The tracers are 4,000 points that move with the blood. The old blood is what was in the egg at the start, when it was full.
+
+## The snorkel
+
+An old idea: the animal lived in deep water, with only the head outside. `python3 experiments/sauropod-hearts/snorkel.py` takes half a minute.
+The neck is vertical, there is one heart, and the depth is that of the heart. The pressure is what the wall of the heart feels.
+
+| Depth of the heart | It holds its breath | It breathes through the neck | Work of breathing alone |
+| --- | --- | --- | --- |
+| 0 m | | 724 mmHg, 36% | |
+| 1 m | 650 mmHg, 33% | 724 mmHg, 36% | 13% |
+| 2 m | 576 mmHg, 29% | 724 mmHg, 36% | 27% |
+| 4 m | 429 mmHg, 22% | 724 mmHg, 36% | 54% |
+| 6 m | 282 mmHg, 14% | 724 mmHg, 36% | 81% |
+| 8 m | 135 mmHg, 7% | 724 mmHg, 37% | 108% |
+
+The percentages are of the metabolism at rest. With closed lungs the chest has the pressure of the water, and the water carries the blood
+column. When the animal breathes, the chest has the pressure of the air, and the heart is as alone as on land.
+
+- The water also pushes the blood of the body into the chest. The pressure in its veins goes from 9 to 26 mmHg, or 18 to 36 if the chest
+  holds 40% or 15% of the big veins, not 25%. This split is a guess. The weight of the heart in `result-snorkel.json` is not reliable when it
+  breathes in water, because the heart is stretched too much.
+- With one breath it could stay down about 28 minutes at rest. This is a rough sum.
+- It would float. With a density of 0.8 (Henderson, 2004, from a press summary) it needs 5 tonnes of stones to sink, and 2.4 at 8 m, where all its
+  air is squeezed. With 0.9 it needs 2.2 and 0.8 tonnes.
+- Assumed: the line of the mammals for the air (941 L/min) and the lungs, and muscles that turn 20% of their energy into work. A sauropod
+  probably breathed like a bird, with less air. With half of the air the work is half, so still 54% at 8 m.
+- Left out: the right heart, the long windpipe, and the energy that the water gives back when the animal breathes out.
+- The lines for the breaths and the lungs are those of Stahl (1967), as listed in arXiv:2005.12362. The oxygen of the blood and the part of it that
+  can be used are my own estimates.
+- West (2002) describes the same pressures in an elephant that breathes through its trunk: the blood follows the water, and the air in the lungs does not.
 
 ## What is assumed
 
