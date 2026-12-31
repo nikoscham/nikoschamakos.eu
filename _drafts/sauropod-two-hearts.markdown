@@ -120,7 +120,7 @@ happens inside your own heart, right now [[11]](#ref-11). There is even a number
 it's about 4 [[12]](#ref-12). Mine has 4.0! Don't be impressed, because I chose the width of the pipe myself, so a part of it is luck.
 
 I wanted to know two things. First, does the blood lose a lot of pressure at the exit? No, only about 3 mmHg, next to the 646 that the heart has
-to make. In my circuit I had assumed 16, so I was too strict, but the 6% stays 6%. Second, is there a corner where the blood stands still? Because blood that
+to make. In my circuit I had assumed 16, so I was too strict, but the 6% stays 6%. Second, does the old blood get out? Because blood that
 stands still makes clots, and a clot on the way to the brain is the last thing that you want.
 
 For this we can compare with real people. In healthy hearts, measured with MRI, 38% of the blood comes in and leaves with the very next beat, like
