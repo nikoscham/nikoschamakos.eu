@@ -4,31 +4,31 @@
   "beats": 3,
   "loss": [
    {
-    "out_mmhg": 3.455,
+    "out_mmhg": 3.629,
     "in_mmhg": -0.064,
-    "top_speed": 1.412
+    "top_speed": 1.458
    },
    {
-    "out_mmhg": 3.336,
-    "in_mmhg": -0.061,
-    "top_speed": 1.379
+    "out_mmhg": 3.511,
+    "in_mmhg": -0.062,
+    "top_speed": 1.424
    },
    {
-    "out_mmhg": 3.328,
+    "out_mmhg": 3.506,
     "in_mmhg": -0.06,
-    "top_speed": 1.375
+    "top_speed": 1.42
    }
   ],
   "old_blood_left": [
-   0.641,
-   0.359,
-   0.193
+   0.643,
+   0.36,
+   0.197
   ],
   "components": {
    "direct": 0.092,
-   "retained": 0.283,
+   "retained": 0.285,
    "delayed": 0.28,
-   "residual": 0.346
+   "residual": 0.344
   }
  },
  {
@@ -36,31 +36,31 @@
   "beats": 3,
   "loss": [
    {
-    "out_mmhg": 3.322,
-    "in_mmhg": -0.055,
-    "top_speed": 1.447
+    "out_mmhg": 3.509,
+    "in_mmhg": -0.056,
+    "top_speed": 1.487
    },
    {
-    "out_mmhg": 3.165,
-    "in_mmhg": -0.05,
-    "top_speed": 1.43
+    "out_mmhg": 3.356,
+    "in_mmhg": -0.051,
+    "top_speed": 1.478
    },
    {
-    "out_mmhg": 3.185,
-    "in_mmhg": -0.05,
-    "top_speed": 1.418
+    "out_mmhg": 3.356,
+    "in_mmhg": -0.051,
+    "top_speed": 1.454
    }
   ],
   "old_blood_left": [
-   0.633,
-   0.37,
-   0.242
+   0.634,
+   0.369,
+   0.241
   ],
   "components": {
-   "direct": 0.106,
-   "retained": 0.269,
-   "delayed": 0.255,
-   "residual": 0.37
+   "direct": 0.107,
+   "retained": 0.261,
+   "delayed": 0.261,
+   "residual": 0.371
   }
  },
  {
@@ -68,25 +68,25 @@
   "beats": 2,
   "loss": [
    {
-    "out_mmhg": 3.217,
-    "in_mmhg": -0.048,
-    "top_speed": 1.457
+    "out_mmhg": 3.427,
+    "in_mmhg": -0.051,
+    "top_speed": 1.503
    },
    {
-    "out_mmhg": 3.04,
-    "in_mmhg": -0.044,
-    "top_speed": 1.423
+    "out_mmhg": 3.259,
+    "in_mmhg": -0.047,
+    "top_speed": 1.464
    }
   ],
   "old_blood_left": [
-   0.63,
-   0.357
+   0.625,
+   0.359
   ],
   "components": {
-   "direct": 0.106,
-   "retained": 0.264,
-   "delayed": 0.267,
-   "residual": 0.364
+   "direct": 0.102,
+   "retained": 0.265,
+   "delayed": 0.27,
+   "residual": 0.362
   }
  }
 ]

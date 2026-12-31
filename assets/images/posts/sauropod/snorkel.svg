@@ -1,38 +1,38 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 420" width="720" height="420" role="img" aria-label="One heart under water, with and without breathing, for five depths">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 436" width="720" height="436" role="img" aria-label="One heart under water, with and without breathing, for five depths">
 <style>text{font-family:-apple-system,BlinkMacSystemFont,"Helvetica Neue",Helvetica,Arial,sans-serif;fill:#1f2328}.m{fill:#6b6f76}.grid{stroke:#ebe6da;stroke-width:1}.ref{stroke:#6b6f76;stroke-width:1.5;stroke-dasharray:4 4}.hi{fill:#0f766e}.lo{fill:#a8a49a}.rest{fill:#b9b4a6}.area{fill:#0f766e;opacity:.14}.lh{stroke:#0f766e;fill:none;stroke-width:3}.ll{stroke:#a8a49a;fill:none;stroke-width:2}.ld{stroke:#a8a49a;fill:none;stroke-width:2;stroke-dasharray:6 4}.line{stroke:#0f766e;stroke-width:2;fill:none}.dot{fill:#0f766e;stroke:#fffdf9;stroke-width:2}@media (prefers-color-scheme:dark){text{fill:#e6e6e6}.m{fill:#9aa0a6}.grid{stroke:#26302f}.ref{stroke:#9aa0a6}.hi,.area{fill:#2dd4bf}.lo,.rest{fill:#5d6664}.lh,.line{stroke:#2dd4bf}.ll,.ld{stroke:#5d6664}.dot{fill:#2dd4bf;stroke:#141a1a}}</style>
 <style>.heart,.bad{fill:#c2410c}.person{fill:#1f2328}.tree{fill:#7d8f6b}.good{fill:#0f766e}.water{fill:#3b82a6;opacity:.1}@media (prefers-color-scheme:dark){.heart,.bad{fill:#fb923c}.person{fill:#e6e6e6}.tree{fill:#62755a}.good{fill:#2dd4bf}.water{fill:#38bdf8}}</style>
 <text x="0" y="18" font-size="16" font-weight="600">One heart under water, with and without breathing</text>
 <text class="m" x="0" y="38" font-size="13">mean pressure that the heart must make, in mmHg</text>
-<rect class="water" x="0" y="300" width="720" height="108"/>
-<line class="grid" x1="0" y1="300" x2="720" y2="300"/>
-<rect class="water" x="0" y="244" width="720" height="164"/>
-<line class="grid" x1="0" y1="244" x2="720" y2="244"/>
-<rect class="water" x="0" y="188" width="720" height="220"/>
-<line class="grid" x1="0" y1="188" x2="720" y2="188"/>
-<rect class="water" x="0" y="132" width="720" height="276"/>
-<line class="grid" x1="0" y1="132" x2="720" y2="132"/>
-<rect class="water" x="0" y="76" width="720" height="332"/>
-<line class="grid" x1="0" y1="76" x2="720" y2="76"/>
-<line class="ref" x1="0" y1="408" x2="720" y2="408"/>
-<path class="lo" transform="translate(372 300) rotate(-90)" d="M-14,-24 C40,-17 120,-9 218,-6 C230,-9 238,-6 248,0 C250,5 240,7 220,6 C120,10 50,20 -14,30 z"/>
-<path class="lo" opacity="0.6" d="M222,310 h30 l-5,50 l3,48 h-24 l2,-48 z"/><path class="lo" opacity="0.6" d="M338,310 h30 l-5,50 l3,48 h-24 l2,-48 z"/><path class="lo" d="M396,288 C376,268 350,258 322,252 C285,244 245,246 215,262 C170,284 90,318 4,330 C90,328 160,318 200,312 C196,330 198,350 202,364 L200,408 L228,408 L230,366 C236,356 242,346 246,338 C275,350 300,350 318,342 L322,366 L320,408 L348,408 L350,364 C364,352 392,342 402,322 C408,310 406,297 396,288 z"/><path class="heart" d="M360,314 c-16,-11 -13,-23 -6,-23 c4,0 6,3 6,6 c0,-3 2,-6 6,-6 c7,0 10,12 -6,23 z"/>
-<g class="person" transform="translate(436 359) scale(1.000)"><circle cx="0" cy="4" r="4"/><path d="M-6,10 h12 v17 h-2.5 v22 h-3 v-18 h-1 v18 h-3 v-22 h-2.5 z"/></g>
-<text class="m" x="449" y="396" font-size="12">you, holding your breath too</text>
-<text x="572" y="54" font-size="12" font-weight="600" text-anchor="end">holds its breath</text>
+<rect class="water" x="0" y="316" width="720" height="108"/>
+<line class="grid" x1="0" y1="316" x2="720" y2="316"/>
+<rect class="water" x="0" y="260" width="720" height="164"/>
+<line class="grid" x1="0" y1="260" x2="720" y2="260"/>
+<rect class="water" x="0" y="204" width="720" height="220"/>
+<line class="grid" x1="0" y1="204" x2="720" y2="204"/>
+<rect class="water" x="0" y="148" width="720" height="276"/>
+<line class="grid" x1="0" y1="148" x2="720" y2="148"/>
+<rect class="water" x="0" y="78" width="720" height="346"/>
+<line class="grid" x1="0" y1="78" x2="720" y2="78"/>
+<line class="ref" x1="0" y1="424" x2="720" y2="424"/>
+<path class="lo" transform="translate(372 316) rotate(-90) scale(1.062 1)" d="M-14,-24 C40,-17 120,-9 218,-6 C230,-9 238,-6 248,0 C250,5 240,7 220,6 C120,10 50,20 -14,30 z"/>
+<g transform="translate(0 16)"><path class="lo" opacity="0.6" d="M222,310 h30 l-5,50 l3,48 h-24 l2,-48 z"/><path class="lo" opacity="0.6" d="M338,310 h30 l-5,50 l3,48 h-24 l2,-48 z"/><path class="lo" d="M396,288 C376,268 350,258 322,252 C285,244 245,246 215,262 C170,284 90,318 4,330 C90,328 160,318 200,312 C196,330 198,350 202,364 L200,408 L228,408 L230,366 C236,356 242,346 246,338 C275,350 300,350 318,342 L322,366 L320,408 L348,408 L350,364 C364,352 392,342 402,322 C408,310 406,297 396,288 z"/><path class="heart" d="M360,314 c-16,-11 -13,-23 -6,-23 c4,0 6,3 6,6 c0,-3 2,-6 6,-6 c7,0 10,12 -6,23 z"/></g>
+<g class="person" transform="translate(436 375) scale(1.000)"><circle cx="0" cy="4" r="4"/><path d="M-6,10 h12 v17 h-2.5 v22 h-3 v-18 h-1 v18 h-3 v-22 h-2.5 z"/></g>
+<text class="m" x="449" y="412" font-size="12">you, holding your breath too</text>
+<text x="584" y="54" font-size="12" font-weight="600" text-anchor="end">holds its breath</text>
 <text x="700" y="54" font-size="12" font-weight="600" text-anchor="end">breathes</text>
-<text class="m" x="420" y="317" font-size="12">at the heart</text>
-<text class="good" x="572" y="318" font-size="15" font-weight="600" text-anchor="end">724</text>
-<text class="bad" x="700" y="318" font-size="15" font-weight="600" text-anchor="end">724</text>
-<text class="m" x="420" y="261" font-size="12">2 m</text>
-<text class="good" x="572" y="262" font-size="15" font-weight="600" text-anchor="end">576</text>
-<text class="bad" x="700" y="262" font-size="15" font-weight="600" text-anchor="end">724</text>
-<text class="m" x="420" y="205" font-size="12">4 m</text>
-<text class="good" x="572" y="206" font-size="15" font-weight="600" text-anchor="end">429</text>
-<text class="bad" x="700" y="206" font-size="15" font-weight="600" text-anchor="end">724</text>
-<text class="m" x="420" y="149" font-size="12">6 m</text>
-<text class="good" x="572" y="150" font-size="15" font-weight="600" text-anchor="end">282</text>
-<text class="bad" x="700" y="150" font-size="15" font-weight="600" text-anchor="end">724</text>
-<text class="m" x="420" y="93" font-size="12">8 m over the heart</text>
-<text class="good" x="572" y="94" font-size="15" font-weight="600" text-anchor="end">135</text>
-<text class="bad" x="700" y="94" font-size="15" font-weight="600" text-anchor="end">724</text>
+<text class="m" x="420" y="333" font-size="12">at the heart</text>
+<text class="good" x="584" y="334" font-size="15" font-weight="600" text-anchor="end">763</text>
+<text class="bad" x="700" y="334" font-size="15" font-weight="600" text-anchor="end">763</text>
+<text class="m" x="420" y="277" font-size="12">2 m</text>
+<text class="good" x="584" y="278" font-size="15" font-weight="600" text-anchor="end">615</text>
+<text class="bad" x="700" y="278" font-size="15" font-weight="600" text-anchor="end">763</text>
+<text class="m" x="420" y="221" font-size="12">4 m</text>
+<text class="good" x="584" y="222" font-size="15" font-weight="600" text-anchor="end">468</text>
+<text class="bad" x="700" y="222" font-size="15" font-weight="600" text-anchor="end">763</text>
+<text class="m" x="420" y="165" font-size="12">6 m</text>
+<text class="good" x="584" y="166" font-size="15" font-weight="600" text-anchor="end">321</text>
+<text class="bad" x="700" y="166" font-size="15" font-weight="600" text-anchor="end">763</text>
+<text class="m" x="420" y="95" font-size="12">8.5 m over the heart</text>
+<text class="good" x="584" y="96" font-size="15" font-weight="600" text-anchor="end">137</text>
+<text class="bad" x="700" y="96" font-size="15" font-weight="600" text-anchor="end">763</text>
 </svg>
