@@ -17,6 +17,7 @@ It needs Python with NumPy and SciPy, and Node.js for the vein. The last one tak
 | `vein.py`, `vein.mjs` | The form of a vein that collapses, and the flow inside it, solved with FEAScript (0.5.0) |
 | `circulation.py` | The circuit. It uses the resistance of the vein from `result-vein.json` |
 | `sauropod.py` | The same circuit for the sauropod, with a second heart in the neck |
+| `heart3d.py`, `heart3d_read.py`, `heart3d_draw.py` | The second heart in 3D, with OpenFOAM: the case, the numbers and the pictures |
 | `result-*.json` | The results of December 31, 2026 |
 
 ## The giraffe, against the measurements
@@ -52,6 +53,51 @@ With the neck vertical, one heart needs about 286 kg of ventricle. With the seco
 of blood to the head the two hearts burn 5 to 8%, and the one heart 36 to 37%.
 
 This says what a second heart would save. It does not say that the animal had one: there is no fossil of it.
+
+## The second heart in 3D
+
+An egg of 678 mL that squeezes to 443 mL, with one pipe in and one pipe out, 1 m above the main heart. The volume follows the beat of
+the circuit. I used OpenFOAM v1912 from Ubuntu, Gmsh and ParaView:
+
+```
+cd experiments/sauropod-hearts
+python3 sauropod.py beat
+source /usr/share/openfoam/etc/bashrc
+CASE=/tmp/heart
+python3 heart3d.py result-beat.json $CASE 4 1600 3 6     # cells of 4 mm, 1,600 steps for each beat, 3 beats, 6 processors
+decomposePar -case $CASE && mkdir $CASE/run
+(cd $CASE/run && mpirun -np 6 pimpleFoam -parallel -case $CASE)
+python3 heart3d_read.py $CASE 4000
+pvpython --force-offscreen-rendering heart3d_draw.py $CASE heart.png 6.09 6.50 7.51 8.10
+```
+
+This one takes about 5 minutes. OpenFOAM must start from a folder inside the case, or it does not find the motion of the wall.
+
+| | 18,362 cells | 58,752 cells | 137,410 cells |
+| --- | --- | --- | --- |
+| Pressure lost on the way out, last beat | 3.3 mmHg | 3.2 mmHg | 3.0 mmHg |
+| Highest speed, last beat | 1.4 m/s | 1.4 m/s | 1.4 m/s |
+| Old blood still inside after 1 beat | 64% | 63% | 63% |
+| After 2 beats | 36% | 37% | 36% |
+| After 3 beats | 19% | 24% | not run |
+
+Against published measurements of healthy people. I have read only abstracts and summaries of these papers:
+
+| | This heart | People |
+| --- | --- | --- |
+| Blood that comes in and leaves with the next beat | 11% | 38 ± 4% (4D flow MRI, 45 people, PMC5833126) |
+| Blood that stays two beats or more | 36% | 30 ± 4% (the same) |
+| Vortex formation number | 4.0 | about 4 (Gharib and others, 2006) |
+| Pressure lost at the exit | 3.0 to 3.3 mmHg | under 5 is normal for the aortic valve |
+
+- This heart pushes out 35% of its blood with each beat, less than ours, and this explains a part of the difference.
+- I chose the width of the pipes, and the vortex number and the pressure loss depend on it. They are not strong tests.
+- The blood that comes in and the blood that leaves are 36 to 38% with the tracers, and 35% from the volume. This is the error of the method.
+- The result after 3 beats changes with the mesh, so the post does not use it.
+- The circuit assumed a loss of 16 mmHg. With 3.6, the hearts still burn 5.7% of the metabolism.
+- Before the heart, I checked OpenFOAM with a straight pipe: 0.14% from the exact answer.
+- The valves are perfect and have no leaflets, the motion of the wall is given, and there is no turbulence model.
+- The tracers are 4,000 points that move with the blood. The old blood is what was in the egg at the start, when it was full.
 
 ## What is assumed
 

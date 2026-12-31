@@ -1,7 +1,8 @@
 """One heart or two? A sauropod of 20 tonnes lifts its neck. The circuit is that of circulation.py, scaled from the giraffe,
 with a second heart that can be placed somewhere in the neck.
-Run: sauropod.py -> result-sauropod.json. README.md says what is assumed."""
-import json, math, os
+Run: sauropod.py -> result-sauropod.json. README.md says what is assumed.
+     sauropod.py beat -> result-beat.json, one beat of the second heart with the neck vertical, for heart3d.py"""
+import json, math, os, sys
 from concurrent.futures import ProcessPoolExecutor
 import numpy as np
 from scipy.integrate import solve_ivp
@@ -23,7 +24,7 @@ def wall_kg(ml, mmhg):
     return ml * ((1 + mmhg * MMHG / 1000 / STRESS) ** 1.5 - 1) * 1.05e-3
 
 
-def case(angle, place=None, head_flow=5.0, beats=150):
+def case(angle, place=None, head_flow=5.0, beats=150, curve=False):
     """place: None for one heart, or the piece of the neck (1 to 7 of 8) where the second one sits."""
     T, rise, q_head = 60 / RATE, NECK * math.sin(math.radians(angle)), head_flow / 0.06
     main = HEAD + RHO_G * rise if place is None else max(BODY, RHO_G * rise * place / N_ART + FILL)
@@ -81,6 +82,9 @@ def case(angle, place=None, head_flow=5.0, beats=150):
                  second_mean_out=mean(Y[:, -2]), second_in=mean(Y[:, I0 + place - 1]),
                  second_flow_error=mean(G[:, 2]) / mean(qh) - 1)
         if abs(R["second_flow_error"]) > 0.01: raise RuntimeError(f"the second heart is not steady: {R}")
+    if curve:                  # time, volume, pressure inside, flow in, flow out, pressure before and after
+        return [[round(float(x), 4) for x in (t - s.t[0], y[-3], g[0], g[1], g[2], y[I0 + place - 1], y[-2])]
+                for t, y, g in zip(s.t, Y, G) if t - s.t[0] <= T * 1.0001]
     R["watts"] = R["main_watts"] + R["second_watts"]; R["kg"] = R["main_kg"] + R["second_kg"]
     R["percent_of_metabolism"] = 100 * R["watts"] / 0.2 / METABOLISM   # the heart turns 20% of its energy into work
     if (abs(R["head_mean"] - HEAD) > 1.5 or (place and abs(R["aorta_mean"] / main - 1) > 0.02) or abs(R["drift_mmhg"]) > 0.5
@@ -89,6 +93,9 @@ def case(angle, place=None, head_flow=5.0, beats=150):
 
 
 if __name__ == "__main__":
+    if sys.argv[1:] == ["beat"]:
+        with open(os.path.join(HERE, "result-beat.json"), "w") as f: json.dump({"curve": case(90, 1, curve=True)}, f)
+        sys.exit()
     jobs = [(a, None) for a in (0, 15, 30, 45, 60, 90)] + [(a, k) for a in (15, 30, 45, 60, 90) for k in (1, 4)]
     jobs += [(90, k) for k in (2, 6)] + [(90, k, q) for k in (None, 1) for q in (2.0, 20.0)]
     with ProcessPoolExecutor(8) as ex: R = []; F = [ex.submit(case, *j) for j in jobs]

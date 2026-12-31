@@ -1,0 +1,92 @@
+[
+ {
+  "cells": 18362,
+  "beats": 3,
+  "loss": [
+   {
+    "out_mmhg": 3.455,
+    "in_mmhg": -0.064,
+    "top_speed": 1.412
+   },
+   {
+    "out_mmhg": 3.336,
+    "in_mmhg": -0.061,
+    "top_speed": 1.379
+   },
+   {
+    "out_mmhg": 3.328,
+    "in_mmhg": -0.06,
+    "top_speed": 1.375
+   }
+  ],
+  "old_blood_left": [
+   0.641,
+   0.359,
+   0.193
+  ],
+  "components": {
+   "direct": 0.092,
+   "retained": 0.283,
+   "delayed": 0.28,
+   "residual": 0.346
+  }
+ },
+ {
+  "cells": 58752,
+  "beats": 3,
+  "loss": [
+   {
+    "out_mmhg": 3.322,
+    "in_mmhg": -0.055,
+    "top_speed": 1.447
+   },
+   {
+    "out_mmhg": 3.165,
+    "in_mmhg": -0.05,
+    "top_speed": 1.43
+   },
+   {
+    "out_mmhg": 3.185,
+    "in_mmhg": -0.05,
+    "top_speed": 1.418
+   }
+  ],
+  "old_blood_left": [
+   0.633,
+   0.37,
+   0.242
+  ],
+  "components": {
+   "direct": 0.106,
+   "retained": 0.269,
+   "delayed": 0.255,
+   "residual": 0.37
+  }
+ },
+ {
+  "cells": 137410,
+  "beats": 2,
+  "loss": [
+   {
+    "out_mmhg": 3.217,
+    "in_mmhg": -0.048,
+    "top_speed": 1.457
+   },
+   {
+    "out_mmhg": 3.04,
+    "in_mmhg": -0.044,
+    "top_speed": 1.423
+   }
+  ],
+  "old_blood_left": [
+   0.63,
+   0.357
+  ],
+  "components": {
+   "direct": 0.106,
+   "retained": 0.264,
+   "delayed": 0.267,
+   "residual": 0.364
+  }
+ }
+]
