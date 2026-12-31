@@ -39,6 +39,7 @@ exclude:
   - experiments/
   - figures/
   - README.md
+  - LICENSE
   - CNAME
   - .sass-cache/
   - .jekyll-cache/
