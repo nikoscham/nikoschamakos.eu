@@ -18,12 +18,12 @@ even two?
 
 Every meter that you lift blood costs you about 78 mmHg, the same unit that the doctor uses on your arm. Your own pressure is around
 120 over 80, so a neck of two meters already costs more than you have. A giraffe pays that bill every day. The mean pressure at its heart
-is between 200 and 250 mmHg [[3]](#ref-3), and if your doctor saw this number on you, you wouldn't be going home.
+is between 200 and 250 mmHg [[2]](#ref-2), and if your doctor saw this number on you, you wouldn't be going home.
 
-Now take a *Barosaurus*, with a neck of 8.5 meters [[23]](#ref-23), and lift it straight up. The blood column alone costs 660 mmHg, and the brain wants some
+Now take a *Barosaurus*, with a neck of 8.5 meters [[3]](#ref-3), and lift it straight up. The blood column alone costs 660 mmHg, and the brain wants some
 pressure too. Roger Seymour and Harvey Lillywhite did this math in 2000, they found about 700 mmHg, and they decided that it was too
-much for any reasonable heart [[2]](#ref-2). For *Barosaurus*, the left ventricle alone would weigh about two tonnes
-[[9]](#ref-9). That's a car inside the chest, and it has to beat!
+much for any reasonable heart [[4]](#ref-4). For *Barosaurus*, the left ventricle alone would weigh about two tonnes
+[[5]](#ref-5). That's a car inside the chest, and it has to beat!
 
 So, either the neck stayed low, or there was a trick.
 
@@ -32,7 +32,7 @@ So, either the neck stayed low, or there was a trick.
 Nobody has ever measured the blood pressure of a sauropod, for obvious reasons. So I built a giraffe first, because for a giraffe we have
 numbers to compare with. It's a circuit in Python: a heart that beats, elastic arteries, a body, a head, and neck veins that can collapse.
 I told it to keep 100 mmHg at the head, 1.6 meters above the heart, and to pump 16 liters per minute, as measured in real giraffes
-[[4]](#ref-4).
+[[6]](#ref-6).
 
 It answered with 226 mmHg at the heart, right in the middle of the real range. Don't clap yet, because this one is easy. It's mostly the 100
 that I gave it, plus the weight of the blood. The veins are a better test.
@@ -40,11 +40,11 @@ that I gave it, plus the weight of the blood. The veins are a better test.
 There is an old idea that says the heart doesn't have to lift anything. The blood that goes down pulls up the blood that goes up, like
 when you empty a fish tank with a hose. It's called a siphon, and if it worked, my giraffe would need only 106 mmHg. But for this, the
 pressure in the vein near the head must fall to 115 mmHg *below* zero, and a vein is not a hose. It's soft, so it goes flat. In real
-giraffes the pressure there is positive [[3]](#ref-3). In 2016 some researchers even built the siphon of a sauropod with real tubes, and at about
+giraffes the pressure there is positive [[2]](#ref-2). In 2016 some researchers even built the siphon of a sauropod with real tubes, and at about
 14 meters the water started to boil at the top and the siphon broke [[7]](#ref-7). No free lunch for tall animals.
 
-My giraffe isn't perfect. When it lowers its head to drink, the pressure at its heart falls, as it does in real ones [[6]](#ref-6). But 1.9 liters
-of blood collect in its neck veins, and the real number is closer to 1.2 [[5]](#ref-5). My veins are probably too big.
+My giraffe isn't perfect. When it lowers its head to drink, the pressure at its heart falls, as it does in real ones [[8]](#ref-8). But 1.9 liters
+of blood collect in its neck veins, and the real number is closer to 1.2 [[9]](#ref-9). My veins are probably too big.
 
 ## The shape of a flat vein
 
@@ -58,7 +58,7 @@ The vein just opens a bit more, and the heart never finds out. I spent some time
 
 ## Now, the big one
 
-So I took a big *Barosaurus*, of 20 tonnes. The estimates go from 12 to 20 [[24]](#ref-24). I scaled its heart from the giraffe, and it came out with 21 beats and about
+So I took a big *Barosaurus*, of 20 tonnes. The estimates go from 12 to 20 [[10]](#ref-10). I scaled its heart from the giraffe, and it came out with 21 beats and about
 250 liters per minute, which is a full bathtub and a bit more. Then I started to lift the neck, first with one heart:
 
 <figure>
@@ -70,12 +70,12 @@ With the neck horizontal, one heart is fine and the whole question disappears. A
 know that this is more or less possible, because giraffes exist. After that we are alone, and with the neck straight up the heart needs 763 mmHg.
 
 So how did it eat from the big trees? It didn't! We have four fossil logs from the same rocks as *Barosaurus*, and the smallest one was a tree of at least 19 meters, a typical
-one was about 24, and the tallest at least 28 [[14]](#ref-14). With the neck straight up, the head of my animal is at 12. So there is no angle that brings it to the top of a grown
+one was about 24, and the tallest at least 28 [[11]](#ref-11). With the neck straight up, the head of my animal is at 12. So there is no angle that brings it to the top of a grown
 tree. It can pay all the 763 mmHg and still look at the middle of the trunk.
 
 But maybe most of its food wasn't up there. The mouths and the teeth of *Diplodocus* and *Apatosaurus*, two cousins of *Barosaurus*, show that they were eating near the
-ground, with a wide mouth that takes everything, like a lawn mower [[15]](#ref-15). Others, like *Brachiosaurus*, probably ate higher, and the same study says so. The living relatives of the plants down there, like the horsetails, give about as
-much energy as the leaves that animals eat today [[16]](#ref-16). And the big conifers started small too. With the neck at only 15 degrees, the head is already at 6 meters,
+ground, with a wide mouth that takes everything, like a lawn mower [[12]](#ref-12). Others, like *Brachiosaurus*, probably ate higher, and the same study says so. The living relatives of the plants down there, like the horsetails, give about as
+much energy as the leaves that animals eat today [[13]](#ref-13). And the big conifers started small too. With the neck at only 15 degrees, the head is already at 6 meters,
 higher than a giraffe, so it could eat a young tree of this size from the top to the ground. And it can move left and right for a whole lunch without one step. Maybe the long neck was not a ladder. Maybe it was the hose of a vacuum cleaner.
 
 Back to the hearts. I put a second one inside the neck, and I asked how much of the animal's energy goes to pumping:
@@ -86,7 +86,7 @@ Back to the hearts. I put a second one inside the neck, and I asked how much of 
 </figure>
 
 With the neck straight up, the one heart burns more than a third of the energy of the animal, only to keep the blood moving. It's not the first
-time that somebody finds something like this. Seymour did the math again in 2009, and he got about half of the energy that it eats [[8]](#ref-8).
+time that somebody finds something like this. Seymour did the math again in 2009, and he got about half of the energy that it eats [[14]](#ref-14).
 
 And with two hearts? About 6%, at any angle!
 
@@ -115,7 +115,7 @@ with the buckets is not the best design. One good pump at the bottom is enough.
 
 ## Now all of them
 
-*Barosaurus* was not the only one with this problem, so I put five more real animals in the same circuit, with their published necks [[25]](#ref-25) and weights [[24]](#ref-24) [[26]](#ref-26), and with the neck straight up. I don't say that they
+*Barosaurus* was not the only one with this problem, so I put five more real animals in the same circuit, with their published necks [[15]](#ref-15) and weights [[10]](#ref-10) [[16]](#ref-16), and with the neck straight up. I don't say that they
 all stood like this, it's only a fair race:
 
 <figure>
@@ -145,15 +145,15 @@ Three beats take 5 minutes on 6 cores of my computer.
 </figure>
 
 Look at the last picture! The blood that comes in doesn't stop at the bottom. It turns around and makes one big vortex, and something similar
-happens inside your own heart, right now [[11]](#ref-11). There is even a number for it, how long the jet is compared to its width, and in healthy hearts
-it's about 4 [[12]](#ref-12). Mine has 4.0! Don't be impressed, because I chose the width of the pipe myself, so a part of it is luck.
+happens inside your own heart, right now [[17]](#ref-17). There is even a number for it, how long the jet is compared to its width, and in healthy hearts
+it's about 4 [[18]](#ref-18). Mine has 4.0! Don't be impressed, because I chose the width of the pipe myself, so a part of it is luck.
 
 I wanted to know two things. First, does the blood lose a lot of pressure at the exit? No, only about 3 mmHg, next to the 680 that the heart has
 to make. In my circuit I had assumed 13, so I was too strict, but the 6% stays 6%. Second, does the old blood get out? Because blood that
 stands still makes clots, and a clot on the way to the brain is the last thing that you want.
 
 For this we can compare with real people. In healthy hearts, measured with MRI, 38% of the blood comes in and leaves with the very next beat, like
-somebody who only entered the shop to ask for the time, and 30% stays for two beats or more [[13]](#ref-13). In mine, only 11% goes straight through, and
+somebody who only entered the shop to ask for the time, and 30% stays for two beats or more [[19]](#ref-19). In mine, only 11% goes straight through, and
 36% stays. So your heart is the better design, and I'm glad to hear it! Mine pushes out only a third of its blood with each beat, while a human one
 pushes out more than half.
 
@@ -197,32 +197,32 @@ lake. When it breathes, the snorkel is open at the top, and its lungs have the p
 to lift the blood 8.5 meters again, alone. The lake helps the heart only while the animal doesn't breathe. As a design, this has a small problem.
 
 And the breath itself? To take air in, the chest has to open with the whole lake sitting on it. When healthy men suck air as hard as they can, they make about 100
-centimeters of water, and women about 70 [[17]](#ref-17). The unit says it all. One meter over your lungs, and your best breath ever is just enough. Let's say that a big
-animal can do it, and let's only send the bill. With the lungs of a mammal of this size [[18]](#ref-18), at 8.5 meters the breathing alone would cost 114% of the energy that the animal
+centimeters of water, and women about 70 [[20]](#ref-20). The unit says it all. One meter over your lungs, and your best breath ever is just enough. Let's say that a big
+animal can do it, and let's only send the bill. With the lungs of a mammal of this size [[21]](#ref-21), at 8.5 meters the breathing alone would cost 114% of the energy that the animal
 burns at rest. Sauropods probably breathed more like birds, with less air, but half of the air is still 57%. Kenneth Kermack said already in 1951 that
-the water wouldn't let the lungs open [[19]](#ref-19). I just didn't expect the same argument to kill the heart too.
+the water wouldn't let the lungs open [[22]](#ref-22). I just didn't expect the same argument to kill the heart too.
 
 One animal really does it. The elephant crosses rivers walking on the bottom, with only the tip of its trunk outside. It has only about 2 meters of water over its lungs, and
 even for this, its lungs are glued to the chest with strong tissue, probably because the small vessels there would break
-[[20]](#ref-20). My *Barosaurus* wants 8.5 meters.
+[[23]](#ref-23). My *Barosaurus* wants 8.5 meters.
 
 So, one deep breath and then down, like a whale? By a rough sum it could stay almost half an hour. Only that it can't go down, because it floats! A sauropod, with all the air in
-its body, had about 80% of the density of water [[21]](#ref-21), and digital sauropods in digital water even tip over [[22]](#ref-22). To sink, mine would have to eat 5 tonnes of stones first.
+its body, had about 80% of the density of water [[24]](#ref-24), and digital sauropods in digital water even tip over [[25]](#ref-25). To sink, mine would have to eat 5 tonnes of stones first.
 
 ## Verdict
 
 So, did the sauropods need two hearts? With the neck low, no. With the neck high all day, a second heart would be a
 wonderful idea, and that's exactly the problem, because a wonderful idea is not a fossil. Nobody has found a trace of a second heart, and
 hearts almost never fossilize anyway. Extra hearts do exist in nature. An octopus has three, and the idea was defended with
-examples like this [[10]](#ref-10). But the small one in my table, with its 8 kilos, has to make about 680 mmHg, three times the
+examples like this [[26]](#ref-26). But the small one in my table, with its 8 kilos, has to make about 680 mmHg, three times the
 pressure of a giraffe. The animal doesn't escape the problem. It only makes it smaller and moves it to the neck. Seymour and
-Lillywhite looked at the extra hearts too, and they said that they were not feasible [[2]](#ref-2).
+Lillywhite looked at the extra hearts too, and they said that they were not feasible [[4]](#ref-4).
 
 And the lake works only for a sauropod that is full of stones and doesn't breathe.
 
 If I had to bet, I would bet on one heart and a neck that stayed low most of the time, and went up only when there was something really good up
 there. But not everybody agrees. Other researchers looked at how living animals hold their necks, and they think that the sauropods held
-them high [[8]](#ref-8). If they are right, then somebody has to explain the pump.
+them high [[14]](#ref-14). If they are right, then somebody has to explain the pump.
 
 And now the fine print. My *Barosaurus* is a giraffe that was scaled up, with the metabolism of a mammal, and nobody knows if it had
 one. My second heart feeds only the head, while a real neck is full of muscles that want blood too. I tried four times more blood, and the two
@@ -240,44 +240,44 @@ The code and the results of this post are [on GitHub](https://github.com/nikosch
 
 <ol class="references">
   <li id="ref-1">Daniel Choy and Peter Altman, "<a href="https://doi.org/10.1016/0140-6736(92)91722-K">The cardiovascular system of barosaurus: an educated guess</a>". <em>The Lancet</em> 340, 1992.</li>
-  <li id="ref-2">Roger Seymour and Harvey Lillywhite, "<a href="https://doi.org/10.1098/rspb.2000.1225">Hearts, neck posture and metabolic intensity of sauropod dinosaurs</a>". <em>Proceedings of the Royal Society B</em> 267, 2000.</li>
-  <li id="ref-3">Graham Mitchell and others, "<a href="https://journals.biologists.com/jeb/article/209/13/2515/16123/The-origin-of-mean-arterial-and-jugular-venous">The origin of mean arterial and jugular venous blood pressures in giraffes</a>". <em>Journal of Experimental Biology</em> 209, 2006.</li>
-  <li id="ref-4">Morten Smerup and others, "<a href="https://cob.silverchair.com/jeb/article/219/3/457/16781/The-thick-left-ventricular-wall-of-the-giraffe">The thick left ventricular wall of the giraffe heart normalises wall tension, but limits stroke volume and cardiac output</a>". <em>Journal of Experimental Biology</em> 219, 2016. The giraffes were under anaesthesia.</li>
-  <li id="ref-5">Emil Brøndum and others, "<a href="https://journals.physiology.org/doi/full/10.1152/ajpregu.90804.2008">Jugular venous pooling during lowering of the head affects blood pressure of the anesthetized giraffe</a>". <em>American Journal of Physiology</em> 297, 2009.</li>
-  <li id="ref-6">"<a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12012874/">Hemodynamics and drinking in the giraffe</a>". <em>Acta Physiologica</em>, 2025.</li>
+  <li id="ref-2">Graham Mitchell and others, "<a href="https://journals.biologists.com/jeb/article/209/13/2515/16123/The-origin-of-mean-arterial-and-jugular-venous">The origin of mean arterial and jugular venous blood pressures in giraffes</a>". <em>Journal of Experimental Biology</em> 209, 2006.</li>
+  <li id="ref-3">Mike Taylor and Mathew Wedel, "<a href="https://www.miketaylor.org.uk/dino/pubs/svpca2016/abstract.html">How big did Barosaurus get?</a>". 2016. The 8.5 meters are for the skeleton in New York.</li>
+  <li id="ref-4">Roger Seymour and Harvey Lillywhite, "<a href="https://doi.org/10.1098/rspb.2000.1225">Hearts, neck posture and metabolic intensity of sauropod dinosaurs</a>". <em>Proceedings of the Royal Society B</em> 267, 2000.</li>
+  <li id="ref-5">University of Adelaide, "<a href="https://www.adelaide.edu.au/news/news180.html">Dinosaurs: new study counters age-old theory</a>".</li>
+  <li id="ref-6">Morten Smerup and others, "<a href="https://cob.silverchair.com/jeb/article/219/3/457/16781/The-thick-left-ventricular-wall-of-the-giraffe">The thick left ventricular wall of the giraffe heart normalises wall tension, but limits stroke volume and cardiac output</a>". <em>Journal of Experimental Biology</em> 219, 2016. The giraffes were under anaesthesia.</li>
   <li id="ref-7">"<a href="https://journals.biologists.com/jeb/article/219/8/1154/16774/Neck-length-and-mean-arterial-pressure-in-the">Neck length and mean arterial pressure in the sauropod dinosaurs</a>". <em>Journal of Experimental Biology</em> 219, 2016.</li>
-  <li id="ref-8">Wikipedia, "<a href="https://en.wikipedia.org/wiki/Sauropod_neck_posture">Sauropod neck posture</a>".</li>
-  <li id="ref-9">University of Adelaide, "<a href="https://www.adelaide.edu.au/news/news180.html">Dinosaurs: new study counters age-old theory</a>".</li>
-  <li id="ref-10">"<a href="https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(05)60870-7/fulltext">Multiple hearts in animals other than Barosaurus</a>". <em>The Lancet</em> 352, 1998.</li>
-  <li id="ref-11">Philip Kilner and others, "<a href="https://doi.org/10.1038/35008075">Asymmetric redirection of flow through the heart</a>". <em>Nature</em> 404, 2000.</li>
-  <li id="ref-12">Morteza Gharib and others, "<a href="https://www.pnas.org/doi/10.1073/pnas.0600520103">Optimal vortex formation as an index of cardiac health</a>". <em>PNAS</em> 103, 2006.</li>
-  <li id="ref-13">"<a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC5833126/">Test-retest variability of left ventricular 4D flow cardiovascular magnetic resonance measurements in healthy subjects</a>". 45 healthy people.</li>
-  <li id="ref-14">Carole Gee and others, "<a href="https://giw.utahgeology.org/giw/index.php/GIW/article/view/41">Silicified logs of Agathoxylon hoodii from Rainbow Draw, and their implications for araucariaceous conifer forests in the Upper Jurassic Morrison Formation</a>". <em>Geology of the Intermountain West</em> 6, 2019.</li>
-  <li id="ref-15">John Whitlock, "<a href="https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3071828/">Inferences of diplodocoid feeding behavior from snout shape and microwear analyses</a>". <em>PLoS ONE</em> 6, 2011.</li>
-  <li id="ref-16">Jürgen Hummel and others, "<a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC2600911">In vitro digestibility of fern and gymnosperm foliage: implications for sauropod feeding ecology and diet selection</a>". <em>Proceedings of the Royal Society B</em>, 2008.</li>
-  <li id="ref-17">"<a href="https://pubmed.ncbi.nlm.nih.gov/9817693/">Determinants of maximal inspiratory pressure. The Baltimore Longitudinal Study of Aging</a>". Healthy people from 20 to 90 years old.</li>
-  <li id="ref-18">Walter Stahl, "Scaling of respiratory variables in mammals". <em>Journal of Applied Physiology</em> 22, 1967. I took the numbers from the table of <a href="https://arxiv.org/abs/2005.12362">a newer paper</a>.</li>
-  <li id="ref-19">Kenneth Kermack, "A note on the habits of the sauropods". <em>Annals and Magazine of Natural History</em> 4, 1951. I read about it in Michael Taylor, "<a href="https://arxiv.org/abs/1302.5142">Aspects of the history, anatomy, taxonomy and palaeobiology of sauropod dinosaurs</a>".</li>
-  <li id="ref-20">John West, "<a href="https://www.elephants.com/pdf/whyelephantscansnorkel.pdf">Why doesn't the elephant have a pleural space?</a>". <em>News in Physiological Sciences</em> 17, 2002.</li>
-  <li id="ref-21">Times Higher Education, <a href="https://www.timeshighereducation.com/node/45994">article about the work of Donald Henderson</a>.</li>
-  <li id="ref-22">Donald Henderson, "<a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC1810024">Tipsy punters: sauropod dinosaur pneumaticity, buoyancy and aquatic habits</a>". <em>Proceedings of the Royal Society B</em> 271, 2004.</li>
-  <li id="ref-23">Mike Taylor and Mathew Wedel, "<a href="https://www.miketaylor.org.uk/dino/pubs/svpca2016/abstract.html">How big did Barosaurus get?</a>". 2016. The 8.5 meters are for the skeleton in New York.</li>
-  <li id="ref-24">Martin Sander and others, "<a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC3045712/">Biology of the sauropod dinosaurs: the evolution of gigantism</a>". <em>Biological Reviews</em> 86, 2011. The weights are in its table. The estimates for one animal can be very different, so I took a round number between them.</li>
-  <li id="ref-25">Mike Taylor and Mathew Wedel, "<a href="https://peerj.com/articles/36">Why sauropods had long necks; and why giraffes have short necks</a>". <em>PeerJ</em> 1, 2013. The six necks are from its table, and those of <em>Brachytrachelopan</em>, <em>Barosaurus</em> and <em>Supersaurus</em> are estimates.</li>
-  <li id="ref-26">Wikipedia, "<a href="https://en.wikipedia.org/wiki/Brachytrachelopan">Brachytrachelopan</a>", for its 5 tonnes.</li>
+  <li id="ref-8">"<a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12012874/">Hemodynamics and drinking in the giraffe</a>". <em>Acta Physiologica</em>, 2025.</li>
+  <li id="ref-9">Emil Brøndum and others, "<a href="https://journals.physiology.org/doi/full/10.1152/ajpregu.90804.2008">Jugular venous pooling during lowering of the head affects blood pressure of the anesthetized giraffe</a>". <em>American Journal of Physiology</em> 297, 2009.</li>
+  <li id="ref-10">Martin Sander and others, "<a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC3045712/">Biology of the sauropod dinosaurs: the evolution of gigantism</a>". <em>Biological Reviews</em> 86, 2011. The weights are in its table. The estimates for one animal can be very different, so I took a round number between them.</li>
+  <li id="ref-11">Carole Gee and others, "<a href="https://giw.utahgeology.org/giw/index.php/GIW/article/view/41">Silicified logs of Agathoxylon hoodii from Rainbow Draw, and their implications for araucariaceous conifer forests in the Upper Jurassic Morrison Formation</a>". <em>Geology of the Intermountain West</em> 6, 2019.</li>
+  <li id="ref-12">John Whitlock, "<a href="https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3071828/">Inferences of diplodocoid feeding behavior from snout shape and microwear analyses</a>". <em>PLoS ONE</em> 6, 2011.</li>
+  <li id="ref-13">Jürgen Hummel and others, "<a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC2600911">In vitro digestibility of fern and gymnosperm foliage: implications for sauropod feeding ecology and diet selection</a>". <em>Proceedings of the Royal Society B</em>, 2008.</li>
+  <li id="ref-14">Wikipedia, "<a href="https://en.wikipedia.org/wiki/Sauropod_neck_posture">Sauropod neck posture</a>".</li>
+  <li id="ref-15">Mike Taylor and Mathew Wedel, "<a href="https://peerj.com/articles/36">Why sauropods had long necks; and why giraffes have short necks</a>". <em>PeerJ</em> 1, 2013. The six necks are from its table, and those of <em>Brachytrachelopan</em>, <em>Barosaurus</em> and <em>Supersaurus</em> are estimates.</li>
+  <li id="ref-16">Wikipedia, "<a href="https://en.wikipedia.org/wiki/Brachytrachelopan">Brachytrachelopan</a>", for its 5 tonnes.</li>
+  <li id="ref-17">Philip Kilner and others, "<a href="https://doi.org/10.1038/35008075">Asymmetric redirection of flow through the heart</a>". <em>Nature</em> 404, 2000.</li>
+  <li id="ref-18">Morteza Gharib and others, "<a href="https://www.pnas.org/doi/10.1073/pnas.0600520103">Optimal vortex formation as an index of cardiac health</a>". <em>PNAS</em> 103, 2006.</li>
+  <li id="ref-19">"<a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC5833126/">Test-retest variability of left ventricular 4D flow cardiovascular magnetic resonance measurements in healthy subjects</a>". 45 healthy people.</li>
+  <li id="ref-20">"<a href="https://pubmed.ncbi.nlm.nih.gov/9817693/">Determinants of maximal inspiratory pressure. The Baltimore Longitudinal Study of Aging</a>". Healthy people from 20 to 90 years old.</li>
+  <li id="ref-21">Walter Stahl, "Scaling of respiratory variables in mammals". <em>Journal of Applied Physiology</em> 22, 1967. I took the numbers from the table of <a href="https://arxiv.org/abs/2005.12362">a newer paper</a>.</li>
+  <li id="ref-22">Kenneth Kermack, "A note on the habits of the sauropods". <em>Annals and Magazine of Natural History</em> 4, 1951. I read about it in Michael Taylor, "<a href="https://arxiv.org/abs/1302.5142">Aspects of the history, anatomy, taxonomy and palaeobiology of sauropod dinosaurs</a>".</li>
+  <li id="ref-23">John West, "<a href="https://www.elephants.com/pdf/whyelephantscansnorkel.pdf">Why doesn't the elephant have a pleural space?</a>". <em>News in Physiological Sciences</em> 17, 2002.</li>
+  <li id="ref-24">Times Higher Education, <a href="https://www.timeshighereducation.com/node/45994">article about the work of Donald Henderson</a>.</li>
+  <li id="ref-25">Donald Henderson, "<a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC1810024">Tipsy punters: sauropod dinosaur pneumaticity, buoyancy and aquatic habits</a>". <em>Proceedings of the Royal Society B</em> 271, 2004.</li>
+  <li id="ref-26">"<a href="https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(05)60870-7/fulltext">Multiple hearts in animals other than Barosaurus</a>". <em>The Lancet</em> 352, 1998.</li>
 </ol>
 
 {% comment %}
 To check in the full papers before publishing, because I have seen only abstracts and summaries:
-- [1] the seven extra hearts; [3] pressure of a giraffe at the heart, 200 to 250 mmHg, and positive pressure in the jugular
-- [4] 16 liters per minute; [5] the 1.2 liters in the neck veins (from a later review); [6] pressure falls with the head down
-- [7] the siphon breaks; [8] half of the energy (Seymour 2009); [9] two tonnes and 5% of the body; [10] which animals it mentions
-- [11] the vortex; [12] the number is about 4; [13] 38% direct flow and 30% residual volume
-- [14] read: 19.3, 22.4 or 22.8, 25.0 and 28.4 m, all minimum heights. 24 m is the middle of the four. Newer work gives even taller trees
-- [15] read in part: ground height for Diplodocus and Apatosaurus; Brachiosaurus "probably mid- to upper-canopy", from the neck and the limbs. [16] only the abstract; Hummel thinks that the high browsers did eat Araucaria
-- [17] and [22] only the abstract; [19] only through Taylor; [21] only a search summary of the article, 80%
-- [20] read in full. The 2 meters are an assumption of the paper, from the height of the elephant
+- [1] the seven extra hearts; [2] pressure of a giraffe at the heart, 200 to 250 mmHg, and positive pressure in the jugular
+- [6] 16 liters per minute; [9] the 1.2 liters in the neck veins (from a later review); [8] pressure falls with the head down
+- [7] the siphon breaks; [14] half of the energy (Seymour 2009); [5] two tonnes and 5% of the body; [26] which animals it mentions
+- [17] the vortex; [18] the number is about 4; [19] 38% direct flow and 30% residual volume
+- [11] read: 19.3, 22.4 or 22.8, 25.0 and 28.4 m, all minimum heights. 24 m is the middle of the four. Newer work gives even taller trees
+- [12] read in part: ground height for Diplodocus and Apatosaurus; Brachiosaurus "probably mid- to upper-canopy", from the neck and the limbs. [13] only the abstract; Hummel thinks that the high browsers did eat Araucaria
+- [20] and [25] only the abstract; [22] only through Taylor; [24] only a search summary of the article, 80%
+- [23] read in full. The 2 meters are an assumption of the paper, from the height of the elephant
 - the oxygen of one breath (almost half an hour) is my own rough estimate
-- [23] abstract; [24] table read: Diplodocus carnegii 12 to 15.2 t, Barosaurus 12.0 and 20.0, Giraffatitan (as Brachiosaurus brancai) 16 to 78, most 29 to 47, Mamenchisaurus hochuanensis 14.3 to 18.2, Supersaurus 40.2; [26] only Wikipedia
-- [25] the table read in the arXiv version
+- [3] abstract; [10] table read: Diplodocus carnegii 12 to 15.2 t, Barosaurus 12.0 and 20.0, Giraffatitan (as Brachiosaurus brancai) 16 to 78, most 29 to 47, Mamenchisaurus hochuanensis 14.3 to 18.2, Supersaurus 40.2; [16] only Wikipedia
+- [15] the table read in the arXiv version
 {% endcomment %}
