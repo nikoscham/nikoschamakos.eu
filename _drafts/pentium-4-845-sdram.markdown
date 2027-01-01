@@ -142,7 +142,7 @@ but it's just one step below it, and from the very same launch. So yes, still a 
 | Memory        | 1 GB PC133 SDRAM, three sticks (Hynix, M.tec, Samsung) |
 | Graphics      | Sapphire Radeon 9550 (AGP)                           |
 | Sound         | Creative Sound Blaster Live! Value (CT4830)          |
-| Storage       | 240 GB Crucial SSD (through a StarTech IDE-to-SATA adapter), 160 GB Western Digital WD1600AAJB |
+| Storage       | 240 GB Crucial SSD (through a StarTech IDE-to-SATA adapter, with antiX, our main OS), 160 GB Western Digital WD1600AAJB (full of Windows 98, a blast from the past for a future episode!) |
 | Power supply  | Chieftec GPS-350EB-101A, 350 W                       |
 | OS            | Windows 98 and antiX                                 |
 
