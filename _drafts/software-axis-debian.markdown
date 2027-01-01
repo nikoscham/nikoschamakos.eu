@@ -3,6 +3,8 @@ layout: post
 title: "The Twin Who Counts Backwards: Debian, MIPS and Guns, Germs, and Steel"
 description: "Wheat spread fast from east to west and slowly from north to south. Do programs do the same between processors? I checked with 20 years of Debian."
 date: 2027-01-22
+image: /assets/images/posts/software-axis/gap-share.png
+preview: /assets/images/posts/software-axis/gap.svg
 ---
 
 In *Gulliver's Travels*, two nations go to war over a very serious question: from which end should you break a boiled egg?

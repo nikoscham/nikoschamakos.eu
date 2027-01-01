@@ -3,6 +3,8 @@ layout: post
 title: "Bread from Air: How Many People Can One Reactor Feed?"
 description: "Half of the world eats thanks to a chemical reactor that most people have never heard of. I'm a chemical engineer, so I simulated one."
 date: 2027-01-15
+image: /assets/images/posts/ammonia/population-share.png
+preview: /assets/images/posts/ammonia/population.svg
 ---
 
 In July 1909, some people from BASF went to the laboratory of Fritz Haber to see a small miracle. On the table there was a

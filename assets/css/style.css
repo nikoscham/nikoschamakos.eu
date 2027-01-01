@@ -165,6 +165,9 @@ a:hover { color: var(--accent); }
 }
 .post-list h2 a { color: var(--text); border: 0; }
 .post-list h2 a:hover { color: var(--accent); }
+/* Preview picture, from `preview:` in the front matter, or else `image:`. Charts fit whole; tall photos are cropped to the height limit */
+.post-list .preview { display: block; margin: 1rem 0; border: 0; }
+.post-list .preview img { display: block; width: 100%; max-height: 26rem; object-fit: cover; border-radius: 4px; }
 .post-list .excerpt p { margin: 0.75rem 0; }
 .post-list .excerpt > :last-child { margin-bottom: 0.5rem; }
 .read-more { color: var(--accent); font-weight: 600; border: 0; }

@@ -3,6 +3,7 @@ layout: post
 title: "The Ferrari with Fiat Tires: Pentium 4, i845 and PC133 SDRAM"
 description: "A 2001 Socket 478 board that pairs a 2 GHz-class Pentium 4 with plain old SDRAM."
 date: 2026-12-22
+image: /assets/images/posts/pentium-4/pentium-4-1900.jpg
 ---
 
 In August 2001, a race was underway between Intel and AMD for dominance over the

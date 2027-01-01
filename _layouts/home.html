@@ -10,6 +10,10 @@ layout: default
   <article class="pixel-box">
     <time class="pixel-tab" datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: '%b %-d, %Y' }}</time>
     <h2><a href="{{ post.url | relative_url }}">{{ post.title | escape }}</a></h2>
+    {%- assign preview = post.preview | default: post.image %}
+    {%- if preview %}
+    <a class="preview" href="{{ post.url | relative_url }}" tabindex="-1" aria-hidden="true"><img src="{{ preview | relative_url }}" alt=""{% unless forloop.first %} loading="lazy"{% endunless %}></a>
+    {%- endif %}
     <div class="excerpt">{{ post.excerpt }}</div>
     <a class="read-more" href="{{ post.url | relative_url }}">Read more &rarr;</a>
   </article>

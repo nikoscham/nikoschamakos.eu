@@ -7,6 +7,13 @@ python3 figures/draw.py              # all of them
 python3 figures/draw.py pentium-4    # one post
 ```
 
+The preview chart of each post also has a PNG version for social sites, which don't show SVG. After changing one of these
+charts, make the PNG again (needs Chromium):
+
+```
+python3 figures/share.py
+```
+
 This folder is not published on the website (see `exclude` in `_config.yml`).
 
 | Data | Where it comes from |
