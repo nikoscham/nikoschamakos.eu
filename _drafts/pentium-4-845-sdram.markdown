@@ -164,7 +164,7 @@ it with a used 350 W Chieftec, which looked like the better and more robust of t
 I have to confess that the case is a small lie: it looks retro, but it's a modern one that I bought new from Skroutz,
 the Greek online marketplace. It's a no-name midi tower, listed as the [RJA
 253](https://www.skroutz.gr/s/57588393/RJA-253-Midi-Tower-Kouti-Ypologisti-Leyko.html), and the listing promises a
-"modern design". Luckily for me, it didn't deliver! It also came with its own power supply, but that was a no-name
+"modern design". Luckily, it doesn't look modern at all! It also came with its own power supply, but that was a no-name
 too, so it went straight to recycling and the Chieftec took its place.
 
 <figure>
