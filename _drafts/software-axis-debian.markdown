@@ -2,7 +2,7 @@
 layout: post
 title: "The Twin Who Counts Backwards: Debian, MIPS and Guns, Germs, and Steel"
 description: "Wheat spread fast from east to west and slowly from north to south. Do programs do the same between processors? I checked with 20 years of Debian."
-date: 2027-01-22
+date: 2027-02-05
 image: /assets/images/posts/software-axis/gap-share.png
 preview: /assets/images/posts/software-axis/gap.svg
 ---
@@ -15,7 +15,7 @@ them. He borrowed the two names from the book, and he gave his paper the best ti
 Holy Wars and a Plea for Peace" [[2]](#ref-2). Well, there was no peace. The PC simply won, and since the PC starts from
 the little end, almost everybody else had to follow.
 
-Now let's go some thousands of years back. If you read my post about the [console wars]({{ '/2027/01/08/console-wars-head-start.html' | relative_url }}),
+Now let's go some thousands of years back. If you read my post about the [console wars]({{ '/2027/01/22/console-wars-head-start.html' | relative_url }}),
 you already know that I'm reading *Guns, Germs, and Steel* by Jared Diamond, and that his head start didn't survive the PlayStation. But I
 left one idea half finished there, and it's my favorite one, the axis. Eurasia is wide while the Americas are tall [[1]](#ref-1). If you take
 your wheat and walk east or west, the climate stays more or less the same and the wheat keeps growing. If you walk north
