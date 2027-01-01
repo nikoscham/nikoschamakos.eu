@@ -324,7 +324,8 @@ had to draw glxgears on its own, at about 70 frames per second.
 So, was it worth it in 2001? If you wanted a big number on the box, yes! If you wanted the speed you paid for, well,
 no. For office work you lost 9%, and we can say that you could live with that. But in Quake III you left a quarter of
 your frames on the road, and a 1.7 GHz Pentium 4 could end up next to an Athlon at 1.2 GHz. And the worst part? You
-only had to wait four months. In January 2002 the same chipset came with DDR, for $3 less. Ouch, again!
+only had to wait four months. In January 2002 the same chipset came with DDR, for $3 less [[5]](#ref-5) [[14]](#ref-14).
+Thanks, Intel!
 
 And in 2026? I love it! A fast PC with no weak spots is just a fast PC, but this one has a single, huge, honest
 mistake, and you can measure it: 9,000 MB/s inside the processor, 560 outside. For €30, that's the best lesson about
