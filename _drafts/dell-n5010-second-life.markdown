@@ -2,7 +2,7 @@
 layout: post
 title: "I Bought My 2011 Laptop Again"
 description: "My first laptop cost me €676 in 2011. I loved it so much that I bought a second one for €60, and now I want to make it faster than mine ever was."
-date: 2027-02-05
+date: 2027-02-19
 image: /assets/images/posts/dell-n5010/original-board.jpg
 ---
 
@@ -149,11 +149,28 @@ that the temperatures of run 3 have a small advantage: part of the difference co
 | 7-Zip, 1 thread (MIPS)                | **[ ]**       | **[ ]**  | **[ ]** |
 | 7-Zip, all threads (MIPS)             | **[ ]**       | **[ ]**  | **[ ]** |
 | Compiling Lua 5.4.7, all threads (s)  | **[ ]**       | **[ ]**  | **[ ]** |
+| FEAScript, one simulation (s)         | **[ ]**       | **[ ]**  | **[ ]** |
+| FEAScript, simulations per minute     | **[ ]**       | **[ ]**  | **[ ]** |
 | glmark2, graphics                     | **[ ]**       | **[ ]**  | **[ ]** |
 | Hottest processor temperature (°C)    | **[ ]**       | **[ ]**  | **[ ]** |
 | Clock speed after 10 minutes (GHz)    | **[ ]**       | **[ ]**  | **[ ]** |
 
 **[Chart: 7-Zip with 1 thread and with all threads, for the three runs]**
+
+FEAScript is my own project, a library that runs engineering simulations in JavaScript. I did my diploma thesis on this
+laptop model, so it's only fair to give it some engineering work again! The version I used solves each problem on one
+core, so four cores can't make one simulation faster. But they can run more simulations at the same time, and this is what
+the second number counts.
+
+And because I ran the same simulation on other computers too, we can put the Dell in its place in history:
+
+| The same simulation (a cooling fin, 320×160 mesh) | Year | Time (s) |
+| ------------------------------------------------- | ---- | -------- |
+| Pentium 4 1.9 GHz, my Ferrari with Fiat tires     | 2001 | 41.0     |
+| Dell N5010, Core i5                               | 2010 | **[ ]**  |
+| Dell N5010, Core i7-740QM                         | 2010 | **[ ]**  |
+| Intel N100, a small mini PC                       | 2023 | 4.7      |
+| Ryzen 5 9600X, my main PC                         | 2024 | 1.8      |
 
 **[What surprised me? Did the i7 keep its speed when it got hot, or did it slow down? Was the i5 faster at anything?]**
 
