@@ -315,9 +315,10 @@ and read at 88 MB/s. Not bad, but that's an SSD wearing Fiat tires too!
 
 And then we have the graphics card, which was a story of its own. In Windows 98, the Radeon 9550 runs perfectly with
 ATI's own driver. On modern Linux? Not so much, because its 3D never makes it to the screen. The open-source driver
-garbles the desktop over AGP until you tell it to treat the card like a plain PCI card, and even then current Linux
+messes up the desktop over AGP until you tell it to treat the card like a plain PCI card, and even then current Linux
 can draw 3D on the card but can't show it in a window, so every 3D program falls back to the CPU. The poor Pentium 4
-had to draw glxgears on its own, at about 70 frames per second.
+had to draw glxgears on its own, at about 70 frames per second. If you have any clue why this is
+happening, [write to me](mailto:{{ site.email }})!
 
 ## Verdict
 
