@@ -20,6 +20,9 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - uses: actions/configure-pages@v5
+      # The build uses GitHub Pages' own gems, not our Gemfile, but it warns if Gemfile.lock has other versions.
+      # The Gemfile is only for local builds, so hide it here.
+      - run: rm Gemfile Gemfile.lock
       # Builds with the same Jekyll and gem versions as GitHub Pages' own build
       - uses: actions/jekyll-build-pages@v1
       - uses: actions/upload-pages-artifact@v3
