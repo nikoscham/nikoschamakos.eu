@@ -144,7 +144,7 @@ but it's just one step below it, and from the very same launch. So yes, still a 
 | Sound         | Creative Sound Blaster Live! Value (CT4830)          |
 | Storage       | 240 GB Crucial SSD (through a StarTech IDE-to-SATA adapter, with antiX, our main OS), 160 GB Western Digital WD1600AAJB (full of Windows 98, a blast from the past for a future episode!) |
 | Power supply  | Chieftec GPS-350EB-101A, 350 W                       |
-| OS            | Windows 98 and antiX                                 |
+| OS            | antiX, and a backup Windows 98 (for future use)      |
 
 The donor's 250 W Linkworld power supply didn't make the cut. I didn't want to feed a Ferrari with that, so I replaced
 it with a used 350 W Chieftec, which looked like the better and more robust of the two.
