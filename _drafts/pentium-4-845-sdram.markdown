@@ -151,7 +151,7 @@ it with a used 350 W Chieftec, which looked like the better and more robust of t
 
 <figure>
   <img src="{{ '/assets/images/posts/pentium-4/linkworld-psu.jpg' | relative_url }}" alt="Label of a Linkworld LPH6-250WP power supply" loading="lazy">
-  <figcaption>The original Linkworld LPH6-250WP with just 250 W in total.</figcaption>
+  <figcaption>The original Linkworld LPH6-250WP with just 250 W in total. After more than twenty years of service, the veteran needed some rest!</figcaption>
 </figure>
 
 ## A new home
