@@ -31,3 +31,5 @@ This folder is not published on the website (see `exclude` in `_config.yml`).
 | `sauropod/energy.csv` | My own simulation, from `experiments/sauropod-hearts/result-sauropod.json`; the drawing of the animal uses it too. The tree of 24 m is the middle of four fossil logs of Rainbow Draw, Utah, as a minimum height (Gee and others, 2019); its shape is mine, after today's *Araucaria* |
 | `sauropod/snorkel.csv` | My own simulation, from `experiments/sauropod-hearts/result-snorkel.json` |
 | `sauropod/species.csv` | My own simulation, from `experiments/sauropod-hearts/result-species.json`; the README there has the sources of the necks and the weights |
+| `droplet/shapes.csv` | My own simulation, `experiments/droplet/tilt.mjs`: 2 mm, material of 110°, reach of the force 0.0025 |
+| `droplet/flat.csv` | The same droplet from DropS, my PhD code, and from `experiments/droplet`, material of 139.26° |

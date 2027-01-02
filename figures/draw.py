@@ -542,10 +542,68 @@ def sauropod():
     sauropod_species()
 
 
+# Droplet
+
+
+def droplet_tilt():
+    """The same droplet on the same pillars, over air and sunk, each at the last tilt where it held."""
+    title = "Same droplet, same pillars, same material"
+    k, body = 92, [
+        "<style>.water{fill:#3b82a6;opacity:.35;stroke:#3b82a6;stroke-width:1.5}@media (prefers-color-scheme:dark){.water{fill:#38bdf8;stroke:#38bdf8}}</style>",
+        text(0, 18, title, 16, bold=True), text(0, 38, "the steepest slope where each one still holds, in my simulation", gray=True)]
+    rows = read("droplet/shapes")
+    for name, left, head, note in (("sitting", 0, "Sitting on air", "holds at 64°, lets go at 66°"), ("sunk", 345, "Sunk between the pillars", "still holds at 90°")):
+        points = [(float(row["x"]), float(row["y"])) for row in rows if row["droplet"] == name]
+        tilt = math.radians(next(int(row["tilt"]) for row in rows if row["droplet"] == name))
+        middle = (min(x for x, _ in points) + max(x for x, _ in points)) / 2
+        first = round(middle / 0.3)
+        ox, oy = left + 105, 250
+
+        def place(x, y):
+            """Downhill is to the right and down."""
+            x -= middle
+            return ox + k * (x * math.cos(tilt) + y * math.sin(tilt)), oy + k * (x * math.sin(tilt) - y * math.cos(tilt))
+
+        outline = []
+        for i in range(first - 5, first + 6):                # pillars 0.15 wide, 0.2 tall, round corners of 0.04
+            c = i * 0.3
+            outline += [(c - 0.15, -0.2), (c - 0.075, -0.2)]
+            outline += [(c - 0.035 - 0.04 * math.cos(a), -0.04 + 0.04 * math.sin(a)) for a in (0, math.pi / 4, math.pi / 2)]
+            outline += [(c + 0.035 + 0.04 * math.sin(a), -0.04 + 0.04 * math.cos(a)) for a in (0, math.pi / 4, math.pi / 2)]
+            outline += [(c + 0.075, -0.2), (c + 0.15, -0.2)]
+        outline += [(outline[-1][0], -0.32), (outline[0][0], -0.32)]
+        body += [curve([place(*p) for p in outline], "lo", "polygon"), curve([place(*p) for p in points], "water", "polygon"),
+                 text(left + 200, 70, head, 14, bold=True), text(left + 200, 90, note, 13, gray=True)]
+    save("droplet/tilt", title + ", sitting on air at 64 degrees and sunk between the pillars at 90 degrees", 420, body)
+
+
+def droplet_codes():
+    """The same resting droplet from DropS and from the new code."""
+    title = "Two codes, one droplet"
+    k, ox, ground = 125, 250, 300
+    rows = read("droplet/flat")
+    points = {code: [(float(row["x"]), float(row["y"])) for row in rows if row["code"] == code] for code in ("DropS", "new")}
+    half = points["DropS"]
+    points["DropS"] = half + [(-x, y) for x, y in reversed(half)]    # DropS computes one half
+    body = ["<style>.wide{stroke:#a8a49a;fill:none;stroke-width:9}.thin{stroke:#0f766e;fill:none;stroke-width:2}@media (prefers-color-scheme:dark){.wide{stroke:#5d6664}.thin{stroke:#2dd4bf}}</style>",
+            text(0, 18, title, 16, bold=True), text(0, 38, "a droplet on a flat surface, material of 139°, without gravity", gray=True),
+            line(60, ground, 440, ground, "ref")]
+    for code, css in (("DropS", "wide"), ("new", "thin")):
+        body.append(curve([(ox + k * x, ground - k * y) for x, y in points[code]], css, "polygon"))
+    body += [line(480, 150, 520, 150, "wide"), text(532, 155, "DropS, from my PhD", bold=True), text(532, 173, "height 1.82257", gray=True),
+             line(480, 210, 520, 210, "thin"), text(532, 215, "the new small code", bold=True), text(532, 233, "height 1.82257", gray=True)]
+    save("droplet/codes", title + ": the curves of DropS and of the new code are on top of each other", 322, body)
+
+
+def droplet():
+    droplet_tilt()
+    droplet_codes()
+
+
 POSTS = {
     "pentium-4": pentium_4, "dell-n5010": dell_n5010, "console-wars": console_wars, "ammonia": ammonia,
     "software-axis": software_axis, "foundation": foundation,
-    "sauropod": sauropod,
+    "sauropod": sauropod, "droplet": droplet,
 }
 
 if __name__ == "__main__":

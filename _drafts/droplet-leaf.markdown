@@ -1,0 +1,161 @@
+---
+layout: post
+title: "Why Does a Droplet Roll Off a Leaf?"
+description: "Water runs away from a lotus leaf and hangs upside down from a rose petal. I spent my PhD on droplets like these, so I tilted one in a simulation until it let go."
+date: 2027-04-16
+tags: [engineering, simulation]
+image: /assets/images/posts/droplet/tilt-share.png
+preview: /assets/images/posts/droplet/tilt.svg
+---
+
+Put a droplet of water on a lotus leaf and it becomes a small ball. Tilt the leaf a little and the ball is gone, and it takes the dust
+with it [[1]](#ref-1). Now put the same droplet on the petal of a red rose. It becomes a ball there too. But turn the petal upside down, and the
+droplet stays there, hanging like a bat [[2]](#ref-2)!
+
+Both surfaces hate water. If you take a photo from the side, the two droplets look almost the same. So why does one run away, while the
+other one refuses to leave?
+
+I should know this. I spent my whole PhD on droplets, at the National Technical University of Athens. **[A small memory from the PhD
+years?]** So I went back to them, to answer the question that a kid would ask.
+
+**[Photo: a droplet on a leaf, if I can take a good one]**
+
+## The angle that says almost everything
+
+People who work with droplets love one number, the contact angle. It's the angle between the surface and the side of the droplet, measured
+through the water. On clean glass it's small and the water spreads. On wax it's a bit more than 90°, and the droplet
+stands up. On a lotus leaf it's about 160° [[1]](#ref-1), so almost a full ball.
+
+But no smooth material does this alone. The leaf has a trick. It's covered with tiny bumps, and the bumps are covered
+with even smaller tubes of wax [[3]](#ref-3). The droplet sits on top of them, like a fakir on his bed of nails, and under it there
+is mostly air.
+
+And the rose? It has bumps too, but there the water goes in between them, at least partly [[2]](#ref-2). From the outside you can't see
+the difference.
+
+## Not even Herakles
+
+So let's simulate it. How hard can it be? It's only a droplet!
+
+The problem is the line where the water, the air and the solid meet. The classic equations of flow say that water touching a
+solid doesn't move. But then how does a droplet move at all? If you insist, the equations answer that you need an infinite force. Two
+researchers, Huh and Scriven, wrote in 1971 that "not even Herakles could sink a solid" if this was really true [[4]](#ref-4). As a Greek, I
+approve this reference.
+
+The usual way out is to tell the computer what happens at that line: where it is, and what angle it has. For one droplet on a flat table, fine.
+But on a leaf the droplet touches many bumps, and each one has its own lines. Some of them appear and some disappear while you
+compute, and you don't know how many there are before you find the solution. That's a bad day for a programmer.
+
+## My PhD in one paragraph
+
+Our idea was to stop looking for the line. I worked on it with Michail Kavousanakis and Athanasios Papathanasiou, and the first paper came out in 2013
+[[5]](#ref-5). The whole surface of the droplet is one closed curve, the part that touches the air and the part that touches
+the solid, with the same equation everywhere. The solid pulls the water when it's near and pushes it back when it's too near. You choose how
+strong the pull is, which means how much the material likes water. After that, nobody tells the droplet where to touch or what angle to make. It finds them alone.
+
+The code that did this is called DropS, about 7,000 lines of Fortran. It finds how a droplet rests on a bumpy surface, and it can also
+put electricity under it, but that's another story. **[When did I last run it?]** I tried it again for this post, and it compiled and it ran
+without changing a single line! I only had to ask my mesh program for an older file format. Try this with a phone app from 2013.
+
+There was one thing that DropS could not do. In it, the surface is always horizontal and the gravity is switched off. And without weight, nothing rolls off.
+
+## A smaller one, with gravity
+
+So there is now a second code, in JavaScript, with the same idea, gravity and a slope. It's about 250 lines. It does much less than DropS, but it
+can tilt. And before I trust something so small, I want to see it agree with its big brother:
+
+<figure>
+  <img src="{{ '/assets/images/posts/droplet/codes.svg' | relative_url }}" alt="A droplet resting on a flat surface, drawn twice. The thick gray curve of DropS and the thin green curve of the new code are on top of each other. Both have a height of 1.82257." loading="lazy">
+  <figcaption>The thick line is DropS and the thin one is the new code. The height is measured in radii of the round droplet.</figcaption>
+</figure>
+
+They agree to the fifth decimal. I compared them on pillars too, and the new code accepts the shapes of DropS,
+but I had to help it: it started from them, and it borrowed from DropS the distance to the solid. And the tilt has no big brother to check it, so for that part
+you have to trust the small one alone.
+
+## Let's tilt it
+
+My leaf is a row of small pillars, and the droplet is water with a radius of 2 mm. The material is like wax, 110°. I took the same droplet
+twice. The first one sits on top of the pillars, with air under it, like on the lotus. The second one has fallen between them, more like on the
+rose. Then I tilted them, slowly:
+
+<figure>
+  <img src="{{ '/assets/images/posts/droplet/tilt.svg' | relative_url }}" alt="Two droplets on a row of pillars. The left one sits on top of the pillars, with air between them, on a slope of 64 degrees, and it lets go at 66. The right one is on a vertical wall. Its upper part fills the gaps between the pillars, and it still holds." loading="lazy">
+  <figcaption>The last moment before the left droplet leaves. The right one is on a vertical wall and it's still there.</figcaption>
+</figure>
+
+The one on air lets go at about 65°. The sunk one is on a vertical wall, and it doesn't care! Its lower part has even moved onto new pillars,
+with air under it, but its upper part is still deep in the gaps.
+
+Look at the upper end of each droplet, because this is where everything is decided. The lower end has an easy job. It only has to lean
+forward and lie down on the next pillar. But the upper end has to leave a pillar behind, and water doesn't like to leave. When there is air
+around the pillar, the droplet loses only a small flat top. When it's sunk, it has to come out of the whole gap, walls and floor included. It's like
+pulling your foot from the sand, or from the mud.
+
+So the angle that you see in the photo is not the answer. The answer is how hard it is to leave.
+
+## The smooth leaf
+
+Then I did the obvious check. I removed the pillars and I put the same droplet on a flat surface, same material. You would
+expect it to hold better than on air, no? It left at 1°!
+
+At first this looks like a mistake, but it isn't. My flat surface is *perfectly* flat. Whatever the droplet leaves behind, it finds exactly the same one
+step ahead, so the move costs nothing. Real surfaces are never like this. They have scratches, dust and dirt, and the droplet
+holds on to them. This is why the drops on your window don't fall at once, even though the glass looks flat to you.
+
+So the bumps of the lotus don't make the leaf more slippery than a perfect surface. But a perfect surface doesn't exist, and a leaf lives outside,
+with dust and insects. What the bumps do is to keep the water away from almost all of it.
+
+## But a real lotus doesn't need 65°
+
+No, it doesn't. So what is missing?
+
+First, the wax. The bumps of the lotus are not smooth like my pillars. With the small tubes on them, each bump alone has an angle
+of more than 140° [[3]](#ref-3). So I gave my pillars 150°, and the same droplet left between 10° and 12°. Bumps on bumps, this is the real trick!
+
+Second, the size. With 110° again, but with a droplet of 3 mm and not 2, the one on air left at about 25° and not 65°. The weight grows faster than the grip. You have seen
+this on every rainy window: the small drops stay, they meet each other, and then the big one runs down.
+
+And this time the sunk one left too, at about 33°. A rose has the same limit. If the droplet is bigger than about 10 microliters, it
+falls [[6]](#ref-6).
+
+<figure>
+<table>
+  <thead><tr><th>Droplet</th><th>Material</th><th class="num">2 mm</th><th class="num">3 mm</th></tr></thead>
+  <tbody>
+    <tr><td>On a perfectly flat surface</td><td>110°</td><td class="num">1° or less</td><td class="num"></td></tr>
+    <tr class="mine"><td>Sitting on air</td><td>150°</td><td class="num">10–12°</td><td class="num"></td></tr>
+    <tr><td>Sitting on air</td><td>110°</td><td class="num">64–66°</td><td class="num">25–26°</td></tr>
+    <tr><td>Sunk between the pillars</td><td>110°</td><td class="num">holds at 90°</td><td class="num">33–34°</td></tr>
+  </tbody>
+</table>
+<figcaption>Table 1: The slope where each droplet lets go, in my simulation. I didn't run the empty ones.</figcaption>
+</figure>
+
+## Don't tilt your leaf with my numbers
+
+Trust the order of these numbers, not the degrees. My droplet is flat, like a slice, so my pillars are really long walls, and the droplet
+has to leave the whole wall at once. On a real leaf it leaves the bumps one by one, which is easier. My pillars are also huge, 0.3 mm wide, while the bumps of a leaf
+are so small that you need a microscope. The size of the pillars changed the result only a little. But the pull of the solid reaches 5 micrometers in my simulation, much
+more than in reality, and when I made it shorter, the droplets held a bit more.
+
+And did it roll or did it slide? I can't tell you! The new code knows only the shape of the droplet, and not how the water moves inside it. So it
+can answer "when", but not "how". I know, the title says "roll". Let's keep it, it's a nice word.
+
+So, why does a droplet roll off a leaf? Because it was never really on the leaf. It was sitting on air, on the tips of some very small bumps, and it
+had almost nothing to let go of.
+
+The next time it rains, go out and find a cabbage, because it does the same trick [[3]](#ref-3) and it's easier to find than a lotus. Your neighbors may have questions.
+
+The new code and its results are [on GitHub](https://github.com/nikoscham/nikoschamakos.eu/tree/main/experiments/droplet).
+
+## References
+
+<ol class="references">
+  <li id="ref-1">Wilhelm Barthlott and Christoph Neinhuis, "<a href="https://doi.org/10.1007/s004250050096">Purity of the sacred lotus, or escape from contamination in biological surfaces</a>". <em>Planta</em> 202, 1997.</li>
+  <li id="ref-2">Lin Feng and others, "<a href="https://doi.org/10.1021/la703821h">Petal effect: a superhydrophobic state with high adhesive force</a>". <em>Langmuir</em> 24, 2008.</li>
+  <li id="ref-3">Hans J. Ensikat and others, "<a href="https://doi.org/10.3762/bjnano.2.19">Superhydrophobicity in perfection: the outstanding properties of the lotus leaf</a>". <em>Beilstein Journal of Nanotechnology</em> 2, 2011. The cabbage is there too, as <em>Brassica oleracea</em>.</li>
+  <li id="ref-4">Chun Huh and L. E. Scriven, "<a href="https://doi.org/10.1016/0021-9797(71)90188-3">Hydrodynamic model of steady movement of a solid/liquid/fluid contact line</a>". <em>Journal of Colloid and Interface Science</em> 35, 1971. We also quoted it in "<a href="https://arxiv.org/abs/1601.06540">Droplet spreading on rough surfaces: tackling the contact line boundary condition</a>", 2016.</li>
+  <li id="ref-5">Nikolaos Chamakos, Michail Kavousanakis and Athanasios Papathanasiou, "<a href="https://doi.org/10.1039/c3sm51377g">Enabling efficient energy barrier computations of wetting transitions on geometrically patterned surfaces</a>". <em>Soft Matter</em> 9, 2013. My <a href="https://doi.org/10.26240/heal.ntua.2654">PhD thesis</a> has the whole story.</li>
+  <li id="ref-6">Wikipedia, "<a href="https://en.wikipedia.org/wiki/Wetting#Petal_effect_vs._lotus_effect">Wetting</a>", the part about the petal effect.</li>
+</ol>
