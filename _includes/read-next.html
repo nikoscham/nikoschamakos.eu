@@ -1,0 +1,25 @@
+{%- comment -%} Three other posts: first those with the most tags in common, and then the newest. {%- endcomment -%}
+{%- if site.posts.size > 1 %}
+<aside class="read-next">
+  <h2>Read next</h2>
+  <ul>
+    {%- assign found = 0 %}
+    {%- for score in (0..9) reversed %}
+      {%- for other in site.posts %}
+        {%- if other.url == page.url or found == 3 %}{% continue %}{% endif %}
+        {%- assign common = 0 %}
+        {%- for tag in other.tags %}
+          {%- if page.tags contains tag %}{% assign common = common | plus: 1 %}{% endif %}
+        {%- endfor %}
+        {%- if common == score %}
+          {%- assign found = found | plus: 1 %}
+    <li class="pixel-box">
+      <time class="pixel-tab" datetime="{{ other.date | date_to_xmlschema }}">{{ other.date | date: '%b %-d, %Y' }}</time>
+      <a href="{{ other.url | relative_url }}">{{ other.title | escape }}</a>
+    </li>
+        {%- endif %}
+      {%- endfor %}
+    {%- endfor %}
+  </ul>
+</aside>
+{%- endif %}

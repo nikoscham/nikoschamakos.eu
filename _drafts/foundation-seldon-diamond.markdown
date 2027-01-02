@@ -3,6 +3,7 @@ layout: post
 title: "Could Jared Diamond Replace Hari Seldon?"
 description: "Foundation says that history is predictable if you have enough people. I tried it with a simulation, and people are not what you need."
 date: 2027-03-19
+tags: [books, history, simulation, guns germs and steel]
 image: /assets/images/posts/foundation/beginnings-share.png
 preview: /assets/images/posts/foundation/beginnings.svg
 ---

@@ -20,6 +20,7 @@ This folder is not published on the website (see `exclude` in `_config.yml`).
 | --- | --- |
 | `pentium-4/memory-bandwidth.csv`, `pentium-4/quake3-640.csv` | Tom's Hardware, 2001; the maeon row is my own STREAM result |
 | `pentium-4/cache-curve.csv` | My own measurements on maeon |
+| `dell-n5010/results.csv` | My own measurements on the second Dell. While numbers are missing, the charts are placeholders |
 | `console-wars/first-vs-best.csv` | Wikipedia, "List of best-selling game consoles", read on December 30, 2026 |
 | `ammonia/two-beds.csv`, `ammonia/pellet.csv` | My own simulations |
 | `ammonia/population.csv` | Our World in Data, "World population with and without synthetic nitrogen fertilizers" (CC BY 4.0) |

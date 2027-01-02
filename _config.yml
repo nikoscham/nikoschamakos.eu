@@ -18,6 +18,14 @@ researchgate_profile: Nikolaos-Chamakos
 scopus_author_id: "55886009100"
 email: nikoscham@gmail.com
 
+# Comments under the posts, kept in the repository's GitHub Discussions by https://giscus.app
+# They stay hidden while category_id is empty. `comments: false` in the front matter turns them off for one post.
+giscus:
+  repo: nikoscham/nikoschamakos.eu
+  repo_id: R_kgDOWdI58w
+  category: Announcements
+  category_id: DIC_kwDOWdI5884DO-_x
+
 # Default byline for posts (override per post with `author:` in front matter)
 defaults:
   - scope:

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 244" width="720" height="244" role="img" aria-label="STREAM Triad, memory bandwidth">
+<style>text{font-family:-apple-system,BlinkMacSystemFont,"Helvetica Neue",Helvetica,Arial,sans-serif;fill:#1f2328}.m{fill:#6b6f76}.grid{stroke:#ebe6da;stroke-width:1}.ref{stroke:#6b6f76;stroke-width:1.5;stroke-dasharray:4 4}.hi{fill:#0f766e}.lo{fill:#a8a49a}.rest{fill:#b9b4a6}.area{fill:#0f766e;opacity:.14}.lh{stroke:#0f766e;fill:none;stroke-width:3}.ll{stroke:#a8a49a;fill:none;stroke-width:2}.ld{stroke:#a8a49a;fill:none;stroke-width:2;stroke-dasharray:6 4}.line{stroke:#0f766e;stroke-width:2;fill:none}.dot{fill:#0f766e;stroke:#fffdf9;stroke-width:2}@media (prefers-color-scheme:dark){text{fill:#e6e6e6}.m{fill:#9aa0a6}.grid{stroke:#26302f}.ref{stroke:#9aa0a6}.hi,.area{fill:#2dd4bf}.lo,.rest{fill:#5d6664}.lh,.line{stroke:#2dd4bf}.ll,.ld{stroke:#5d6664}.dot{fill:#2dd4bf;stroke:#141a1a}}</style>
+<text x="0" y="20" font-size="16" font-weight="600">STREAM Triad, memory bandwidth (PLACEHOLDER)</text>
+<text x="138" y="66" font-size="13" text-anchor="end">As it arrived</text>
+<text class="m" x="138" y="81" font-size="11.5" text-anchor="end">Core i5</text>
+<rect class="ref" fill="none" x="150" y="50" width="300" height="34"/>
+<text class="m" x="460" y="71.5" font-size="12">not measured yet</text>
+<text x="138" y="116" font-size="13" text-anchor="end">+ memory</text>
+<text class="m" x="138" y="131" font-size="11.5" text-anchor="end">Core i5</text>
+<rect class="ref" fill="none" x="150" y="100" width="300" height="34"/>
+<text class="m" x="460" y="121.5" font-size="12">not measured yet</text>
+<text x="138" y="166" font-size="13" text-anchor="end">+ i7</text>
+<text class="m" x="138" y="181" font-size="11.5" text-anchor="end">Core i7-740QM</text>
+<rect class="ref" fill="none" x="150" y="150" width="300" height="34"/>
+<text class="m" x="460" y="171.5" font-size="12">not measured yet</text>
+</svg>

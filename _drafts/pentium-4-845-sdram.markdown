@@ -3,6 +3,7 @@ layout: post
 title: "The Ferrari with Fiat Tires: Pentium 4, i845 and PC133 SDRAM"
 description: "A 2001 Socket 478 board that pairs a 2 GHz-class Pentium 4 with plain old SDRAM."
 date: 2027-01-08
+tags: [old hardware, benchmarks, linux]
 image: /assets/images/posts/pentium-4/pentium-4-1900.jpg
 ---
 

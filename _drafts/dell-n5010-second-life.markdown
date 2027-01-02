@@ -3,6 +3,7 @@ layout: post
 title: "I Bought My 2011 Laptop Again"
 description: "My first laptop cost me €676 in 2011. I loved it so much that I bought a second one for €60, and now I want to make it faster than mine ever was."
 date: 2027-02-19
+tags: [old hardware, benchmarks, linux]
 image: /assets/images/posts/dell-n5010/original-board.jpg
 ---
 
@@ -143,6 +144,29 @@ that the temperatures of run 3 have a small advantage: part of the difference co
 
 ## So, how much faster is it?
 
+<div class="gallery" aria-label="Benchmark charts">
+  <figure>
+    <img src="{{ '/assets/images/posts/dell-n5010/7zip.svg' | relative_url }}" alt="[Placeholder chart: 7-Zip with 1 thread and with all threads, for the three runs. Describe the results here.]" width="720" height="244" loading="lazy">
+    <figcaption><strong>[Placeholder: 7-Zip with 1 thread and with all threads. Write the caption when the numbers are in.]</strong></figcaption>
+  </figure>
+  <figure>
+    <img src="{{ '/assets/images/posts/dell-n5010/stream.svg' | relative_url }}" alt="[Placeholder chart: STREAM Triad memory bandwidth, for the three runs. Describe the results here.]" width="720" height="244" loading="lazy">
+    <figcaption><strong>[Placeholder: STREAM Triad memory bandwidth. Write the caption when the numbers are in.]</strong></figcaption>
+  </figure>
+  <figure>
+    <img src="{{ '/assets/images/posts/dell-n5010/feascript.svg' | relative_url }}" alt="[Placeholder chart: FEAScript simulations per minute, for the three runs. Describe the results here.]" width="720" height="244" loading="lazy">
+    <figcaption><strong>[Placeholder: FEAScript simulations per minute. Write the caption when the numbers are in.]</strong></figcaption>
+  </figure>
+  <figure>
+    <img src="{{ '/assets/images/posts/dell-n5010/glmark2.svg' | relative_url }}" alt="[Placeholder chart: glmark2 graphics score, for the three runs. Describe the results here.]" width="720" height="244" loading="lazy">
+    <figcaption><strong>[Placeholder: glmark2 graphics score. Write the caption when the numbers are in.]</strong></figcaption>
+  </figure>
+  <figure>
+    <img src="{{ '/assets/images/posts/dell-n5010/temperature.svg' | relative_url }}" alt="[Placeholder chart: the hottest processor temperature, for the three runs. Describe the results here.]" width="720" height="244" loading="lazy">
+    <figcaption><strong>[Placeholder: the hottest processor temperature. Write the caption when the numbers are in.]</strong></figcaption>
+  </figure>
+</div>
+
 | Test (Linux Mint, median of 3 runs)   | As it arrived | + memory | + i7  |
 | ------------------------------------- | ------------- | -------- | ----- |
 | STREAM Triad, memory bandwidth (MB/s) | **[ ]**       | **[ ]**  | **[ ]** |
@@ -154,8 +178,6 @@ that the temperatures of run 3 have a small advantage: part of the difference co
 | glmark2, graphics                     | **[ ]**       | **[ ]**  | **[ ]** |
 | Hottest processor temperature (°C)    | **[ ]**       | **[ ]**  | **[ ]** |
 | Clock speed after 10 minutes (GHz)    | **[ ]**       | **[ ]**  | **[ ]** |
-
-**[Chart: 7-Zip with 1 thread and with all threads, for the three runs]**
 
 FEAScript is my own project, a library that runs engineering simulations in JavaScript. I did my diploma thesis on this
 laptop model, so it's only fair to give it some engineering work again! The version I used solves each problem on one

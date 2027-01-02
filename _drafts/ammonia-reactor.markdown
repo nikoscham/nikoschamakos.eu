@@ -3,6 +3,7 @@ layout: post
 title: "Bread from Air: How Many People Can One Reactor Feed?"
 description: "Half of the world eats thanks to a chemical reactor that most people have never heard of. I'm a chemical engineer, so I simulated one."
 date: 2027-03-05
+tags: [engineering, simulation, history]
 image: /assets/images/posts/ammonia/population-share.png
 preview: /assets/images/posts/ammonia/population.svg
 ---

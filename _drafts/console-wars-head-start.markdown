@@ -3,6 +3,7 @@ layout: post
 title: "The Curse of Arriving First: Can the History Books Explain the Console Wars?"
 description: "The first console to arrive finished last, six times out of six. Five theories, mostly about farmers and kings, try to explain it."
 date: 2027-01-22
+tags: [history, games, simulation, guns germs and steel]
 image: /assets/images/posts/console-wars/first-vs-best-share.png
 preview: /assets/images/posts/console-wars/first-vs-best.svg
 ---

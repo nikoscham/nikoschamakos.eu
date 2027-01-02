@@ -3,6 +3,7 @@ layout: post
 title: "One Heart or Two? How a Sauropod Gets Blood to Its Head"
 description: "In 1992, two researchers gave a dinosaur eight hearts. I simulated the plumbing, first of a giraffe and then of a sauropod, to see if it needed even two. Then I put it in a lake."
 date: 2027-04-02
+tags: [dinosaurs, engineering, simulation]
 image: /assets/images/posts/sauropod/necks-share.png
 preview: /assets/images/posts/sauropod/necks.svg
 ---

@@ -170,6 +170,60 @@ def pentium_4():
     cache_curve()
 
 
+# Dell N5010
+
+
+def nice_step(top):
+    """A round distance between ticks, for three to six ticks up to top."""
+    power = 10 ** math.floor(math.log10(top))
+    return next(step * power for step in (0.2, 0.5, 1, 2) if top / (step * power) <= 6)
+
+
+def three_runs(name, title, unit, tests):
+    """One row for each run of the laptop. tests: (row of the CSV, color, name) for each bar of a row.
+
+    While a number is missing from the CSV, the chart is a placeholder: dashed boxes of equal length, without a scale.
+    """
+    results = {row["test"]: row for row in read("dell-n5010/results")}
+    runs = [("arrived", "As it arrived", "Core i5"), ("memory", "+ memory", "Core i5"), ("i7", "+ i7", "Core i7-740QM")]
+    values = [results[test][run] for test, _, _ in tests for run, _, _ in runs]
+    ready = all(values)
+    body = [text(0, 20, title if ready else f"{title} (PLACEHOLDER)", 16, bold=True)]
+    if len(tests) > 1:
+        for i, (_, css, label) in enumerate(tests):
+            body += [rect(470 + 100 * i, 10, 11, 11, css, True), text(486 + 100 * i, 20, label, 12, gray=True)]
+    if ready:
+        top = max(map(float, values)) * 1.05
+        step = nice_step(top)
+        x = scale(0, top, 150, 640)
+        ticks = [round(step * i, 6) for i in range(int(top / step) + 1)]
+        body += x_grid(x, [int(t) if t == int(t) else t for t in ticks], 40, 196)
+        body.append(text(640, 234, unit, 12, anchor="end", gray=True))
+    for i, (run, label, processor) in enumerate(runs):
+        y = 50 + 50 * i
+        body += [text(138, y + 16, label, anchor="end"), text(138, y + 31, processor, 11.5, anchor="end", gray=True)]
+        height = 36 / len(tests)
+        for j, (test, css, _) in enumerate(tests):
+            bar_y, thick = y + height * j, int(height) - 2
+            middle = bar_y + thick / 2 + 4.5
+            if ready:
+                value = float(results[test][run])
+                body.append(bar(150, bar_y, x(value), thick, css))
+                body.append(text(x(value) + 6, middle, f"{value:,}".removesuffix(".0"), bold=True))
+            else:
+                body.append(f'<rect class="ref" fill="none" x="150" y="{num(bar_y)}" width="300" height="{thick}"/>')
+                body.append(text(460, middle, "not measured yet", 12, gray=True))
+    save(f"dell-n5010/{name}", title, 244, body)
+
+
+def dell_n5010():
+    three_runs("stream", "STREAM Triad, memory bandwidth", "MB/s, higher is better", [("stream", "hi", "")])
+    three_runs("7zip", "7-Zip", "MIPS, higher is better", [("7zip-1", "lo", "1 thread"), ("7zip-all", "hi", "all threads")])
+    three_runs("feascript", "FEAScript, simulations per minute", "higher is better", [("feascript", "hi", "")])
+    three_runs("glmark2", "glmark2, graphics", "score, higher is better", [("glmark2", "hi", "")])
+    three_runs("temperature", "Hottest processor temperature", "°C, lower is better", [("temperature", "hi", "")])
+
+
 # Console wars
 
 
@@ -489,7 +543,7 @@ def sauropod():
 
 
 POSTS = {
-    "pentium-4": pentium_4, "console-wars": console_wars, "ammonia": ammonia,
+    "pentium-4": pentium_4, "dell-n5010": dell_n5010, "console-wars": console_wars, "ammonia": ammonia,
     "software-axis": software_axis, "foundation": foundation,
     "sauropod": sauropod,
 }
