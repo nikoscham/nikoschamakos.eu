@@ -206,6 +206,20 @@ time {
 .post-content figure.pair img { width: calc(50% - 0.5rem); max-width: 280px; }
 .post-content figure.pair figcaption { flex-basis: 100%; text-align: center; }
 .post-content figure.pair.wide img { max-width: none; }
+/* Tilt slider of the droplet post */
+.tilt-panels { display: flex; gap: 1rem; }
+.tilt-panel { flex: 1; min-width: 0; text-align: center; line-height: 1.4; }
+.tilt-panel svg { display: block; width: 100%; margin-bottom: 0.5rem; }
+.tilt-panel strong, .tilt-status { display: block; }
+.tilt-status { color: var(--muted); }
+.tilt-panel .leaf { fill: var(--muted); opacity: 0.55; }
+.tilt-panel .water { fill: #3b82a6; fill-opacity: 0.35; stroke: #3b82a6; stroke-width: 1.5; vector-effect: non-scaling-stroke; }
+.tilt-panel .water.gone { opacity: 0; transform: translateX(2500px); transition: transform 0.5s ease-in, opacity 0.5s ease-in; }
+.tilt-control { display: flex; align-items: center; gap: 0.75rem; margin-top: 1rem; }
+.tilt-control input { flex: 1; min-width: 0; height: 2rem; margin: 0; accent-color: var(--accent); }
+.tilt-control output { min-width: 2.5em; text-align: right; font-variant-numeric: tabular-nums; }
+@media (prefers-color-scheme: dark) { .tilt-panel .water { fill: #38bdf8; stroke: #38bdf8; } }
+@media (prefers-reduced-motion: reduce) { .tilt-panel .water.gone { transition: none; } }
 /* Gallery: similar figures side by side, to swipe or scroll. The edge of the next one shows that there are more.
    assets/js/gallery.js adds the arrows; without it the gallery still scrolls. */
 .post-content .gallery {

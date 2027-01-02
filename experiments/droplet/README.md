@@ -13,6 +13,8 @@ node experiments/droplet/tilt.mjs '{"angle":120,"xi":0.0025,"from":44,"by":2}'
 It needs only Node.js, and each run takes less than a minute. `start` is `sitting` (on the pillars, over air), `sunk` (between them) or
 `flat`. `xi` is the reach of the force and `scale` shrinks the pillars. Add `"shapes":true` for the curves.
 
+`slider.mjs` makes the shapes for the tilt slider of the post: both 110° droplets with a reach of 0.0025, from 0° up in steps of 2°.
+
 The lengths are in radii of the round droplet. With `bond` 0.545 this is water with a radius of 2 mm (1.226: 3 mm). The pillars are 0.15
 wide, 0.2 tall and 0.3 apart from center to center, with round corners of 0.04.
 
@@ -27,7 +29,7 @@ The tilt where a 2 mm droplet lets go (it holds at the first number and slides a
 | 0.02 | 24–26° | 34–36° | holds at 90° |
 | 0.01 | 34–36° | 46–48° | holds at 90° |
 | 0.005 | 42–44° | 56–58° | holds at 90° |
-| 0.0025 | 48–52° | 64–66° | |
+| 0.0025 | 48–52° | 64–66° | holds at 90° |
 | 0.00125 | 54–56° | | |
 
 A 3 mm droplet, reach 0.0025: sitting 120° 20–21°, sitting 110° 25–26°, sunk 110° 33–34°.

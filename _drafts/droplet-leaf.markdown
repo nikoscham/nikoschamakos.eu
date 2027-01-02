@@ -81,11 +81,12 @@ useful for this post.
 
 ## A smaller one, with a slope
 
-So there is now a second code, in JavaScript, with the same idea and a slope. It's about 250 lines. These are the differences:
+So there is now a second code, in JavaScript, with the same idea and a slope. It's about 250 lines. The equation is the same, and these are the differences:
 
 - **The droplet.** DropS computes one half and mirrors it. The new code computes all of it, so the two sides can be different. This is why it can tilt.
-- **The way to the answer.** DropS solves for the balance directly. So it can also find shapes that balance like a pencil on its tip, which a real droplet
-  would leave at once. The new code lets the droplet slide to lower energy, little by little, until it rests. It finds only the shapes that stay.
+- **The way to the answer.** DropS solves the equation (the one of Young and Laplace, plus the pull of the solid) directly, so it can also
+  find shapes that balance like a pencil on its tip, which a real droplet would leave at once. The new code starts from a droplet that is not in balance and lets
+  the forces move it, little by little, until nothing moves. Then the equation is solved too, but it finds only the shapes that stay.
 - **The surface.** DropS works out the distance from the solid on a mesh, so the bumps can have many shapes. The new code has a simple formula, for a flat
   surface or for pillars with round corners, and nothing else.
 - **The rest.** DropS also has the electricity, and it needs a mesh program and a library for the big systems of equations. The new code needs only Node.js.
@@ -105,12 +106,13 @@ you have to trust the small one alone.
 
 My leaf is a row of small pillars, and the droplet is water with a radius of 2 mm. The material is like wax, 110°. I took the same droplet
 twice. The first one sits on top of the pillars, with air under it, like on the lotus. The second one has fallen between them, more like on the
-rose. Then I tilted them, slowly:
+rose. Then I tilted them, slowly. Now you can do it too:
 
-<figure>
+<figure id="tilt" data-shapes="{{ '/assets/images/posts/droplet/tilt.json' | relative_url }}">
   <img src="{{ '/assets/images/posts/droplet/tilt.svg' | relative_url }}" alt="Two droplets on a row of pillars. The left one sits on top of the pillars, with air between them, on a slope of 64 degrees, and it lets go at 66. The right one is on a vertical wall. Its upper part fills the gaps between the pillars, and it still holds." loading="lazy">
-  <figcaption>The last moment before the left droplet leaves. The right one is on a vertical wall and it's still there.</figcaption>
+  <figcaption>The left droplet sits on air and leaves between 64° and 66°. The right one is sunk between the pillars, and it's still there on a vertical wall. I computed the shapes while the leaf was tilting up, one every 2°.</figcaption>
 </figure>
+<script src="{{ '/assets/js/droplet-tilt.js' | relative_url }}" type="module"></script>
 
 The one on air lets go at about 65°. The sunk one is on a vertical wall, and it doesn't care! Its lower part has even moved onto new pillars,
 with air under it, but its upper part is still deep in the gaps.
