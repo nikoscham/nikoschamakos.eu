@@ -56,7 +56,8 @@ compute, and you don't know how many there are before you find the solution. Tha
 
 ## My PhD in one paragraph
 
-Our idea was to stop looking for the line. I worked on it with Michail Kavousanakis and Athanasios Papathanasiou, and the first paper came out in 2013
+Our idea was to stop looking for the line. I worked on it with [Michalis Kavousanakis](https://www.chemeng.ntua.gr/dep/mihkavus/) and
+[Thanasis Papathanasiou](https://pathan.chemeng.ntua.gr/), and the first paper came out in 2013
 [[7]](#ref-7). The whole surface of the droplet is one closed curve, the part that touches the air and the part that touches
 the solid, with the same equation everywhere. The solid pulls the water when it's near and pushes it back when it's too near. You choose how
 strong the pull is, which means how much the material likes water. After that, nobody tells the droplet where to touch or what angle to make. It finds them alone.
@@ -68,7 +69,8 @@ solution by hand!
 The code that did this is called DropS, about 7,000 lines of Fortran. It finds how a droplet rests on a bumpy surface, and it can also
 put electricity under it, but that's another story. The last paper that I used it for came out in
 <a href="https://doi.org/10.1021/acs.jpcc.5b00718">2015</a>. I tried it again for this post, and the part that I
-needed compiled and ran without changing a single line! I only had to ask my mesh program for an older file format. Try this with a phone app from 2013.
+needed compiled and ran without changing a single line! I only had to ask my mesh program for an older file format. How many phone apps from 2013
+still open today?
 
 Other parts had aged less well. The one with the electricity was asking for a droplet with zero volume, and then it wondered why it couldn't find it. Also,
 for droplets on bumps the gravity was switched off, and without weight, nothing rolls off. So DropS got a retouch. It's now about 5,000 lines, it has gravity everywhere, and
@@ -79,8 +81,16 @@ useful for this post.
 
 ## A smaller one, with a slope
 
-So there is now a second code, in JavaScript, with the same idea and a slope. It's about 250 lines. It does much less than DropS, but it
-can tilt. And before I trust something so small, I want to see it agree with its big brother:
+So there is now a second code, in JavaScript, with the same idea and a slope. It's about 250 lines. These are the differences:
+
+- **The droplet.** DropS computes one half and mirrors it. The new code computes all of it, so the two sides can be different. This is why it can tilt.
+- **The way to the answer.** DropS solves for the balance directly. So it can also find shapes that balance like a pencil on its tip, which a real droplet
+  would leave at once. The new code lets the droplet slide to lower energy, little by little, until it rests. It finds only the shapes that stay.
+- **The surface.** DropS works out the distance from the solid on a mesh, so the bumps can have many shapes. The new code has a simple formula, for a flat
+  surface or for pillars with round corners, and nothing else.
+- **The rest.** DropS also has the electricity, and it needs a mesh program and a library for the big systems of equations. The new code needs only Node.js.
+
+So the new one does much less, but it can tilt. And before I trust something so small, I want to see it agree with its big brother:
 
 <figure>
   <img src="{{ '/assets/images/posts/droplet/codes.svg' | relative_url }}" alt="A droplet resting on a flat surface, drawn twice. The thick gray curve of DropS and the thin green curve of the new code are on top of each other. Both have a height of 1.82257." loading="lazy">
