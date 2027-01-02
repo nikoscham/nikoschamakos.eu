@@ -65,7 +65,7 @@ The pressures agree to 0.00001, and the curves to 0.00025, which is half the dis
 - DropS computes half a droplet, so it cannot move sideways. Here, at 164.3° and 161.7° with the exact distance, it moved to sit between
   two pillars.
 - On the pillars DropS stopped converging below 161.5°, so smaller angles were not compared.
-- **The tilt is not checked against DropS**, which has no gravity and no tilt.
+- **The tilt is not checked against DropS**, which has no tilt, and no gravity in this part.
 
 ## A formula for very small pillars (not proven)
 

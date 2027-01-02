@@ -54,10 +54,10 @@ the solid, with the same equation everywhere. The solid pulls the water when it'
 strong the pull is, which means how much the material likes water. After that, nobody tells the droplet where to touch or what angle to make. It finds them alone.
 
 The code that did this is called DropS, about 7,000 lines of Fortran. It finds how a droplet rests on a bumpy surface, and it can also
-put electricity under it, but that's another story. **[When did I last run it?]** I tried it again for this post, and it compiled and it ran
-without changing a single line! I only had to ask my mesh program for an older file format. Try this with a phone app from 2013.
+put electricity under it, but that's another story. **[When did I last run it?]** I tried it again for this post, and the part that I
+needed compiled and ran without changing a single line! I only had to ask my mesh program for an older file format. Try this with a phone app from 2013.
 
-There was one thing that DropS could not do. In it, the surface is always horizontal and the gravity is switched off. And without weight, nothing rolls off.
+There was one thing that DropS could not do. In it, the surface is always horizontal, and for droplets on bumps the gravity is switched off. And without weight, nothing rolls off.
 
 ## A smaller one, with gravity
 
