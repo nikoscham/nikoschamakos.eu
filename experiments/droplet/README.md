@@ -40,8 +40,8 @@ A 3 mm droplet, reach 0.0025: sitting 120° 20–21°, sitting 110° 25–26°, 
 
 ## Does it agree with DropS?
 
-Yes, for resting droplets without gravity, which is all that was compared. Both codes used the force of DropS (powers 12 and 10, reach
-0.009, film 0.001; here `powers: [12, 10]`), and DropS ran unchanged. The height of the droplet, in radii:
+Yes, for resting droplets. Both codes used the force of DropS (powers 12 and 10, reach
+0.009, film 0.001; here `powers: [12, 10]`), and DropS ran unchanged. Without gravity, the height of the droplet, in radii:
 
 | Solid | Angle of the material | DropS | This code |
 | --- | --- | --- | --- |
@@ -55,7 +55,15 @@ Yes, for resting droplets without gravity, which is all that was compared. Both 
 | Pillars | 162.6° | 1.99888 | 1.99888 |
 | Pillars | 161.7° | 1.99852 | 1.99852 |
 
-The pressures agree to 0.00001, and the curves to 0.00025, which is half the distance between two points here.
+With gravity, on the flat wall, with the newer version of DropS (`bond` 0.24338, a radius of 1.34 mm). Here both codes started from their own shapes:
+
+| Angle of the material | Height, DropS | Height, this code | Pressure, DropS | Pressure, this code |
+| --- | --- | --- | --- | --- |
+| 165.6° | 1.79398 | 1.79398 | 1.31634 | 1.31634 |
+| 155.6° | 1.76119 | 1.76120 | 1.29975 | 1.29975 |
+| 150.1° | 1.73779 | 1.73780 | 1.28641 | 1.28641 |
+
+Without gravity, the pressures agree to 0.00001, and the curves to 0.00025, which is half the distance between two points here.
 
 - On the flat wall this code started from its own shape. On the pillars it started from the curve of DropS, so that part shows that both
   codes accept the same shape, not that both find it alone.
@@ -64,8 +72,8 @@ The pressures agree to 0.00001, and the curves to 0.00025, which is half the dis
 - At 164.3° it needed twice as many points (0.00025 apart) to converge.
 - DropS computes half a droplet, so it cannot move sideways. Here, at 164.3° and 161.7° with the exact distance, it moved to sit between
   two pillars.
-- On the pillars DropS stopped converging below 161.5°, so smaller angles were not compared.
-- **The tilt is not checked against DropS**, which has no tilt, and no gravity in this part.
+- On the pillars the older DropS stopped converging below 161.5°, so smaller angles were not compared. The newer one shows why: the solutions turn back at 161.3°.
+- **The tilt is not checked against DropS**, which has no tilt.
 
 ## A formula for very small pillars (not proven)
 

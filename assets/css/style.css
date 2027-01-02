@@ -205,6 +205,7 @@ time {
 .post-content figure.pair { display: flex; flex-wrap: wrap; justify-content: center; gap: 0 1rem; }
 .post-content figure.pair img { width: calc(50% - 0.5rem); max-width: 280px; }
 .post-content figure.pair figcaption { flex-basis: 100%; text-align: center; }
+.post-content figure.pair.wide img { max-width: none; }
 /* Gallery: similar figures side by side, to swipe or scroll. The edge of the next one shows that there are more.
    assets/js/gallery.js adds the arrows; without it the gallery still scrolls. */
 .post-content .gallery {
